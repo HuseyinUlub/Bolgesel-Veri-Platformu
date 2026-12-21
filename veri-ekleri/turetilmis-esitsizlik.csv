@@ -3221,139 +3221,275 @@ TRC3;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2023;51,16929;"Platform 
 TR;Bölgesel Eşitsizlik: En Üst %20 / Ortalama, Düzey 2;Ekonomi;2023;1,592074;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
 TR;Bölgesel Eşitsizlik: En Alt %20 / Ortalama, Düzey 2;Ekonomi;2023;0,513783;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
 TR;Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), Düzey 2;Ekonomi;2023;3,098728;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Theil Endeksi, İller (Kişi Başına GSYH);Ekonomi;2024;0,045455;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, İller;Ekonomi;2024;1,06029;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, İller;Ekonomi;2024;4,266248;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Değişim Katsayısı, İller;Ekonomi;2024;0,313221;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR100;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;159,552235;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR211;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;120,106306;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR212;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;82,942935;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR213;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;105,627778;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR221;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;91,380626;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR222;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;95,945742;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR310;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;110,594821;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR321;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;76,981808;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR322;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;81,706541;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR323;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;104,666691;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR331;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;90,384952;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR332;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;66,84;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR333;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;80,80946;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR334;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;79,049686;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR411;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;97,972473;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR412;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;105,517655;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR413;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;104,849565;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR421;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;156,809905;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR422;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;95,298921;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR423;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;89,530011;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR424;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;108,992876;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR425;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;99,633256;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR510;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;156,807123;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR521;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;77,292695;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR522;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;93,792986;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR611;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;111,599241;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR612;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;77,170447;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR613;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;77,975495;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR621;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,766993;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR622;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;88,408312;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR631;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;68,971289;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR632;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;68,058703;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR633;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;62,844978;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR711;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;86,678951;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR712;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;80,382089;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR713;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;72,117135;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR714;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;72,601555;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR715;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;68,983812;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR721;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;80,233404;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR722;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,797406;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR723;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;60,246762;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR811;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;72,524032;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR812;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;73,504798;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR813;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;63,307333;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR821;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;78,528095;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR822;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;85,550891;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR823;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;63,812028;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR831;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;73,431251;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR832;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;52,581916;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR833;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;65,319157;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR834;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;68,851625;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR901;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;68,770723;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR902;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;58,39734;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR903;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;61,189164;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR904;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;70,712974;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR905;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;77,544546;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR906;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;57,140074;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA11;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;63,836478;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA12;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;78,380006;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA13;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;65,881099;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;38,693955;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;60,048382;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA23;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;52,614317;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA24;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;76,549865;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB11;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;72,728574;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB12;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,559868;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB13;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;55,004214;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB14;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;95,149639;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;40,361496;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;45,778371;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB23;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;46,090253;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB24;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;60,577726;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC11;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;63,251676;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC12;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;65,101297;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC13;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;50,403319;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;37,398723;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;48,705166;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC31;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;49,180641;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC32;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;46,995285;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC33;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;60,855616;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC34;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;52,041839;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR;Bölgesel Eşitsizlik: En Üst %20 / Ortalama, İller;Ekonomi;2024;1,592247;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: En Alt %20 / Ortalama, İller;Ekonomi;2024;0,528443;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), İller;Ekonomi;2024;3,013088;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Theil Endeksi, İller (Kişi Başına GSYH);Ekonomi;2024;0,044013;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, İller;Ekonomi;2024;1,052858;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, İller;Ekonomi;2024;4,235733;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Değişim Katsayısı, İller;Ekonomi;2024;0,306705;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR100;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;160,628237;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR211;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;121,001355;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR212;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;83,868139;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR213;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;106,824156;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR221;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;92,898109;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR222;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;97,020297;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR310;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;112,645092;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR321;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;77,958328;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR322;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;82,554253;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR323;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;105,774713;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR331;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;91,713171;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR332;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;67,216318;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR333;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;81,976365;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR334;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;79,793762;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR411;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;98,866443;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR412;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;106,322248;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR413;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;104,45428;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR421;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;156,880199;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR422;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;96,024814;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR423;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;90,2257;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR424;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;109,34877;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR425;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;101,226003;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR510;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;144,716383;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR521;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;78,349538;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR522;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;94,003297;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR611;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;112,492536;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR612;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;77,75697;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR613;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;78,228525;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR621;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,674078;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR622;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;89,614087;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR631;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,993473;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR632;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,089048;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR633;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;63,291323;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR711;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;87,53861;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR712;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;80,87931;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR713;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;72,623032;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR714;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;73,561976;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR715;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,313418;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR721;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;80,600384;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR722;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;70,058741;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR723;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;60,798251;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR811;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;73,621689;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR812;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;74,253735;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR813;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;63,372858;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR821;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;78,991107;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR822;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;85,946591;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR823;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;62,30318;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR831;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;74,044838;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR832;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;53,370021;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR833;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;66,152393;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR834;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,066631;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR901;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,545526;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR902;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;59,285585;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR903;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;61,351936;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR904;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;71,443847;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR905;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;78,151155;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR906;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;57,56442;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA11;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;64,816486;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA12;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;84,36965;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA13;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;65,722896;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;38,899613;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;60,08467;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA23;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;52,918701;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA24;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;76,938841;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB11;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;73,662952;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB12;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;70,128968;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB13;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;55,466724;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB14;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;96,229148;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;41,472434;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;46,120533;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB23;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;46,42505;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB24;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;60,582213;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC11;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;63,666265;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC12;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;65,576291;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC13;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;50,405196;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;37,922183;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;49,316672;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC31;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;49,752716;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC32;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;48,064879;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC33;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;61,273575;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC34;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;52,482656;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR;Bölgesel Eşitsizlik: En Üst %20 / Ortalama, İller;Ekonomi;2024;1,601805;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: En Alt %20 / Ortalama, İller;Ekonomi;2024;0,534446;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), İller;Ekonomi;2024;2,997135;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
 TR1;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,0;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR2;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,008163;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR3;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,012417;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR4;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,015138;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR5;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,047178;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR6;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,016454;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR7;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,005499;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR8;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,007852;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR9;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,00617;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,021944;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,037357;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,012818;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR;Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri Arası;Ekonomi;2024;0,030011;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri İçi;Ekonomi;2024;0,015445;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Bölgeler Arası Farkın Toplam Eşitsizlikteki Payı (%);Ekonomi;2024;66,022088;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Theil Endeksi, Düzey 2 (Kişi Başına GSYH);Ekonomi;2024;0,05823;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, Düzey 2;Ekonomi;2024;1,095541;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, Düzey 2;Ekonomi;2024;3,780397;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Değişim Katsayısı, Düzey 2;Ekonomi;2024;0,353781;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR10;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;159,552235;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;109,47988;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;92,794727;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR31;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;110,594821;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR32;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;87,520772;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR33;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;81,730593;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR41;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;99,852309;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR42;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;126,842863;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR51;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;156,807123;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR52;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;78,900603;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR61;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;104,287821;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR62;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;78,393324;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR63;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;67,65121;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR71;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;76,393428;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR72;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;74,39532;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR81;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;70,943158;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR82;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;76,16384;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR83;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;66,953303;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR90;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;64,726801;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA1;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;67,275521;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRA2;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;50,030214;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB1;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,874532;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRB2;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;44,965969;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC1;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;62,749962;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC2;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;42,205154;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TRC3;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;51,639712;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
-TR;Bölgesel Eşitsizlik: En Üst %20 / Ortalama, Düzey 2;Ekonomi;2024;1,588058;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: En Alt %20 / Ortalama, Düzey 2;Ekonomi;2024;0,547916;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
-TR;Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), Düzey 2;Ekonomi;2024;2,898362;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR2;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,007917;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR3;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,012814;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR4;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,014624;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR5;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,034732;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR6;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,016496;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR7;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,005515;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR8;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,008002;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR9;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,006167;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,024911;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,037106;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2024;0,012387;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR;Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri Arası;Ekonomi;2024;0,029125;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri İçi;Ekonomi;2024;0,014889;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Bölgeler Arası Farkın Toplam Eşitsizlikteki Payı (%);Ekonomi;2024;66,172634;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Theil Endeksi, Düzey 2 (Kişi Başına GSYH);Ekonomi;2024;0,054553;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, Düzey 2;Ekonomi;2024;1,095863;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, Düzey 2;Ekonomi;2024;3,75599;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Değişim Katsayısı, Düzey 2;Ekonomi;2024;0,340334;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR10;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;160,628237;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;110,438683;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;94,174898;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR31;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;112,645092;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR32;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;88,498781;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR33;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;82,734582;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR41;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;100,663192;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR42;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;127,272024;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR51;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;144,716383;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR52;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;79,874702;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR61;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;105,087715;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR62;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;78,901239;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR63;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;68,580991;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR71;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;77,020177;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR72;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;74,765958;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR81;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;71,752927;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR82;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;76,05961;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR83;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;67,597014;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR90;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;65,395763;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA1;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;69,29477;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA2;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;50,227445;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB1;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;70,612426;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB2;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;45,661278;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC1;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;63,148686;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC2;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;42,765887;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC3;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2024;52,289234;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR;Bölgesel Eşitsizlik: En Üst %20 / Ortalama, Düzey 2;Ekonomi;2024;1,563015;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: En Alt %20 / Ortalama, Düzey 2;Ekonomi;2024;0,553616;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), Düzey 2;Ekonomi;2024;2,823286;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Theil Endeksi, İller (Kişi Başına GSYH);Ekonomi;2025;0,042292;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, İller;Ekonomi;2025;1,022766;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, İller;Ekonomi;2025;4,319871;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Değişim Katsayısı, İller;Ekonomi;2025;0,299834;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR100;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;159,882157;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR211;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;113,377838;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR212;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;83,817278;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR213;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;101,40594;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR221;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;91,859736;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR222;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;98,03563;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR310;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;111,943214;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR321;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;80,164605;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR322;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;81,677445;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR323;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;103,799172;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR331;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;88,057626;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR332;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;67,05066;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR333;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;81,198211;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR334;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;79,502352;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR411;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;96,671946;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR412;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;104,252241;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR413;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;107,451846;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR421;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;152,179431;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR422;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;93,175566;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR423;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;88,10436;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR424;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;107,130164;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR425;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;94,636776;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR510;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;151,398804;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR521;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;76,635902;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR522;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;91,902273;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR611;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;111,908513;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR612;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;77,922489;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR613;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;79,153666;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR621;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;68,306603;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR622;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;85,311649;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR631;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;80,405411;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR632;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;71,988381;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR633;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;58,552335;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR711;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;93,375375;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR712;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;80,016707;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR713;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;69,116194;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR714;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;72,24164;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR715;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;68,335148;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR721;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;80,743464;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR722;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;70,303715;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR723;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;60,890438;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR811;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;73,525848;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR812;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;79,443025;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR813;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;67,052479;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR821;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;82,257144;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR822;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;86,87822;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR823;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;65,889445;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR831;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;76,277981;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR832;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;53,80407;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR833;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;75,961337;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR834;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;66,470962;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR901;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;72,361694;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR902;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;59,833185;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR903;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;63,477603;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR904;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;73,908256;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR905;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;81,160992;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR906;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;62,069704;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA11;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;65,578117;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA12;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;82,556718;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA13;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;69,104861;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;38,497961;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;60,07497;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA23;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;58,805735;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA24;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;75,492317;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB11;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;82,274634;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB12;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;70,168271;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB13;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;57,590929;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB14;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;99,09792;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;41,536516;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;44,57381;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB23;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;46,518032;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB24;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;59,829826;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC11;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;60,513907;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC12;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;61,022805;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC13;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;49,383922;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;37,010866;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;48,948483;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC31;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;49,318718;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC32;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;47,611665;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC33;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;57,826278;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC34;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;55,352031;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR;Bölgesel Eşitsizlik: En Üst %20 / Ortalama, İller;Ekonomi;2025;1,58953;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: En Alt %20 / Ortalama, İller;Ekonomi;2025;0,524064;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), İller;Ekonomi;2025;3,033084;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR1;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,0;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR2;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,005078;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR3;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,011915;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR4;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,014626;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR5;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,043925;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR6;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,016281;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR7;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,007744;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR8;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,00811;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR9;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,006028;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,022048;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,04331;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC;Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);Ekonomi;2025;0,009949;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR;Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri Arası;Ekonomi;2025;0,026919;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri İçi;Ekonomi;2025;0,015373;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Bölgeler Arası Farkın Toplam Eşitsizlikteki Payı (%);Ekonomi;2025;63,651136;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Theil Endeksi, Düzey 2 (Kişi Başına GSYH);Ekonomi;2025;0,053881;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, Düzey 2;Ekonomi;2025;1,099268;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, Düzey 2;Ekonomi;2025;3,795243;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Değişim Katsayısı, Düzey 2;Ekonomi;2025;0,338788;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR10;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;159,882157;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR21;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;104,927366;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR22;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;93,76268;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR31;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;111,943214;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR32;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;88,417646;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR33;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;80,841269;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR41;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;98,751193;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR42;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;123,426083;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR51;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;151,398804;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR52;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;78,112643;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR61;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;104,929045;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR62;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;76,142816;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR63;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;73,884329;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR71;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;76,607638;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR72;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;74,972925;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR81;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;73,665211;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR82;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;78,792946;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR83;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;70,341634;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR90;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;67,51912;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA1;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;69,669168;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRA2;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;51,037384;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB1;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;74,880716;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRB2;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;45,317778;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC1;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;59,917978;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC2;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;42,126988;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TRC3;Kişi Başına GSYH Endeksi (Türkiye=100);Ekonomi;2025;51,610087;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;
+TR;Bölgesel Eşitsizlik: En Üst %20 / Ortalama, Düzey 2;Ekonomi;2025;1,575678;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: En Alt %20 / Ortalama, Düzey 2;Ekonomi;2025;0,561217;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
+TR;Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), Düzey 2;Ekonomi;2025;2,807607;"Platform hesaplaması (TÜİK kişi başına GSYH ve nüfus; OECD Tablo 2.2 yöntemi)";;hayir
