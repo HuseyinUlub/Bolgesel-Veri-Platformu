@@ -58,6 +58,12 @@ function eskiSayfalariKopyala() {
         force: false,
         filter: (s) => !s.includes(' - Kopya'),
       });
+      // public/ altından olduğu gibi kopyalanan sayfalar (Kalkınma Okuryazarlığı) Vite'ın HTML işleminden geçmez;
+      // paylaşım etiketleri burada eklenir (etiketi olana dokunulmaz)
+      for (const f of readdirSync(out).filter((x) => x.endsWith('.html'))) {
+        const yol = resolve(out, f), eski = readFileSync(yol, 'utf8'), yeni = etiketEkle(eski, f);
+        if (yeni !== eski) writeFileSync(yol, yeni);
+      }
       console.log(`[eski-sayfalar] ${n} eski sayfa + data/ kopyalandı (${ESKI_SITE}).`);
     },
   };
