@@ -17,7 +17,7 @@ import { geoMercator, geoPath } from 'd3-geo';
 import { araclarMenusu } from '../lib/menu.js';
 import { SITE } from '../site.config.js';
 import { esc } from '../lib/format.js';
-import { geometri, kategoriVerisi } from '../lib/data.js';
+import { geometri, kategoriVerisi, manifest } from '../lib/data.js';
 import { TOPRAK } from '../lib/motifler.js';
 import { AJANSLAR, DUZEY1, d1Kodu } from '../lib/ajanslar.js';
 
@@ -27,6 +27,17 @@ const RENKLER = [TOPRAK.kiremit, TOPRAK.hardal, TOPRAK.adacayi, TOPRAK.ismavi];
 
 $('#site-baslik').textContent = SITE.baslik;
 araclarMenusu($('#araclar'));
+
+// Kapsam sayıları manifestten üretilir; böylece Hakkında, Veri Kataloğu ve ana sayfa aynı envanteri gösterir.
+manifest().then((M) => {
+  const tum = M.kategoriler.flatMap((k) => k.gostergeler);
+  const say = (d) => tum.filter((g) => g.duzeyler.includes(d)).length.toLocaleString('tr-TR');
+  const ska = M.kategoriler.find((k) => k.ad === 'Sürdürülebilir Kalkınma')?.gostergeler.length ?? 0;
+  $('#kapsam-ozet').textContent = `${M.kategoriler.length} kategoride ${tum.length.toLocaleString('tr-TR')} gösterge serisi;`;
+  $('#kapsam-duzey').textContent = `Gösterge serilerinin ${say('province')} tanesi il, ${say('region26')} tanesi Düzey 2, ${say('region12')} tanesi Düzey 1, `
+    + `${say('district')} tanesi ilçe düzeyinde yayımlanmaktadır; ${ska.toLocaleString('tr-TR')} seri yalnızca ülke düzeyindeki Sürdürülebilir Kalkınma Amaçları göstergeleri ve alt kırılımlarıdır. `
+    + 'Bir gösterge birden fazla düzeyde yer alabildiğinden bu sayılar toplanmaz.';
+}).catch(() => {});
 
 
 

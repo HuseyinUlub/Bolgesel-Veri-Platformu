@@ -3,7 +3,7 @@
 .acilis-ara { padding-top: 24px; border-top: 1px solid var(--cizgi); }
 
 /* özet rakamlar */
-.vt-rakamlar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; margin: 36px 0 0; border-top: 1px solid var(--cizgi); }
+.vt-rakamlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0; margin: 36px 0 0; border-top: 1px solid var(--cizgi); }
 .vt-rakamlar div { padding: 16px 12px 4px 0; }
 .vt-rakamlar dt { font-family: var(--es-aralik); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--soluk); }
 .vt-rakamlar dd { margin: 4px 0 0; font-size: clamp(24px, 3.2vw, 34px); font-weight: 600; line-height: 1.1; color: var(--metin); }

@@ -137,6 +137,12 @@ function baslat({ V, M }) {
     return { r: sxy / Math.sqrt(sxx * syy), n: c.length, egim: sxy / sxx, kes: my - (sxy / sxx) * mx };
   }
   const tikB = (t) => { const d = t.length > 1 ? Math.max(0, d3.precisionFixed(Math.abs(t[1] - t[0]))) : 0; return (v) => nf(v, Math.min(d, 3)); };
+  // Toplanabilir gösterge (sayım, tutar): birimlerin toplamı Türkiye değerinin %80–120'si arasında
+  const toplanir = (g, v, tr) => tr != null && tr > 0 && v.length > 5 && Math.abs(d3.sum(v, ([x]) => x) / tr - 1) < 0.2;
+  // Eşit değerler aynı sırayı alır (1, 2, 2, 4); yon = -1 ise küçük değer 1. sıradadır
+  // Güçlü ve zayıf yanlar özetine alınmayan hassas göstergeler (tabloda yer almaya devam eder)
+  const HASSAS = /[iİ]ntihar|[bB]oşanma|[cC]inayet|[sS]uç|[hH]ırsız|[şŞ]iddet|[gG]asp|[yY]aralama/;
+  const siraE = (a, yon = 1) => a.map((x) => (x == null ? null : 1 + a.filter((y) => y != null && (yon === -1 ? y < x : y > x)).length));
   const sira = (a) => { const s = gecerli(a).sort((p, q) => q[0] - p[0]); const r = Array(a.length).fill(null); s.forEach(([, i], k) => (r[i] = k + 1)); return r; };
   const spearman = (x, y) => { const keep = x.map((v, i) => v != null && y[i] != null); const fx = x.map((v, i) => (keep[i] ? v : null)), fy = y.map((v, i) => (keep[i] ? v : null)); return pearson(sira(fx), sira(fy)); };
   const ortakYillar = (a, b) => a.yillar.filter((y) => b.yillar.includes(y));
@@ -419,9 +425,19 @@ function baslat({ V, M }) {
         const b = pearson(a0, d);
         const r0 = sira(a0), r1 = sira(a1);
         const sirDeg = gecerli(r0).map(([x, i]) => [r1[i] == null ? null : x - r1[i], i]).filter(([x]) => x != null).sort((p, q) => q[0] - p[0]);
-        bul.push(`<div class="kart vurgulu"><h3>Değişimin özeti</h3><p>${t0}–${y} döneminde ${g.nominal ? 'Türkiye ortalamasına göre göreli düzeyi' : 'değeri'} en çok artan ${tek} <strong>${esc(ad(sl[0][1]))}</strong> (${isr(sl[0][0], dd)}), en çok azalan ${tek} <strong>${esc(ad(sl.at(-1)[1]))}</strong> (${isr(sl.at(-1)[0], dd)}) olmuştur. ${sl.filter(([x]) => x > 0).length} ${tek}de artış, ${sl.filter(([x]) => x < 0).length} ${tek}de azalış görülmüştür.</p>
-          <div class="ikili"><div><div class="alt-b">En çok artan</div><div class="liste">${sl.slice(0, 5).map(([x, i]) => `<span>${esc(ad(i))}</span><span>${isr(x, dd)}</span>`).join('')}</div></div>
-          <div><div class="alt-b">En çok azalan</div><div class="liste">${sl.slice(-5).reverse().map(([x, i]) => `<span>${esc(ad(i))}</span><span>${isr(x, dd)}</span>`).join('')}</div></div></div></div>`);
+        // Liste başlıkları değişimin yönüne göre: hepsi artmışsa "en az artan", hepsi azalmışsa "en az azalan"
+        const nArt = sl.filter(([x]) => x > 0).length, nAz = sl.filter(([x]) => x < 0).length;
+        const ustAd = nArt ? 'En çok artan' : 'En az azalan', altAd = nAz ? 'En çok azalan' : 'En az artan';
+        const ozet = nArt && nAz
+          ? `en çok artan ${tek} <strong>${esc(ad(sl[0][1]))}</strong> (${isr(sl[0][0], dd)}), en çok azalan ${tek} <strong>${esc(ad(sl.at(-1)[1]))}</strong> (${isr(sl.at(-1)[0], dd)}) olmuştur. ${nArt} ${tek}de artış, ${nAz} ${tek}de azalış görülmüştür.`
+          : nArt
+            ? `bütün ${cogul}de artış görülmüştür; en çok artan ${tek} <strong>${esc(ad(sl[0][1]))}</strong> (${isr(sl[0][0], dd)}), en az artan ${tek} <strong>${esc(ad(sl.at(-1)[1]))}</strong> (${isr(sl.at(-1)[0], dd)}) olmuştur.`
+            : nAz
+              ? `bütün ${cogul}de azalış görülmüştür; en az azalan ${tek} <strong>${esc(ad(sl[0][1]))}</strong> (${isr(sl[0][0], dd)}), en çok azalan ${tek} <strong>${esc(ad(sl.at(-1)[1]))}</strong> (${isr(sl.at(-1)[0], dd)}) olmuştur.`
+              : `hiçbir ${tek}de değişim görülmemiştir.`;
+        bul.push(`<div class="kart vurgulu"><h3>Değişimin özeti</h3><p>${t0}–${y} döneminde ${g.nominal ? 'Türkiye ortalamasına göre göreli düzeyi' : 'değeri'} ${ozet}</p>
+          <div class="ikili"><div><div class="alt-b">${ustAd}</div><div class="liste">${sl.slice(0, 5).map(([x, i]) => `<span>${esc(ad(i))}</span><span>${isr(x, dd)}</span>`).join('')}</div></div>
+          <div><div class="alt-b">${altAd}</div><div class="liste">${sl.slice(-5).reverse().map(([x, i]) => `<span>${esc(ad(i))}</span><span>${isr(x, dd)}</span>`).join('')}</div></div></div></div>`);
         if (b && sl.length >= 10) bul.push(`<div class="kart"><h3>Yakınsama</h3><p>${t0} düzeyi ile sonraki değişim arasındaki ilişki katsayısı <strong>${nf(b.r, 2)}</strong>. ${b.r < -0.3 ? `Başlangıçta düşük düzeyde olan ${cogul} daha çok artmıştır; ${cogul} birbirine yaklaşmaktadır (β-yakınsama).` : b.r > 0.3 ? `Başlangıçta yüksek düzeyde olan ${cogul} daha çok artmıştır; aradaki fark açılmaktadır (ıraksama).` : 'Başlangıç düzeyi ile değişim arasında belirgin bir ilişki bulunmamaktadır.'}</p></div>`);
         bul.push(`<div class="kart"><h3>Sıralamada en çok yer değiştirenler</h3><div class="ikili"><div><div class="alt-b">Yükselen</div><div class="liste">${sirDeg.slice(0, 5).map(([, i]) => `<span>${esc(ad(i))}</span><span>${r0[i]}. → ${r1[i]}.</span>`).join('')}</div></div>
           <div><div class="alt-b">Gerileyen</div><div class="liste">${sirDeg.slice(-5).reverse().map(([, i]) => `<span>${esc(ad(i))}</span><span>${r0[i]}. → ${r1[i]}.</span>`).join('')}</div></div></div></div>`);
@@ -436,13 +452,13 @@ function baslat({ V, M }) {
       lejant = DO.lejant;
       baslik = `${g.ad}, ${y}`;
       alt = `${g.birim ? `${g.birim} · ` : ''}${v.length} ${tek}${tr != null ? ` · Türkiye: ${dg(g, tr)}` : ''}`;
-      etiket = (i) => `<strong>${esc(ad(i))}</strong><br>${a[i] == null ? 'veri yok' : dg(g, a[i])}<br><small>${a[i] == null ? '' : `${v.findIndex((x) => x[1] === i) + 1}. sıra / ${v.length}`}${mo?.sinif[i] && mo.sinif[i] !== 'NS' ? ` · ${KUME[mo.sinif[i]][1].toLocaleLowerCase('tr')}` : ''} · ayrıntı için tıklayın</small>`;
+      etiket = (i) => `<strong>${esc(ad(i))}</strong><br>${a[i] == null ? 'veri yok' : dg(g, a[i])}<br><small>${a[i] == null ? '' : `${siraE(a)[i]}. sıra / ${v.length}`}${mo?.sinif[i] && mo.sinif[i] !== 'NS' ? ` · ${KUME[mo.sinif[i]][1].toLocaleLowerCase('tr')}` : ''} · ayrıntı için tıklayın</small>`;
 
-      const oran = v.at(-1)[0] > 0 ? v[0][0] / v.at(-1)[0] : null;
+      const oran = v.at(-1)[0] > 0 && !toplanir(g, v, tr) ? v[0][0] / v.at(-1)[0] : null;
       const gi = gini(a), c = cv(a);
       bul.push(`<div class="kart vurgulu"><h3>Özet</h3><div class="sayilar"><div><b>${tr != null ? nf(tr, g.ond) : nf(ort(a), g.ond)}</b><span>${tr != null ? 'Türkiye' : `${tek} ortalaması`}${g.birim ? ` (${esc(g.birim)})` : ''}</span></div>
-        <div><b>${oran ? `${nf(oran, 1)} kat` : '–'}</b><span>en yüksek / en düşük</span></div><div><b>${gi != null ? nf(gi, 2) : nf(c, 2)}</b><span>${gi != null ? 'Gini (0 = eşit)' : 'değişim katsayısı'}</span></div></div>
-        <p>En yüksek değer <strong>${esc(ad(v[0][1]))}</strong> (${dg(g, v[0][0])}), en düşük değer <strong>${esc(ad(v.at(-1)[1]))}</strong> (${dg(g, v.at(-1)[0])}) ${BULUNMA[dz]}.${tr != null ? ` ${v.filter(([x]) => x > tr).length} ${tek} Türkiye değerinin üzerindedir.` : ''}</p>
+        ${toplanir(g, v, tr) ? `<div><b>%${nf(100 * d3.sum(v.slice(0, 5), ([x]) => x) / tr, 1)}</b><span>ilk beş ${tek}in Türkiye içindeki payı</span></div>` : `<div><b>${oran ? `${nf(oran, 1)} kat` : '–'}</b><span>en yüksek / en düşük</span></div>`}<div><b>${gi != null ? nf(gi, 2) : nf(c, 2)}</b><span>${gi != null ? 'Gini (0 = eşit)' : 'değişim katsayısı'}</span></div></div>
+        <p>En yüksek değer <strong>${esc(ad(v[0][1]))}</strong> (${dg(g, v[0][0])}), en düşük değer <strong>${esc(ad(v.at(-1)[1]))}</strong> (${dg(g, v.at(-1)[0])}) ${BULUNMA[dz]}.${tr != null ? (toplanir(g, v, tr) ? ` İlk beş ${tek} Türkiye toplamının %${nf(100 * d3.sum(v.slice(0, 5), ([x]) => x) / tr, 1)}'ini oluşturmaktadır; en yüksek değerli ${tek}in payı %${nf((100 * v[0][0]) / tr, 1)}'dir.` : ` ${v.filter(([x]) => x > tr).length} ${tek} Türkiye değerinin üzerindedir.`) : ''}</p>
         <div class="ikili"><div><div class="alt-b">En yüksek 5</div><div class="liste">${v.slice(0, 5).map(([x, i]) => `<span>${esc(ad(i))}</span><span>${nf(x, g.ond)}</span>`).join('')}</div></div>
         <div><div class="alt-b">En düşük 5</div><div class="liste">${v.slice(-5).reverse().map(([x, i]) => `<span>${esc(ad(i))}</span><span>${nf(x, g.ond)}</span>`).join('')}</div></div></div></div>`);
       if (mo) {
@@ -475,7 +491,7 @@ function baslat({ V, M }) {
     if (gs.secili != null && B[gs.secili]) {
       const i = gs.secili;
       const kom = (K.komsu?.[i] ?? []).map((j) => a[j]).filter((x) => x != null);
-      bul.unshift(`<div class="kart"><h3>Seçili ${tek}</h3><p><strong>${esc(ad(i))}</strong>: ${a[i] == null ? 'veri yok' : `${dg(g, a[i])} · ${v.findIndex((x) => x[1] === i) + 1}. sıra / ${v.length}`}<br>
+      bul.unshift(`<div class="kart"><h3>Seçili ${tek}</h3><p><strong>${esc(ad(i))}</strong>: ${a[i] == null ? 'veri yok' : `${dg(g, a[i])} · ${siraE(a)[i]}. sıra / ${v.length}`}<br>
         ${kom.length ? `Komşuların ortalaması ${nf(d3.mean(kom), g.ond)}` : ''}${dz === 'il' ? ` · ${esc(V.bolgeler[IL[i].b])} ortalaması ${nf(ort(a.map((x, j) => (IL[j].b === IL[i].b ? x : null))), g.ond)}` : ''}</p>
         <p>${dz === 'il' ? `<button class="bag" type="button" data-yer="${i}">${esc(ad(i))} ilinin bütün göstergelerini aç</button> · ` : ''}<button class="bag" type="button" data-temizle="1">seçimi kaldır</button></p></div>`);
     }
@@ -848,16 +864,17 @@ function baslat({ V, M }) {
     gruplar.forEach(([grup, l], gi) => {
       let satir = '';
       l.forEach((g) => {
-        const y = g.yillar.at(-1), a = deger(g, y), r = sira(a), n = a.filter((v) => v != null).length;
-        const y5 = g.yillar.filter((yy) => yy <= y - 5).at(-1);
-        const r5 = y5 != null ? sira(deger(g, y5))[i] : null;
+        const y = g.yillar.at(-1), a = deger(g, y), r = siraE(a), n = a.filter((v) => v != null).length;
+        // karşılaştırma yılı: 5 yıl önce; o yıl yoksa en fazla 7 yıl öncesine kadar en yakın yıl
+        const y5 = g.yillar.filter((yy) => yy <= y - 5 && yy >= y - 7).at(-1);
+        const r5 = y5 != null ? siraE(deger(g, y5))[i] : null;
         const fark = r5 != null && r[i] != null ? r5 - r[i] : null;
         const x = d3.scaleLinear().domain(d3.extent(a.filter((v) => v != null))).range([4, 156]);
         const serit = `<svg class="serit" viewBox="0 0 160 16">${a.map((v) => (v == null ? '' : `<line x1="${x(v)}" x2="${x(v)}" y1="4" y2="12" stroke="var(--soluk)" stroke-opacity=".45"/>`)).join('')}${g.tr[y] != null ? `<line x1="${x(g.tr[y])}" x2="${x(g.tr[y])}" y1="1" y2="15" stroke="var(--ikincil)" stroke-dasharray="2 2"/>` : ''}${a[i] != null ? `<circle cx="${x(a[i])}" cy="8" r="4.5" fill="var(--vurgu)" stroke="var(--zemin)"/>` : ''}</svg>`;
         satir += `<tr><td>${esc(g.ad)} <span class="not">${y}</span></td><td class="say">${a[i] == null ? '–' : dg(g, a[i])}</td><td class="say">${r[i] ?? '–'}${r[i] ? ` / ${n}` : ''}</td><td>${serit}</td>
           <td class="say">${fark == null ? '<span class="not">–</span>' : fark === 0 ? '<span class="not">aynı</span>' : `<span class="degisim ${!g.yon ? '' : fark * g.yon > 0 ? 'art' : 'az'}">${fark > 0 ? '▲' : '▼'} ${Math.abs(fark)}</span> <span class="not">${y5} yılına göre</span>`}</td></tr>`;
         yerSatir.push([grup, g.ad, g.birim, y, a[i] ?? '', r[i] ?? '', n, g.tr[y] ?? '', y5 ?? '', r5 ?? '']);
-        if (g.yon && r[i]) { const yuzde = g.yon === 1 ? 1 - (r[i] - 1) / (n - 1) : (r[i] - 1) / (n - 1); guclu.push({ g, yuzde, r: r[i], n }); }
+        if (g.yon && r[i] && !HASSAS.test(g.ad)) { const rIyi = siraE(a, g.yon)[i]; guclu.push({ g, yuzde: 1 - (rIyi - 1) / (n - 1), r: rIyi, n }); }
       });
       html += `<details class="yer-grup"${gi < 2 ? ' open' : ''}><summary>${esc(grup)} <span>${l.length} gösterge</span></summary><table class="yer-tablo">${bas}${satir}</tbody></table></details>`;
     });
@@ -869,8 +886,8 @@ function baslat({ V, M }) {
     const uz = IL.map((_, j) => { if (j === i) return [Infinity, j]; let t = 0, n = 0; Z.forEach((z) => { if (z[i] != null && z[j] != null) { t += (z[i] - z[j]) ** 2; n++; } }); return [Math.sqrt(t / n), j]; }).sort((a, b) => a[0] - b[0]);
     const bul = [];
     bul.push(`<div class="kart vurgulu"><h3>Güçlü ve zayıf yanlar</h3><p class="not">İyi yönü belli olan ${guclu.length} gösterge içinde konum · sıra en iyiden başlar</p>
-      <div class="ikili"><div><div class="alt-b">Öne çıktığı</div><div class="liste">${guclu.slice(0, 4).map((o) => `<span>${esc(o.g.ad)}</span><span>${o.g.yon === 1 ? o.r : o.n - o.r + 1}. / ${o.n}</span>`).join('')}</div></div>
-      <div><div class="alt-b">Geride kaldığı</div><div class="liste">${guclu.slice(-4).reverse().map((o) => `<span>${esc(o.g.ad)}</span><span>${o.g.yon === 1 ? o.r : o.n - o.r + 1}. / ${o.n}</span>`).join('')}</div></div></div></div>`);
+      <div class="ikili"><div><div class="alt-b">Öne çıktığı</div><div class="liste">${guclu.slice(0, 4).map((o) => `<span>${esc(o.g.ad)}</span><span>${o.r}. / ${o.n} <small class="not">${o.g.yon === 1 ? 'en yüksekten' : 'en düşükten'}</small></span>`).join('')}</div></div>
+      <div><div class="alt-b">Geride kaldığı</div><div class="liste">${guclu.slice(-4).reverse().map((o) => `<span>${esc(o.g.ad)}</span><span>${o.r}. / ${o.n} <small class="not">${o.g.yon === 1 ? 'en yüksekten' : 'en düşükten'}</small></span>`).join('')}</div></div></div></div>`);
     bul.push(`<div class="kart"><h3>Benzer iller</h3><p class="not">${G.length} göstergenin tamamında en yakın profile sahip iller</p><div class="liste">${uz.slice(0, 5).map(([d, j]) => `<span><button class="bag" type="button" data-il="${j}">${esc(ilAd(j))}</button></span><span>${esc(V.bolgeler[IL[j].b])}</span>`).join('')}</div></div>`);
     bul.push(`<div class="kart"><h3>Bağlam</h3><p>${esc(ilAd(i))}, ${esc(V.bolgeler[IL[i].b])} bölgesinde yer almakta ve OECD sınıflamasında <strong>${esc(V.oecdSinif[IL[i].o] ?? '–')}</strong> iller arasında bulunmaktadır. Nüfusu ${nf(IL[i].n)} kişidir.</p></div>`);
     document.getElementById('y-bulgular').innerHTML = bul.join('');
@@ -915,7 +932,7 @@ function baslat({ V, M }) {
     const renkler = paletRenk(SIRALI[o.palet].r, n);
     const s = [lo, ...esik, hi];
     const ad = d3.range(n).map((k) => `${k === 0 ? dg(g, s[0]) : nf(s[k], g.ond)} – ${k === n - 1 ? dg(g, s[n]) : nf(s[k + 1], g.ond)}`);
-    const not = esit ? 'eşit aralıklı sınıflar' : n === 5 ? 'beşte birlik dilimler' : `${n} dilim · her sınıfta yaklaşık eşit sayıda birim`;
+    const not = `${esit ? 'eşit aralıklı sınıflar' : n === 5 ? 'beşte birlik dilimler' : `${n} dilim · her sınıfta yaklaşık eşit sayıda birim`} · sınır değer üst sınıfa dahildir`;
     return { esik, renkler, uyari: o.yontem === 'tr' ? 'Bu gösterge ve yıl için Türkiye değeri bulunmadığından dilimler kullanılmaktadır.' : '', lejant: ad.map((x, i) => kutu(renkler[i], x)).join('') + `<span class="not">${not}</span>` };
   }
 

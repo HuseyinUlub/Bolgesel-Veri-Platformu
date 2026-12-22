@@ -223,5 +223,17 @@
     return { svg, x };
   };
 
+  /* ---------- bağlantıyla gelinen başlığa yeniden kaydırma ----------
+     Grafikler veri yüklendikçe çizildiğinden sayfa uzar ve tarayıcının ilk kaydırdığı yer kayar
+     (ör. #yigilma bağlantısı net göç bölümünde açılıyordu). Yükleme bitene kadar hedef başlık izlenir. */
+  if (location.hash.length > 1) {
+    const hedef = () => document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    let kullanici = false;
+    ['wheel', 'touchstart', 'keydown'].forEach((t) => addEventListener(t, () => { kullanici = true; }, { once: true, passive: true }));
+    const git = () => { const el = hedef(); if (el && !kullanici) el.scrollIntoView({ block: 'start' }); };
+    [300, 900, 1800, 3000].forEach((ms) => setTimeout(git, ms));
+    addEventListener('load', git);
+  }
+
   OK.hata = (sel, e) => { const el = document.querySelector(sel); if (el) el.textContent = 'Veri yüklenemedi.'; console.error(e); };
 })();

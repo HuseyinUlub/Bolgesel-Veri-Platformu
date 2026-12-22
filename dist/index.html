@@ -5,9 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Türkiye Bölgesel Veri Analizleri</title>
+    <meta name="claude:search" content="Türkiye'nin il ve bölgelerine ait ekonomik, sosyal ve demografik göstergeleri harita, grafik ve anlatı bölümleriyle sunan bölgesel veri platformu. Ziyaretçi illerin öne çıkan göstergelerini, bölgesel farkları, il profillerini ve Avrupa bölgeleriyle karşılaştırmayı inceler; Analiz Masası ve Veri Kataloğu üzerinden göstergeleri haritada açar ve indirir. Kalkınma atlası, bölgesel istatistik portalı.">
     <meta name="description" content="Türkiye'nin bölgelerini Avrupa'nın Düzey 2 bölgeleriyle karşılaştıran göstergeler: gelir, ülke içi farklılık, yakınsama, yaş yapısı, nüfus ve kadın istihdamı.">
     <link rel="icon" href="./img/logo.png">
-  <script type="module" crossorigin src="./assets/index-bB9QYRc1.js"></script>
+  <script type="module" crossorigin src="./assets/index-DuHfwSOb.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/data-B3yXcaFA.js">
   <link rel="modulepreload" crossorigin href="./assets/rgb-DXzo8kLL.js">
   <link rel="modulepreload" crossorigin href="./assets/line-Dbmr-pGg.js">
@@ -15,7 +16,7 @@
   <link rel="modulepreload" crossorigin href="./assets/mercator-hIVB87-V.js">
   <link rel="stylesheet" crossorigin href="./assets/data-TMpkceY5.css">
   <link rel="stylesheet" crossorigin href="./assets/line-By6ATAKY.css">
-  <link rel="stylesheet" crossorigin href="./assets/index-b9uATAzH.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BNi0S4Ec.css">
   <link rel="stylesheet" crossorigin href="./assets/latin-ext-500-Dl550LbO.css">
 </head>
 
@@ -211,7 +212,8 @@
                     <h3>İllerin Ön Sıralarda Yer Aldığı Göstergeler</h3>
                     <p class="vt-giris">Türkiye haritası her ilin bir karo ile gösterildiği sade bir biçimde düzenlenmiştir. Her karoda,
                         ilin 81 il arasında en üst sırada yer aldığı gösterge yer almaktadır (Ordu'da bal üretimi, Van'da koyun
-                        sayısı, Antalya'da örtü altı tarım, Sinop'ta ortanca yaş gibi).</p>
+                        sayısı, Antalya'da yerli turist gecelemesi, Konya'da tahıl üretimi gibi). Yalnızca yüksek (ya da düşük) değerin
+                        olumlu sayıldığı veya ilin üretim gücünü gösterdiği göstergeler kullanılmaktadır.</p>
                 </header>
                 <div class="vt-secim vt-filtre" role="group" aria-label="Kategori"></div>
                 <p class="vt-cumle"></p>
@@ -222,10 +224,10 @@
                 <div class="vt-lejant-yer"></div>
                 <p class="vt-kaynak">Kaynak: TÜİK, Hesaplama: Platform</p>
                 <details class="yontem"><summary>Veri ve Yöntem</summary><div class="yontem-metin">
-                    <p><b>Veri:</b> TÜİK il düzeyi göstergeleri arasından seçilmiş 111 gösterge (tarım, hayvancılık, ekonomi,
+                    <p><b>Veri:</b> TÜİK il düzeyi göstergeleri arasından seçilmiş 90'ı aşkın gösterge (tarım, hayvancılık, ekonomi,
                     sanayi, nüfus, sağlık, eğitim, kültür, turizm, ulaşım, çevre…), her birinin en son yılı. Bazı sayılar
                     (üniversite öğrencisi, tiyatro seyircisi, turist gecelemesi gibi) bin kişi başına çevrilir.</p>
-                    <p><b>Yöntem:</b> Her gösterge için 81 il sıralanır; "yüksek iyi" olanlarda büyükten küçüğe, bebek ölüm hızı ya
+                    <p><b>Yöntem:</b> Ortanca yaş, doğurganlık hızı, hanehalkı büyüklüğü, nüfus yoğunluğu, kır ve kent nüfus payları, evlenme ve boşanma hızı gibi tek başına olumlu ya da olumsuz sayılmayan göstergeler ile son yılı 2022'den eski göstergeler kullanılmaz. Her gösterge için 81 il sıralanır; "yüksek iyi" olanlarda büyükten küçüğe, bebek ölüm hızı ya
                     da işsizlik gibi "düşük iyi" olanlarda küçükten büyüğe. Her ile, en üst sırada yer aldığı gösterge atanır;
                     aynı gösterge iki ile verilmez (Macar yöntemiyle, sıranın karesini en küçükleyen atama). Ankara ve Kocaeli
                     için birinci oldukları göstergeler arasından en tanıtıcı olanı elle seçildi. Karo yerleşimi, il merkezlerinin
@@ -280,7 +282,7 @@
                     <p><b>Veri:</b> TÜİK il göstergelerinin en son yılı: ortanca yaş, ortalama hanehalkı büyüklüğü, net göç hızı,
                     üniversite mezunu oranı ve bin kişiye otomobil (2025); doğurganlık, kişi başı GSYH, kişi başı ihracat, okul
                     öncesi okullaşma, bin kişiye hekim ve sabit genişbant aboneliği (2024); doğuşta beklenen yaşam süresi (2023).</p>
-                    <p><b>Yöntem:</b> Sıra, değeri büyükten küçüğe dizilmiş 81 il içindeki yerdir; "yüksek iyi" yargısı taşımaz.
+                    <p><b>Yöntem:</b> Satırlardaki sıra, değeri büyükten küçüğe dizilmiş 81 il (ya da 26 bölge) içindeki yerdir; eşit değerler aynı sırayı alır. Özet metindeki güçlü yönler ve gelişim alanları yalnızca yönü belli göstergelerden seçilir ve sıra en iyi değerden başlar; ortanca yaş, doğurganlık hızı, hanehalkı büyüklüğü ve otomobil sahipliği tek başına olumlu ya da olumsuz sayılmadığından bu değerlendirmeye girmez.
                     Kişi başı ihracat çok çarpık dağıldığı için logaritmik ölçekte çizilir. Türkiye değeri TÜİK'in ülke değeridir;
                     kişi başı ihracatta toplam ihracat ÷ toplam nüfus. Benzer iller: on iki gösterge standartlaştırılır (ihracat
                     log alınarak) ve iller arasındaki Öklid uzaklığına göre en yakın üç il seçilir.</p>
@@ -313,7 +315,7 @@
         T.C. Sanayi ve Teknoloji Bakanlığı, Kalkınma Ajansları Genel Müdürlüğü.
         Veriler: TÜİK, Eurostat, OECD ve ilgili kurumlar.
     </footer>
-
+
 </body>
 
 </html>

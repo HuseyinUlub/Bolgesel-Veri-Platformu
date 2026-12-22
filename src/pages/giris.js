@@ -3,8 +3,7 @@
  *
  * Solda yapışkan görsel, sağda adım kartları. Her adım { baslik, metin(v) → html, gorsel(v) } şeklindedir;
  * gorsel(v) figürün başlığını, alt başlığını, lejantını ve kaynağını ayarlayıp ilgili çiziciyi çağırır.
- * Son adımdan sonra "geçiş" bölümü gelir: okur kaydırmayı sürdürdükçe dolan bir çubuk,
- * dolunca Analiz Masası'na geçer; yukarı kaydırılırsa geçiş iptal olur.
+ * Son adımdan sonra "geçiş" bölümü gelir: Analiz Masası'na giden bir düğme (otomatik geçiş yoktur).
  *
  * Veri: public/veri/giris.json (tools/uluslararasi/giris_verisi.py), Avrupa NUTS 2 geometrisi
  * (Eurostat/GISCO, EPSG:3035) ve sitenin Düzey 2 geometrisi.
@@ -671,8 +670,6 @@ function sayfayiKur() {
         <p class="ust-etiket">Devam</p>
         <h2>Bütün göstergeler Analiz Masası'nda</h2>
         <p>İller, Düzey 1 ve Düzey 2 bölgeleri ile OECD kentleri için 2.400'ü aşkın gösterge; harita, sıralama, zaman serisi ve veriden hesaplanan bulgularla.</p>
-        <div class="gecis-cubuk" role="progressbar" aria-label="Analiz Masası'na geçiş" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
-        <p class="gecis-not">Kaydırmaya devam edildiğinde Analiz Masası açılacaktır.</p>
         <a class="kesfet gecis-dugme" href="analiz.html">Analiz Masası'na git →</a>
       </div>
     </section>`;
@@ -735,51 +732,6 @@ function izle() {
   });
 }
 
-/**
- * Geçiş: sayfanın son bölümünde kaydırma ilerledikçe çubuk dolar; sayfa sonuna varılınca
- * kısa bir beklemeden sonra Analiz Masası açılır. Bekleme sırasında yukarı kaydırılırsa iptal.
- * Geri tuşuyla dönüldüğünde sayfa en altta açılırsa, okur biraz yukarı çıkana kadar geçiş kurulmaz.
- */
-function gecis() {
-  const bol = $('#gecis');
-  const dolgu = $('.gecis-cubuk span', bol);
-  const cubuk = $('.gecis-cubuk', bol);
-  const not = $('.gecis-not', bol);
-  let zamanlayici = null;
-  let kurulu = false;
-  const oran = () => {
-    const bas = bol.offsetTop - window.innerHeight * 0.35;
-    const son = document.documentElement.scrollHeight - window.innerHeight;
-    if (son <= bas) return 0;
-    return Math.min(1, Math.max(0, (window.scrollY - bas) / (son - bas)));
-  };
-  const guncelle = () => {
-    const p = oran();
-    if (p < 0.85) kurulu = true;
-    dolgu.style.transform = `scaleX(${p})`;
-    cubuk.setAttribute('aria-valuenow', Math.round(p * 100));
-    if (p >= 0.995 && kurulu && !zamanlayici) {
-      bol.classList.add('gidiyor');
-      not.textContent = 'Analiz Masası açılıyor…';
-      zamanlayici = setTimeout(() => (window.location.href = 'analiz.html'), 700);
-    } else if (p < 0.97 && zamanlayici) {
-      clearTimeout(zamanlayici);
-      zamanlayici = null;
-      bol.classList.remove('gidiyor');
-      not.textContent = 'Kaydırmaya devam edin, Analiz Masası açılacak.';
-    }
-  };
-  window.addEventListener('scroll', guncelle, { passive: true });
-  window.addEventListener('pageshow', () => {
-    kurulu = oran() < 0.85;
-    clearTimeout(zamanlayici);
-    zamanlayici = null;
-    bol.classList.remove('gidiyor');
-    guncelle();
-  });
-  guncelle();
-}
-
 /* ------------------------------------------------------------------ vitrin (giriş bölümü) */
 const VITRIN = [];
 async function vitrin() {
@@ -797,9 +749,10 @@ async function vitrin() {
     $('#vt-rakamlar').innerHTML = [
       rakam('Nüfus', sayi(o.nufus.deger / 1e6, 1), `milyon kişi · ${o.nufus.yil} · 81 il, ${o.ilce} ilçe`),
       rakam('GSYH', sayi(o.gsyh.deger / 1e9, 1), `trilyon TL · ${o.gsyh.yil} · cari fiyatlarla`),
-      rakam('Kişi başı GSYH', sayi(o.kbGsyhDolar.deger, 0), `ABD doları · ${o.kbGsyhDolar.yil}`),
-      rakam('Ortanca yaş', sayi(o.ortancaYas.deger, 1), `yaş · ${o.ortancaYas.yil}`),
+      rakam('Kişi başı GSYH', sayi(o.kbGsyhDolar.deger, 0), `ABD doları · ${o.kbGsyhDolar.yil}${o.kbGsyhTl ? ` · ${sayi(o.kbGsyhTl.deger / 1e3, 0)} bin TL` : ''}`),
       o.ihracat ? rakam('İhracat', sayi(o.ihracat.deger / 1e6, 1), `milyar ABD doları · ${o.ihracat.yil}`) : '',
+      o.isgucuKatilma ? rakam('İşgücüne katılma', `%${sayi(o.isgucuKatilma.deger, 1)}`, `15 yaş ve üzeri · ${o.isgucuKatilma.yil}`) : rakam('Ortanca yaş', sayi(o.ortancaYas.deger, 1), `yaş · ${o.ortancaYas.yil}`),
+      o.issizlik ? rakam('İşsizlik', `%${sayi(o.issizlik.deger, 1)}`, `15 yaş ve üzeri · ${o.issizlik.yil}`) : '',
     ].join('');
     for (const [id, f] of [['vt-pasta', pasta], ['vt-birinci', birinci], ['vt-sege', sege], ['vt-profil', profil], ['vt-yuz', yuzKisi], ['vt-suru', suru]]) {
       try {
@@ -865,7 +818,7 @@ async function init() {
   try {
     sayfayiKur();
     girisSeridi();
-    gecis();
+    // Sayfa sonunda Analiz Masası'na otomatik geçiş kaldırıldı (ajans görüşleri, Aralık 2026); geçiş yalnızca düğmeyle yapılır.
     vitrin();
     if (SAHNE) {
       avrupaSahne($('#avrupa-sahne'), await json('avrupa-sahne.json'));

@@ -751,16 +751,25 @@ export function profil(kap, V) {
       k.select('.secili').attr('cy', yc).attr('fill', BOLGE_RENK[il.bolge]).attr('r', 8)
         .transition().duration(600).attr('cx', v != null ? x(v) : -99);
       const sira = v != null ? siraBul(d, i) : null;
-      const metin = v == null ? 'veri yok' : `${sayi(v, d.ondalik)} ${d.birim} · ${sira}./${B.length}`;
+      const metin = v == null ? 'veri yok' : `${sayi(v, d.ondalik)} ${d.birim} · ${sira}./${B.length} · ${d.yil}`;
       if (dar) k.select('.deger').attr('x', w).attr('y', 16).attr('dy', '0.32em').attr('text-anchor', 'end').text(metin);
       else k.select('.deger').attr('x', w - sagG + 4).attr('y', yc).attr('dy', '0.32em').attr('text-anchor', 'start').text(metin);
     });
     // özet
-    const ust = P.gostergeler.filter((d) => d.tr != null && d.deger[i] != null && d.deger[i] > d.tr).length;
-    const say = P.gostergeler.filter((d) => d.tr != null && d.deger[i] != null).length;
-    const ilk3 = P.gostergeler.map((d) => ({ d, s: d.deger[i] != null ? siraBul(d, i) : 99 })).sort((a, b) => a.s - b.s).slice(0, 2);
+    // Yalnız yönü belli göstergeler (yüksek ya da düşük değerin olumlu sayıldığı) değerlendirilir;
+    // ortanca yaş, doğurganlık gibi tek başına olumlu ya da olumsuz sayılmayan göstergeler dışarıda kalır.
+    const yonlu = P.gostergeler.filter((d) => d.yon && d.deger[i] != null);
+    const iyi = yonlu.filter((d) => d.tr != null && (d.yon === 1 ? d.deger[i] > d.tr : d.deger[i] < d.tr)).length;
+    const say = yonlu.filter((d) => d.tr != null).length;
+    const iyiSira = (d) => 1 + d.deger.filter((x) => x != null && (d.yon === 1 ? x > d.deger[i] : x < d.deger[i])).length;
+    const sirali = yonlu.map((d) => ({ d, s: iyiSira(d) })).sort((a, b) => a.s - b.s);
+    const guclu = sirali.slice(0, 2), gelisim = sirali.slice(-2).reverse();
+    const yaz = (L) => L.map((x2) => `${esc(x2.d.kisa.toLocaleLowerCase('tr'))} (${x2.s}./${B.length})`).join(', ');
+    const kaynakEl = kap.querySelector('.vt-kaynak');
+    if (kaynakEl) kaynakEl.textContent = `Kaynak: ${[...new Set(P.gostergeler.map((d) => d.kaynak).filter(Boolean))].join(', ') || 'TÜİK'}; Hesaplama: Platform`;
     ozet.innerHTML = `<p class="vt-profil-il" style="--renk:${BOLGE_RENK[il.bolge]}"><i></i>${duzey === 'd2' ? `${esc(il.kod)} · ` : ''}${esc(il.ad)} <span>${esc(V.bolgeler[il.bolge])}</span></p>
-      <p>${P.Tekil}, ${say} göstergenin <strong>${ust} tanesinde</strong> Türkiye değerinin üzerindedir. En üst sırada yer aldığı göstergeler: ${ilk3.map((x2) => `${esc(x2.d.kisa.toLocaleLowerCase('tr'))} (${x2.s}. sıra)`).join(', ')}.</p>
+      <p>${P.Tekil}, yüksek ya da düşük değerin olumlu sayıldığı ${say} göstergenin <strong>${iyi} tanesinde</strong> Türkiye değerinden daha iyi durumdadır.
+        Güçlü yönleri: ${yaz(guclu)}. Gelişim alanları: ${yaz(gelisim)}. <span class="ikincil">Sıralar en iyi değerden başlar.</span></p>
       <p class="vt-benzer">Göstergeler bakımından en çok benzediği ${P.cogul}: ${P.benzer[i].map((j) => `<button type="button" data-i="${j}">${esc(duzey === 'd2' ? `${B[j].kod} ${B[j].ad}` : B[j].ad)}</button>`).join(' ')}</p>`;
   };
   secim.value = B[i].kod;

@@ -102,14 +102,14 @@ export function avrupaSahne(kok, V) {
       metin: () => `<p>2004 yılında geliri düşük olan bölgeler (solda) AB ortalamasına daha hızlı yaklaşmıştır. Türkiye bölgeleri bu yakınsamanın en belirgin örnekleri arasındadır.</p>
         <p>Türkiye bölgeleri 20 yılda AB ortalamasına göre ortalama <strong>${isr(mean(yakTr, (o) => o.d), 0)} puan</strong> yükselmiştir; Avrupa bölgelerinin ortalaması ${isr(mean(yakEu, (o) => o.d), 0)} puandır. En çok yükselen 20 bölgenin ${ilk20} tanesi Türkiye'dedir.</p>`,
       secili: (b) => (b.g4 == null ? '' : `<b>${esc(b.a)}</b>: ${nf(b.g4)} → ${nf(b.g)} (${isr(b.g - b.g4, 0)} puan)`) },
-    { id: 'yas', baslik: 'Gelir ve yaşlı bağımlılık oranı', alt: `Yatay: kişi başına GSYH, AB = 100 · dikey: 65+ / 15–64 (%) · ${V.yil.yasli}`,
+    { id: 'yas', baslik: 'Gelir ve yaşlı bağımlılık oranı', alt: `Yatay: kişi başına GSYH, AB = 100 · dikey: 65+ / 15–64 (%) · 1 Ocak ${V.yil.yasli} (TÜİK'te ${V.yil.yasli - 1} yıl sonu)`,
       h: 'Genç Nüfus Yapısı',
-      metin: () => `<p>Yaşlı bağımlılık oranı AB-27'de <strong>%${nf(V.ab.yasli, 1)}</strong>, Türkiye'de %${nf(V.trUlke.yasli, 1)} düzeyindedir. Türkiye bölgeleri grafiğin alt kısmında ayrı bir küme oluşturmaktadır.</p>
+      metin: () => `<p>Eurostat'ın 1 Ocak ${V.yil.yasli} nüfusuna göre yaşlı bağımlılık oranı AB-27'de <strong>%${nf(V.ab.yasli, 1)}</strong>, Türkiye'de %${nf(V.trUlke.yasli, 1)} düzeyindedir (TÜİK'in ${V.yil.yasli - 1} yılı değeri). Türkiye bölgeleri grafiğin alt kısmında ayrı bir küme oluşturmaktadır.</p>
         <p>Türkiye'de oranın en yüksek olduğu bölgeden (%${nf(yasTrMax, 1)}) daha genç nüfus yapısına sahip yalnızca ${yasEuAlt} Avrupa bölgesi bulunmaktadır. Gelir artışı ile nüfusun yaşlanması aynı dönemde yaşanmaktadır.</p>`,
       secili: (b) => (b.ya == null ? '' : `<b>${esc(b.a)}</b>: yaşlı bağımlılık oranı %${nf(b.ya, 1)}`) },
-    { id: 'nufus', baslik: 'Yaş yapısı ve nüfus değişimi', alt: 'Yatay: yaşlı bağımlılık oranı (%) · dikey: yıllık ortalama nüfus değişimi, 2008–2025 (%)',
+    { id: 'nufus', baslik: 'Yaş yapısı ve nüfus değişimi', alt: 'Yatay: yaşlı bağımlılık oranı (%) · dikey: yıllık ortalama nüfus değişimi, 1 Ocak 2008 – 1 Ocak 2025 (%)',
       h: 'Büyüyen ve Küçülen Bölgeler',
-      metin: () => `<p>2008–2025 döneminde Avrupa'daki ${euN} bölgenin <strong>${azalanEu}</strong> tanesinde nüfus azalmıştır. Türkiye'de ise ${TR.length} bölgenin ${trNufArti} tanesinde nüfus artmıştır.</p>
+      metin: () => `<p>1 Ocak 2008 – 1 Ocak 2025 döneminde (TÜİK yıl sonu nüfusuyla 2007–2024) Avrupa'daki ${euN} bölgenin <strong>${azalanEu}</strong> tanesinde nüfus azalmıştır. Türkiye'de ise ${TR.length} bölgenin ${trNufArti} tanesinde nüfus artmıştır.</p>
         <p>Nüfusu yıllık ortalama %${nf(V.trUlke.nufus, 2)} artan Türkiye, AB-27'nin (%${nf(V.ab.nufus, 2)}) yaklaşık ${nf(V.trUlke.nufus / V.ab.nufus, 0)} katı hızla büyümektedir.</p>`,
       secili: (b) => (b.n == null ? '' : `<b>${esc(b.a)}</b>: yıllık %${isr(b.n, 2)}`) },
     { id: 'kadin', baslik: 'Gelir ve kadın istihdam oranı', alt: 'Yatay: kişi başına GSYH, AB = 100 · dikey: 20–64 yaş kadın istihdam oranı (%) · çizgi: 2019 → 2024',

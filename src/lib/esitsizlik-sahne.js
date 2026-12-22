@@ -82,7 +82,7 @@ export function esitsizlikSahne(kok, E) {
     { g: 'dilim', metin: `<p>Nüfusun en zengin yüzde yirmisini barındıran illerde kişi başı gelir, ${UST.at(-1)[0]} yılında ${cip(RENK.ust, `Türkiye ortalamasının ${sayi(UST.at(-1)[1], 2)} katı`)} düzeyinde.</p>` },
     { g: 'dilim', metin: `<p>En yoksul yüzde yirmide ise oran ${cip(RENK.alt, sayi(ALT.at(-1)[1], 2))}. İki dilim arasındaki fark ${ky[0]} yılında <strong>${sayi(K[ky[0]], 1)} kat</strong> iken ${ky.at(-1)} yılında <strong>${sayi(K[ky.at(-1)], 1)} kat</strong> düzeyine geriledi.</p>
         <p class="es-kucuk">Yakınsama esas olarak alt dilimdeki illerin Türkiye ortalamasına yaklaşmasından kaynaklanıyor.</p>` },
-    { g: 'harita', metin: `<p>Yine de ${hy} yılında 81 ilin yalnızca <strong>${ustSay}</strong> tanesinde kişi başı GSYH ${cip(IKI_YON[4], 'Türkiye ortalamasının üzerinde')}; <strong>${yarimSay}</strong> ilde ise ${cip(IKI_YON[0], 'ortalamanın yarısının altında')}.</p>` },
+    { g: 'harita', metin: `<p>Yine de ${hy} yılında 81 ilin yalnızca <strong>${ustSay}</strong> tanesinde kişi başı GSYH ${cip(IKI_YON[3], 'Türkiye ortalamasının üzerinde')}; <strong>${yarimSay}</strong> ilde ise ${cip(IKI_YON[0], 'ortalamanın yarısının altında')}.</p>` },
   ];
 
   const adimlar = $('.es-adimlar');
@@ -206,9 +206,10 @@ export function esitsizlikSahne(kok, E) {
   function harita(anim) {
     svg.selectAll('*').remove();
     $('.es-baslik').textContent = `Kişi Başına GSYH Endeksi (Türkiye = 100), ${hy}`;
-    const esik = [50, 85, 115, 150];
+    // Sınıflar metindeki iki eşiğe göre: ortalamanın yarısı (50) ve Türkiye ortalaması (100); sınır değer üst sınıftadır
+    const esik = [50, 75, 100, 150];
     const renk = (x) => IKI_YON[esik.filter((e) => x >= e).length];
-    $('.es-lejant').innerHTML = ['< 50', '50–85', '85–115', '115–150', '≥ 150'].map((t, k) => `<span><i style="background:${IKI_YON[k]};border-radius:2px"></i>${t}</span>`).join('');
+    $('.es-lejant').innerHTML = ['50 altı', '50–75', '75–100', '100–150', '150 ve üzeri'].map((t, k) => `<span><i style="background:${IKI_YON[k]};border-radius:2px"></i>${t}</span>`).join('') + '<span class="not">Sınır değerler üst sınıfa dahildir.</span>';
     if (!geo) return;
     const r = alan.getBoundingClientRect();
     const W = Math.max(320, r.width), Hh = Math.max(240, r.height);

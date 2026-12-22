@@ -73,17 +73,30 @@ PASTA = [
 ]
 # Sağlık ölçülerinde Türkiye payının yanında 100 bin kişiye düşen sayı da hesaplanır (aynı yılın ADNKS nüfusu)
 PASTA_ORAN = {"hekim", "uzman", "dis", "hemsire", "eczaci", "yatak"}
-PASTA_YIL = {"Faaliyet İline Göre İhracat (1000 $)": "2024"}  # 2025 yılı eksik görünüyor
+PASTA_YIL: dict[str, str] = {}  # gösterge → sabit yıl (boşsa en son yıl kullanılır)
 
 # "Her il bir şeyde öne çıkıyor" adayları: (gösterge, kısa ad, yön kelimesi, ikon, kişi başı mı)
+# Yalnızca yüksek (ya da düşük) değerin olumlu ya da ilin üretim gücünü gösterdiği göstergeler alınır; ortanca yaş,
+# doğurganlık, hanehalkı büyüklüğü, nüfus yoğunluğu, kır/kent payı, evlenme ve boşanma hızı gibi tek başına olumlu ya da
+# olumsuz sayılmayan göstergeler kalkınma ajanslarının görüşleri üzerine çıkarıldı (Aralık 2026). Son yılı en güncel
+# yıldan 3 yıldan eski olan göstergeler de kullanılmaz.
 # yön kelimesi: yuksek / dusuk / cok / az  → sıralama yönü (dusuk/az = küçük değer iyi)
 # kişi başı: True ise gösterge 1000 kişiye bölünür (aynı yılın ya da en yakın yılın nüfusuyla)
+def kaynak_kisa(k: str) -> str:
+    """Kaynak adını kısaltır (profil altındaki kaynak satırı için)."""
+    k = k or ""
+    for uzun, kisa in (("Türkiye İstatistik Kurumu", "TÜİK"), ("TÜİK", "TÜİK"), ("Milli Eğitim", "MEB"), ("Millî Eğitim", "MEB"),
+                       ("Bilgi Teknolojileri", "BTK"), ("BTK", "BTK"), ("Sağlık Bakanlığı", "Sağlık Bakanlığı"), ("OECD", "OECD")):
+        if uzun in k:
+            return kisa
+    return k.split(",")[0].strip()[:40]
+
+
 ADAY = [
     ("Bal Üretimi (Ton)", "Bal üretimi", "cok", "tarim", False),
     ("Canlı Hayvan Sayısı: Koyun (Baş)", "Koyun sayısı", "cok", "hayvan", False),
     ("Canlı Hayvan Sayısı: Keçi (Baş)", "Keçi sayısı", "cok", "hayvan", False),
     ("Canlı Hayvan Sayısı: Manda (Baş)", "Manda sayısı", "cok", "hayvan", False),
-    ("Canlı Hayvan Sayısı: At, Katır ve Eşek (Baş)", "At, katır ve eşek sayısı", "cok", "hayvan", False),
     ("Büyükbaş Hayvan Sayısı", "Büyükbaş hayvan sayısı", "cok", "hayvan", False),
     ("Kümes Hayvanı Sayısı", "Kümes hayvanı sayısı", "cok", "hayvan", False),
     ("İşlenmemiş Tütün Üretim Miktarı (Ton)", "Tütün üretimi", "cok", "tarim", False),
@@ -129,22 +142,8 @@ ADAY = [
     ("Lisanslı Elektrik Üretimi (GWh)", "Elektrik üretimi", "cok", "enerji", False),
     ("Lisanssız Kurulu Güç (MW)", "Lisanssız (çoğu güneş) kurulu güç", "cok", "enerji", False),
     ("Kişi Başına Mesken Elektrik Tüketimi (KWh)", "Kişi başı konut elektriği", "yuksek", "enerji", False),
-    ("Ortanca Yaş", "Ortanca yaş", "yuksek", "nufus", False),
-    ("Ortanca Yaş", "Ortanca yaş", "dusuk", "nufus", False),
-    ("Doğurganlık Hızı (Çocuk Sayısı)", "Doğurganlık hızı", "yuksek", "aile", False),
-    ("Doğurganlık Hızı (Çocuk Sayısı)", "Doğurganlık hızı", "dusuk", "aile", False),
-    ("Ortalama Hanehalkı Büyüklüğü", "Hanehalkı büyüklüğü", "yuksek", "aile", False),
-    ("Ortalama Hanehalkı Büyüklüğü", "Hanehalkı büyüklüğü", "dusuk", "aile", False),
     ("Net Göç Hızı (Binde)", "Net göç hızı", "yuksek", "nufus", False),
-    ("Yıllık Nüfus Artış Hızı (Binde)", "Nüfus artış hızı", "yuksek", "nufus", False),
-    ("Nüfus Yoğunluğu", "Nüfus yoğunluğu", "yuksek", "nufus", False),
-    ("Nüfus Yoğunluğu", "Nüfus yoğunluğu", "dusuk", "nufus", False),
-    ("Yaşlı Bağımlılık Oranı (%)", "Yaşlı bağımlılık oranı", "yuksek", "nufus", False),
     # 100 kadına düşen erkek (cinsiyet oranı) kullanıcı isteğiyle çıkarıldı (2 Kasım 2026)
-    ("Kır Nüfus Oranı (%)", "Kırda yaşayanların oranı", "yuksek", "nufus", False),
-    ("Yoğun Kent Nüfus Oranı (%)", "Yoğun kentte yaşayanların oranı", "yuksek", "nufus", False),
-    ("Kaba Evlenme Hızı (Binde)", "Evlenme hızı", "yuksek", "aile", False),
-    ("Kaba Boşanma Hızı (Binde)", "Boşanma hızı", "dusuk", "aile", False),
     ("Kadının Ortalama İlk Evlenme Yaşı", "Kadınların ilk evlenme yaşı", "yuksek", "aile", False),
     ("Doğuşta Beklenen Yaşam Süresi", "Doğuşta beklenen yaşam süresi", "yuksek", "saglik", False),
     ("Bebek Ölüm Hızı (Binde)", "Bebek ölüm hızı", "dusuk", "saglik", False),
@@ -197,6 +196,7 @@ ADAY = [
     ("Tarım, Ormancılık ve Balıkçılık Girişim Sayısı", "Nüfusa göre tarım girişimi", "yuksek", "tarim", True),
 ]
 # Büyük iller için elle seçilen öne çıkan gösterge (aynı ilin birinci olduğu başka göstergeler arasında daha anlamlı olanı)
+ESKI_SINIR = 2022  # bu yıldan eski son yılı olan aday gösterge kullanılmaz
 TERCIH = {"Ankara": "Üniversite mezunu oranı", "Kocaeli": "Kişi başı ihracat"}
 YON_ADI = {"yuksek": "en yüksek", "dusuk": "en düşük", "cok": "en çok", "az": "en az"}
 
@@ -319,6 +319,9 @@ def main():
     adaylar = []
     for gosterge, kisa, yon, ikon, kisi in ADAY:
         yil, d = son(gosterge)
+        if yil is None or int(yil) < ESKI_SINIR:
+            print("eski yıl, atlandı:", gosterge, yil)
+            continue
         if len(d) < 78:
             print("az veri:", gosterge, len(d))
             continue
@@ -384,8 +387,12 @@ def main():
         "gsyh": tr("Gayrisafi Yurt İçi Hasıla (GSYH) (Bin TL)"),
         "kbGsyhDolar": tr("Kişi Başına GSYH ($)"),
         "ilce": db.execute("SELECT count(*) FROM entities WHERE level='district'").fetchone()[0],
+        "kbGsyhTl": tr("Kişi Başına GSYH (TL)"),
         "ortancaYas": tr("Ortanca Yaş"),
-        "ihracat": tr("Toplam İhracat (1000 $)"),  # ana sayfa özet rakamları (3 Kasım 2026)
+        "isgucuKatilma": tr("İşgücüne Katılma Oranı (15+ yaş) (%)"),
+        "issizlik": tr("İşsizlik Oranı (15+ yaş) (%)"),
+        # ihracat: faaliyet iline göre seri yıllık TÜİK toplamıdır ve firma merkezine göre seriden önce güncellenir
+        "ihracat": tr("Faaliyet İline Göre İhracat (1000 $)"),
     }
     # ---- SEGE: 1963–2025 gelişmişlik sıralaması (çalışma yılları)
     SEGE_YIL = ["1963", "1970", "1980", "1985", "1991", "1996", "2003", "2011", "2017", "2025"]
@@ -401,22 +408,23 @@ def main():
         assert sorted(sira[(g, y)] for (g, y) in sira if y == t) == list(range(1, sege_n[t] + 1)), t
 
     # ---- İliniz nerede: 12 göstergede il profili ve benzer iller
-    PROFIL = [  # (gösterge, kısa ad, birim, ondalık, log ölçek, ikon)
-        ("Ortanca Yaş", "Ortanca yaş", "yaş", 1, False, "nufus"),
-        ("Doğurganlık Hızı (Çocuk Sayısı)", "Doğurganlık hızı", "çocuk", 2, False, "aile"),
-        ("Ortalama Hanehalkı Büyüklüğü", "Hanehalkı büyüklüğü", "kişi", 1, False, "aile"),
-        ("Net Göç Hızı (Binde)", "Net göç hızı", "‰", 1, False, "nufus"),
-        ("Kişi Başına GSYH (TL)", "Kişi başı GSYH", "TL", 0, False, "ekonomi"),
-        ("Kişi Başına İhracat ($) (Faaliyet İline Göre)", "Kişi başı ihracat", "$", 0, True, "ticaret"),
-        ("15 Yaş ve Üzeri Yüksekokul veya Fakülte Mezunu Oranı (%)", "Üniversite mezunu oranı", "%", 1, False, "egitim"),
-        ("Okul Öncesi Net Okullaşma Oranı (3-5 Yaş) (%)", "Okul öncesi okullaşma", "%", 1, False, "egitim"),
-        ("Doğuşta Beklenen Yaşam Süresi", "Doğuşta beklenen yaşam süresi", "yıl", 1, False, "saglik"),
-        ("Bin Kişi Başına Düşen Toplam Hekim Sayısı", "Bin kişiye hekim", "hekim", 1, False, "saglik"),
-        ("Bin Kişi Başına Otomobil Sayısı", "Bin kişiye otomobil", "otomobil", 0, False, "ulasim"),
-        ("100.000 Kişiye Düşen Sabit Genişbant Abone Sayısı", "Genişbant (100 bin kişiye)", "abone", 0, False, "haberlesme"),
+    # yön: 1 = yüksek değer olumlu, -1 = düşük değer olumlu, 0 = tek başına olumlu ya da olumsuz sayılmaz
+    PROFIL = [  # (gösterge, kısa ad, birim, ondalık, log ölçek, ikon, yön)
+        ("Ortanca Yaş", "Ortanca yaş", "yaş", 1, False, "nufus", 0),
+        ("Doğurganlık Hızı (Çocuk Sayısı)", "Doğurganlık hızı", "çocuk", 2, False, "aile", 0),
+        ("Ortalama Hanehalkı Büyüklüğü", "Hanehalkı büyüklüğü", "kişi", 1, False, "aile", 0),
+        ("Net Göç Hızı (Binde)", "Net göç hızı", "‰", 1, False, "nufus", 1),
+        ("Kişi Başına GSYH (TL)", "Kişi başı GSYH", "TL", 0, False, "ekonomi", 1),
+        ("Kişi Başına İhracat ($) (Faaliyet İline Göre)", "Kişi başı ihracat", "$", 0, True, "ticaret", 1),
+        ("15 Yaş ve Üzeri Yüksekokul veya Fakülte Mezunu Oranı (%)", "Üniversite mezunu oranı", "%", 1, False, "egitim", 1),
+        ("Okul Öncesi Net Okullaşma Oranı (3-5 Yaş) (%)", "Okul öncesi okullaşma", "%", 1, False, "egitim", 1),
+        ("Doğuşta Beklenen Yaşam Süresi", "Doğuşta beklenen yaşam süresi", "yıl", 1, False, "saglik", 1),
+        ("Bin Kişi Başına Düşen Toplam Hekim Sayısı", "Bin kişiye hekim", "hekim", 1, False, "saglik", 1),
+        ("Bin Kişi Başına Otomobil Sayısı", "Bin kişiye otomobil", "otomobil", 0, False, "ulasim", 0),
+        ("100.000 Kişiye Düşen Sabit Genişbant Abone Sayısı", "Genişbant (100 bin kişiye)", "abone", 0, False, "haberlesme", 1),
     ]
     profil = []
-    for gosterge, kisa, birim, ond, log, ikon in PROFIL:
+    for gosterge, kisa, birim, ond, log, ikon, yon in PROFIL:
         yil, d = son(gosterge)
         r = db.execute("SELECT value FROM values_long WHERE geo='TR' AND indicator=? AND time=?", (gosterge, yil)).fetchone()
         trv = r[0] if r else None
@@ -424,7 +432,9 @@ def main():
             _, ih = son("Faaliyet İline Göre İhracat (1000 $)", yil)
             p = nufus(yil)
             trv = sum(ih.values()) * 1000 / sum(p[g] for g in ih)
+        kay = db.execute("SELECT source FROM indicators WHERE indicator=?", (gosterge,)).fetchone()
         profil.append({"kisa": kisa, "gosterge": gosterge, "birim": birim, "ondalik": ond, "log": log, "ikon": ikon,
+                       "yon": yon, "kaynak": kaynak_kisa(kay[0] if kay else ""),
                        "yil": yil, "tr": trv, "deger": [d.get(g) for g in kodlar]})
     # benzer iller: standartlaştırılmış (log ölçekli olanlar log alınarak) 12 göstergede Öklid uzaklığı
     Z = []

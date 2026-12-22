@@ -156,6 +156,7 @@ for i,gost in enumerate(sorted(sec, key=lambda s:(UST.index(next(u for u in UST 
             tr[str(y)]=sum(v*p for v,p in ps)/sum(p for _,p in ps)
     yon=1 if re.search(r'uygun nihai işlem|Arıtılmış evsel',gost) else -1 if YON_AZ.search(gost) else 1 if YON_ART.search(gost) else 0
     if re.search(r'Öğrenci Başına Düşen: .*, Okul$',gost): yon=0
+    if re.search(r'Düşük Teknoloji',gost): yon=0  # düşük ve orta-düşük teknolojinin payı tek başına olumlu ya da olumsuz değildir
     def yuv(v):
         if v is None: return None
         a=abs(v); return round(v, 4 if a<10 else 3 if a<1000 else 1)

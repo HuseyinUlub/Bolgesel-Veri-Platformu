@@ -143,7 +143,7 @@ function sayfayiKur() {
   tum.className = 'kapanis';
   tum.innerHTML = `
     <h2>Verinin tamamı</h2>
-    <p>Hikâyelerdeki göstergeler ve daha fazlası; 24 kategoride ${sayi(M.kategoriler.reduce((a, k) => a + k.gostergeler.length, 0), 0)}
+    <p>Hikâyelerdeki göstergeler ve daha fazlası; ${M.kategoriler.length} kategoride ${sayi(M.kategoriler.reduce((a, k) => a + k.gostergeler.length, 0), 0)}
     gösterge il, Düzey 1 ve Düzey 2 bölgeleri için Veri Gezgini'nde.</p>
     <div class="kategori-listesi">${M.kategoriler
       .map((k) => `<a href="${gezginAdresi({ kategori: k.ad })}">${esc(k.ad)} <span>${k.gostergeler.length}</span></a>`)

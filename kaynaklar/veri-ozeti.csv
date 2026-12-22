@@ -1053,12 +1053,13 @@ Eğitimi Erken Bırakanlar (18-24 Yaş, OECD) (%);region26;338;2025;9586.4
 Eğlence ve Kültür Grubu Fiyat Düzeyi Endeksi (Türkiye=100);country;4;2024;400.0
 Eğlence ve Kültür Grubu Fiyat Düzeyi Endeksi (Türkiye=100);region26;104;2024;10399.96
 Eğlence ve Kültür Grubunun Toplam Harcama İçerisindeki Payı (2017-2019) (%);region26;26;2019;66.7
-Faaliyet İline Göre İhracat (1000 $);province;324;2025;1018593291.0
-Faaliyet İline Göre İhracat (1000 $);region12;48;2025;1018593291.0
-Faaliyet İline Göre İhracat (1000 $);region26;104;2025;1018593291.0
-Faaliyet İline Göre İhracatın İthalatı Karşılama Oranı (%);province;243;2024;195720.5
-Faaliyet İline Göre İhracatın İthalatı Karşılama Oranı (%);region12;36;2024;7859.3
-Faaliyet İline Göre İhracatın İthalatı Karşılama Oranı (%);region26;78;2024;17759.9
+Faaliyet İline Göre İhracat (1000 $);country;4;2025;1044809037.645
+Faaliyet İline Göre İhracat (1000 $);province;324;2025;1044803576.038
+Faaliyet İline Göre İhracat (1000 $);region12;48;2025;1044803576.042
+Faaliyet İline Göre İhracat (1000 $);region26;104;2025;1044803576.039
+Faaliyet İline Göre İhracatın İthalatı Karşılama Oranı (%);province;162;2023;113117.2
+Faaliyet İline Göre İhracatın İthalatı Karşılama Oranı (%);region12;24;2023;5048.9
+Faaliyet İline Göre İhracatın İthalatı Karşılama Oranı (%);region26;52;2023;11375.8
 Faturalanan Elektrik Tüketimi: Aydınlatma (MWh);country;2;2025;11506955.187
 Faturalanan Elektrik Tüketimi: Aydınlatma (MWh);province;162;2025;11506955.188
 Faturalanan Elektrik Tüketimi: Aydınlatma (MWh);region12;24;2025;11506955.187
@@ -1516,9 +1517,10 @@ Kişi Başına Toplam Mevduat (TL);country;1;2024;205102.0
 Kişi Başına Toplam Mevduat (TL);province;1296;2025;43059192.16
 Kişi Başına Toplam Mevduat (TL);region26;48;2025;6182879.1
 Kişi Başına Yeşil Alan (OECD Kent) (m²);fua;26;2021;1515.0
-Kişi Başına İhracat ($) (Faaliyet İline Göre);province;243;2024;494991.1
-Kişi Başına İhracat ($) (Faaliyet İline Göre);region12;36;2024;91251.5
-Kişi Başına İhracat ($) (Faaliyet İline Göre);region26;78;2024;194093.2
+Kişi Başına İhracat ($) (Faaliyet İline Göre);country;4;2025;12204.2
+Kişi Başına İhracat ($) (Faaliyet İline Göre);province;324;2025;673128.3
+Kişi Başına İhracat ($) (Faaliyet İline Göre);region12;48;2025;123601.4
+Kişi Başına İhracat ($) (Faaliyet İline Göre);region26;104;2025;262499.8
 Kişi Başına İmalat Kaynaklı Sera Gazı (OECD Kent) (t CO2e);fua;312;2024;388.2063
 Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;country;15;2024;4781953.0
 Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;province;1215;2024;4781953.0

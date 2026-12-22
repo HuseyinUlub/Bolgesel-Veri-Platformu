@@ -138,7 +138,7 @@ export function atlasKapak(V, geo) {
     $('.ahh-ad', kap).textContent = o.ad;
     $('.ahh-alt', kap).textContent = `${o.yil} · Türkiye ${sayi(o.tr, o.ondalik)}${o.birim ? ` ${o.birim}` : ''}`;
     const q = olcek.quantiles();
-    $('.ahh-lejant', kap).innerHTML = `<span>Düşük</span>${KAPAK_RENK.map((r, k) => `<i style="background:${r}" title="${k === 0 ? `${sayi(Math.min(...o.deger.filter((v) => v != null)), o.ondalik)}–${sayi(q[0], o.ondalik)}` : k === KAPAK_RENK.length - 1 ? `${sayi(q[k - 1], o.ondalik)} ve üzeri` : `${sayi(q[k - 1], o.ondalik)}–${sayi(q[k], o.ondalik)}`}"></i>`).join('')}<span>Yüksek</span>`;
+    $('.ahh-lejant', kap).innerHTML = `<span>Düşük</span>${KAPAK_RENK.map((r, k) => `<i style="background:${r}" title="${k === 0 ? `${sayi(q[0], o.ondalik)} altı` : k === KAPAK_RENK.length - 1 ? `${sayi(q[k - 1], o.ondalik)} ve üzeri` : `${sayi(q[k - 1], o.ondalik)} ve üzeri, ${sayi(q[k], o.ondalik)} altı`}"></i>`).join('')}<span>Yüksek</span>`;
     nokta.selectAll('button').attr('aria-pressed', (x, k) => String(k === i));
   }
   goster(0);

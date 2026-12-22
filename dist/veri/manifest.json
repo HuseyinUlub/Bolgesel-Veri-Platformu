@@ -2466,6 +2466,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İhracat, ihracatçı firmanın kanuni merkezinin (kayıtlı olduğu) iline yazılır (genel ticaret sistemi). Merkezi büyük şehirlerde olan firmaların ihracatı o illerde görünür; üretimin yapıldığı ili esas alan seri için 'Faaliyet İline Göre İhracat' göstergesine bakınız.",
      "yillar": [
       2013,
       2014,
@@ -2519,9 +2520,10 @@
      "id": "faaliyet-iline-gore-ihracat-1000",
      "ad": "Faaliyet İline Göre İhracat (1000 $) (TÜİK)",
      "birim": "1000 $",
-     "ondalik": 0,
+     "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "TÜİK ve Ticaret Bakanlığı ortak serisi: ihracat, firmanın kanuni merkezinin değil, ihraç edilen malın üretildiği ya da firmanın faaliyet gösterdiği ile yazılır (genel ticaret sistemi, yıllık, ABD doları). Türkiye toplamı il bilgisi belirsiz ve gizli kayıtları da içerir. Ürünleri başka illerdeki firmalar üzerinden ihraç edilen illerde (ör. fındık ve bal) ihracat olduğundan düşük görünebilir. 2022–2025 değerleri TÜİK Dış Ticaret Veri Tabanı'ndan alınmıştır (Aralık 2026).",
      "yillar": [
       2022,
       2023,
@@ -2529,6 +2531,7 @@
       2025
      ],
      "duzeyler": [
+      "country",
       "region12",
       "region26",
       "province"
@@ -2544,8 +2547,7 @@
      "kaynakTuru": "platform",
      "yillar": [
       2022,
-      2023,
-      2024
+      2023
      ],
      "duzeyler": [
       "region12",
@@ -2558,15 +2560,17 @@
      "ad": "Kişi Başına İhracat ($) (Faaliyet İline Göre) (TÜİK)",
      "birim": null,
      "ondalik": 1,
-     "kaynak": "Türkiye İstatistik Kurumu verileri baz alınarak hesaplanmıştır.",
+     "kaynak": "Türkiye İstatistik Kurumu, Dış Ticaret İstatistikleri Veri Tabanı (faaliyet iline göre)",
      "kaynakKisa": "TÜİK",
-     "kaynakTuru": "platform",
+     "not": "Faaliyet iline göre ihracatın aynı yılın yıl sonu (ADNKS) nüfusuna bölünmesiyle platformda hesaplanır.",
      "yillar": [
       2022,
       2023,
-      2024
+      2024,
+      2025
      ],
      "duzeyler": [
+      "country",
       "region12",
       "region26",
       "province"
@@ -16162,6 +16166,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İdari statüyü yansıtır, kentleşmeyi değil. Büyükşehir illerinde köyler 2014'te mahalleye dönüştürüldüğünden bütün nüfus il ve ilçe merkezlerinde sayılır.",
      "yillar": [
       2007,
       2008,
@@ -16197,6 +16202,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İdari statüyü yansıtır, kırsallığı değil. Büyükşehir illerinde köy ve beldeler 2014'te mahalleye dönüştürüldüğünden bu illerde değer 0'dır",
      "yillar": [
       2007,
       2008,
@@ -16232,6 +16238,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İdari statüyü yansıtır, kentleşmeyi değil. Büyükşehir illerinde bütün nüfus il ve ilçe merkezlerinde sayıldığından oran %100'dür ve bu iller aynı sırayı paylaşır",
      "yillar": [
       2007,
       2008,
@@ -16267,6 +16274,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İdari statüyü yansıtır, kırsallığı değil. Büyükşehir belediyesi olan 30 ilde 2014'ten bu yana köy ve belde tüzel kişiliği kaldırılıp mahalleye dönüştürüldüğünden bu illerde oran 0'dır",
      "yillar": [
       2007,
       2008,
