@@ -184,8 +184,8 @@ Anne Yaşına Göre Doğum Sayısı: Toplam;province;1377;2025;20173214.0
 Anne Yaşına Göre Doğum Sayısı: Toplam;region12;204;2025;20173214.0
 Anne Yaşına Göre Doğum Sayısı: Toplam;region26;442;2025;20173214.0
 Ar-Ge Harcamasının GSYH'ye Oranı (%);country;15;2024;15.47
-Ar-Ge Harcamasının GSYH'ye Oranı (%);region12;180;2024;159.84
-Ar-Ge Harcamasının GSYH'ye Oranı (%);region26;182;2024;159.19
+Ar-Ge Harcamasının GSYH'ye Oranı (%);region12;180;2024;159.92
+Ar-Ge Harcamasının GSYH'ye Oranı (%);region26;182;2024;159.24
 Ar-Ge Harcamasının GSYH'ye Oranı (OECD): Kamu (%);country;11;2023;0.8638
 Ar-Ge Harcamasının GSYH'ye Oranı (OECD): Kamu (%);region26;78;2023;2.7926
 Ar-Ge Harcamasının GSYH'ye Oranı (OECD): Yükseköğretim (%);country;11;2023;4.8964
@@ -380,10 +380,10 @@ Beşeri Sermaye Endeksi: Hayatta Kalma Bileşeni (0-1);country;3;2023;2.9627
 Beşeri Sermaye Endeksi: Hayatta Kalma Bileşeni (0-1);province;243;2023;240.1252
 Beşeri Sermaye Endeksi: Sağlık Bileşeni (0-1);country;3;2023;2.8945
 Beşeri Sermaye Endeksi: Sağlık Bileşeni (0-1);province;243;2023;234.8147
-Bilgi ve İletişim Girişim Sayısı;country;15;2024;738567.0
-Bilgi ve İletişim Girişim Sayısı;province;1215;2024;738567.0
-Bilgi ve İletişim Girişim Sayısı;region12;180;2024;738567.0
-Bilgi ve İletişim Girişim Sayısı;region26;390;2024;738567.0
+Bilgi ve İletişim Girişim Sayısı;country;16;2025;829598.0
+Bilgi ve İletişim Girişim Sayısı;province;1296;2025;829598.0
+Bilgi ve İletişim Girişim Sayısı;region12;192;2025;829598.0
+Bilgi ve İletişim Girişim Sayısı;region26;416;2025;829598.0
 Bilgi ve İletişim Sektöründe İhracatın İthalatı Karşılama Oranı (%);country;12;2024;772.3
 Bilgi ve İletişim Sektöründe İhracatın İthalatı Karşılama Oranı (%);province;669;2024;192829.3
 Bilgi ve İletişim Sektöründe İhracatın İthalatı Karşılama Oranı (%);region12;143;2024;39614.2
@@ -425,24 +425,24 @@ Bitkisel Üretim Değeri (Bin TL);province;2180;2021;2205391879.0
 Bitkisel Üretim Değeri (Bin TL);region12;159;2021;1733641323.0
 Bitkisel Üretim Değeri (Bin TL);region26;702;2021;2205391878.0
 Buzlu Gün Sayısı (OECD Kent) (Gün);fua;338;2025;20518.3633
-Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);region12;300;2024;6.3986
-Bölgesel Eşitsizlik: Bölgeler Arası Farkın Toplam Eşitsizlikteki Payı (%);country;25;2024;1722.1864
-Bölgesel Eşitsizlik: Değişim Katsayısı, Düzey 2;country;25;2024;9.9357
-Bölgesel Eşitsizlik: Değişim Katsayısı, İller;country;25;2024;9.4559
-Bölgesel Eşitsizlik: En Alt %20 / Ortalama, Düzey 2;country;18;2024;9.054
-Bölgesel Eşitsizlik: En Alt %20 / Ortalama, İller;country;18;2024;8.7548
-Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, Düzey 2;country;25;2024;111.8463
-Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, İller;country;25;2024;139.123
-Bölgesel Eşitsizlik: En Üst %20 / Ortalama, Düzey 2;country;18;2024;28.7352
-Bölgesel Eşitsizlik: En Üst %20 / Ortalama, İller;country;18;2024;29.414
-Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), Düzey 2;country;18;2024;57.2011
-Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), İller;country;18;2024;60.5891
-Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, Düzey 2;country;25;2024;27.8042
-Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, İller;country;25;2024;26.7229
-Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri Arası;country;25;2024;1.164
-Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri İçi;country;25;2024;0.5217
-Bölgesel Eşitsizlik: Theil Endeksi, Düzey 2 (Kişi Başına GSYH);country;25;2024;1.8867
-Bölgesel Eşitsizlik: Theil Endeksi, İller (Kişi Başına GSYH);country;25;2024;1.6858
+Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);region12;312;2025;6.5773
+Bölgesel Eşitsizlik: Bölgeler Arası Farkın Toplam Eşitsizlikteki Payı (%);country;26;2025;1785.988
+Bölgesel Eşitsizlik: Değişim Katsayısı, Düzey 2;country;26;2025;10.261
+Bölgesel Eşitsizlik: Değişim Katsayısı, İller;country;26;2025;9.7492
+Bölgesel Eşitsizlik: En Alt %20 / Ortalama, Düzey 2;country;19;2025;9.6209
+Bölgesel Eşitsizlik: En Alt %20 / Ortalama, İller;country;19;2025;9.2849
+Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, Düzey 2;country;26;2025;115.6171
+Bölgesel Eşitsizlik: En Yüksek / En Düşük Oranı, İller;country;26;2025;143.4123
+Bölgesel Eşitsizlik: En Üst %20 / Ortalama, Düzey 2;country;19;2025;30.2858
+Bölgesel Eşitsizlik: En Üst %20 / Ortalama, İller;country;19;2025;31.0131
+Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), Düzey 2;country;19;2025;59.9336
+Bölgesel Eşitsizlik: Kutuplaşma (Üst %20 / Alt %20), İller;country;19;2025;63.6063
+Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, Düzey 2;country;26;2025;28.9038
+Bölgesel Eşitsizlik: Ortalama / Medyan Oranı, İller;country;26;2025;27.7383
+Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri Arası;country;26;2025;1.1901
+Bölgesel Eşitsizlik: Theil Ayrıştırması, Düzey 1 Bölgeleri İçi;country;26;2025;0.5365
+Bölgesel Eşitsizlik: Theil Endeksi, Düzey 2 (Kişi Başına GSYH);country;26;2025;1.9369
+Bölgesel Eşitsizlik: Theil Endeksi, İller (Kişi Başına GSYH);country;26;2025;1.7266
 Bölgesel Satınalma Gücü Paritesi (Türkiye=100);country;4;2024;400.0
 Bölgesel Satınalma Gücü Paritesi (Türkiye=100);region26;468;2025;46800.92
 Büyükbaş Hayvan Sayısı;country;15;2024;233174380.0
@@ -505,10 +505,10 @@ Demir Yolu (km);region26;751;2024;284583.0
 Diğer Elektrik Tüketimi (MWh);country;12;2021;93955635.0
 Diğer Elektrik Tüketimi (MWh);province;972;2021;93955634.0
 Diğer Elektrik Tüketimi (MWh);region26;312;2021;93955630.0
-Diğer Hizmet Faaliyetleri Girişim Sayısı;country;15;2024;4968068.0
-Diğer Hizmet Faaliyetleri Girişim Sayısı;province;1215;2024;4968068.0
-Diğer Hizmet Faaliyetleri Girişim Sayısı;region12;180;2024;4968068.0
-Diğer Hizmet Faaliyetleri Girişim Sayısı;region26;390;2024;4968068.0
+Diğer Hizmet Faaliyetleri Girişim Sayısı;country;16;2025;5365491.0
+Diğer Hizmet Faaliyetleri Girişim Sayısı;province;1296;2025;5365491.0
+Diğer Hizmet Faaliyetleri Girişim Sayısı;region12;192;2025;5365491.0
+Diğer Hizmet Faaliyetleri Girişim Sayısı;region26;416;2025;5365491.0
 Diğer Kamu Kurum Sayısı;country;14;2015;678.0
 Diğer Kamu Kurum Sayısı;province;472;2015;678.0
 Diğer Kamu Kurum Sayısı;region12;74;2015;304.0
@@ -592,10 +592,10 @@ Elektrik, Gaz, Buhar ve Havalandırma Sistemi Üretim ve Dağıtımı İthalatı
 Elektrik, Gaz, Buhar ve Havalandırma Sistemi Üretim ve Dağıtımı İthalatı (1000 $);province;119;2024;2829667.0
 Elektrik, Gaz, Buhar ve Havalandırma Sistemi Üretim ve Dağıtımı İthalatı (1000 $);region12;43;2024;2829667.0
 Elektrik, Gaz, Buhar ve Havalandırma Sistemi Üretim ve Dağıtımı İthalatı (1000 $);region26;65;2024;2829667.0
-Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı Girişim Sayısı;country;15;2024;91797.0
-Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı Girişim Sayısı;province;1158;2024;91798.0
-Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı Girişim Sayısı;region12;180;2024;91797.0
-Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı Girişim Sayısı;region26;389;2024;91797.0
+Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı Girişim Sayısı;country;16;2025;99997.0
+Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı Girişim Sayısı;province;1239;2025;99998.0
+Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı Girişim Sayısı;region12;192;2025;99997.0
+Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı Girişim Sayısı;region26;415;2025;99997.0
 Elektrikli Taşıt Sayısı (OECD);country;11;2023;108520.0
 Elektrikli Taşıt Sayısı (OECD);province;462;2023;108520.0
 Elektrikli Taşıt Sayısı (OECD);region26;245;2023;108520.0
@@ -879,10 +879,10 @@ Eğitim Düzeyi (25-64 Yaş, OECD): Lise Mezunu (%);country;13;2025;248.4
 Eğitim Düzeyi (25-64 Yaş, OECD): Lise Mezunu (%);region26;338;2025;6071.0
 Eğitim Düzeyi (25-64 Yaş, OECD): Yükseköğretim Mezunu (%);country;13;2025;268.4
 Eğitim Düzeyi (25-64 Yaş, OECD): Yükseköğretim Mezunu (%);region26;338;2025;6161.6
-Eğitim Girişim Sayısı;country;15;2024;399638.0
-Eğitim Girişim Sayısı;province;1215;2024;399638.0
-Eğitim Girişim Sayısı;region12;180;2024;399638.0
-Eğitim Girişim Sayısı;region26;390;2024;399638.0
+Eğitim Girişim Sayısı;country;16;2025;443460.0
+Eğitim Girişim Sayısı;province;1296;2025;443460.0
+Eğitim Girişim Sayısı;region12;192;2025;443460.0
+Eğitim Girişim Sayısı;region26;416;2025;443460.0
 Eğitim Grubu Fiyat Düzeyi Endeksi (Türkiye=100);country;4;2024;400.0
 Eğitim Grubu Fiyat Düzeyi Endeksi (Türkiye=100);region26;104;2024;10400.04
 Eğitim Hizmetleri Grubunun Toplam Harcama İçerisindeki Payı (2017-2019) (%);region26;26;2019;45.9
@@ -1088,10 +1088,10 @@ Fiber Optik Kablo Uzunluğu (km);country;15;2024;5206947.0
 Fiber Optik Kablo Uzunluğu (km);province;1053;2024;4891718.0
 Fiber Optik Kablo Uzunluğu (km);region12;156;2024;4891718.0
 Fiber Optik Kablo Uzunluğu (km);region26;338;2024;4891718.0
-Finans ve Sigorta Faaliyetleri Girişim Sayısı;country;15;2024;345797.0
-Finans ve Sigorta Faaliyetleri Girişim Sayısı;province;1215;2024;345797.0
-Finans ve Sigorta Faaliyetleri Girişim Sayısı;region12;180;2024;345797.0
-Finans ve Sigorta Faaliyetleri Girişim Sayısı;region26;390;2024;345797.0
+Finans ve Sigorta Faaliyetleri Girişim Sayısı;country;16;2025;370719.0
+Finans ve Sigorta Faaliyetleri Girişim Sayısı;province;1296;2025;370719.0
+Finans ve Sigorta Faaliyetleri Girişim Sayısı;region12;192;2025;370719.0
+Finans ve Sigorta Faaliyetleri Girişim Sayısı;region26;416;2025;370719.0
 Finans ve Sigorta Faaliyetleri Sektöründe İhracatın İthalatı Karşılama Oranı (%);country;3;2023;1346.2
 Finans ve Sigorta Faaliyetleri Sektöründe İhracatın İthalatı Karşılama Oranı (%);province;3;2023;1246.2
 Finans ve Sigorta Faaliyetleri Sektöründe İhracatın İthalatı Karşılama Oranı (%);region12;3;2023;1246.2
@@ -1120,37 +1120,37 @@ Finansal Hizmetler ve Sigortacılık İçin Yardımcı Faaliyetler: Yıllık Ort
 Finansal Hizmetler ve Sigortacılık İçin Yardımcı Faaliyetler: Yıllık Ortalama Çalışan Sayısı;region26;569;2023;1218735.0
 Finansal Hizmetler ve Sigortacılık İçin Yardımcı Faaliyetler: Yıllık Ortalama Ücretli Çalışan Sayısı;country;22;2023;1007724.0
 Finansal Hizmetler ve Sigortacılık İçin Yardımcı Faaliyetler: Yıllık Ortalama Ücretli Çalışan Sayısı;region26;567;2023;1006080.0
-GSKD Zincirlenmiş Hacim (2009=100) (Bin TL);country;25;2024;30575359383.0
-GSKD Zincirlenmiş Hacim (2009=100) (Bin TL);province;2025;2024;30606017758.0
-GSKD Zincirlenmiş Hacim (2009=100) (Bin TL);region12;300;2024;30597589033.0
-GSKD Zincirlenmiş Hacim (2009=100) (Bin TL);region26;650;2024;30601311095.0
+GSKD Zincirlenmiş Hacim (2009=100) (Bin TL);country;26;2025;32730023343.0
+GSKD Zincirlenmiş Hacim (2009=100) (Bin TL);province;2106;2025;32761659786.0
+GSKD Zincirlenmiş Hacim (2009=100) (Bin TL);region12;312;2025;32752753804.0
+GSKD Zincirlenmiş Hacim (2009=100) (Bin TL);region26;676;2025;32757114782.0
 GSYH Değişim Oranı (Cari Fiyatlarla) (%);country;26;2025;772.8
-GSYH Zincirlenmiş Hacim (2009=100) (Bin TL);country;25;2024;34350406955.0
-GSYH Zincirlenmiş Hacim (2009=100) (Bin TL);province;2025;2024;34380244340.0
-GSYH Zincirlenmiş Hacim (2009=100) (Bin TL);region12;300;2024;34371826939.0
-GSYH Zincirlenmiş Hacim (2009=100) (Bin TL);region26;650;2024;34375516054.0
+GSYH Zincirlenmiş Hacim (2009=100) (Bin TL);country;26;2025;36781720878.0
+GSYH Zincirlenmiş Hacim (2009=100) (Bin TL);province;2106;2025;36812947645.0
+GSYH Zincirlenmiş Hacim (2009=100) (Bin TL);region12;312;2025;36803722866.0
+GSYH Zincirlenmiş Hacim (2009=100) (Bin TL);region26;676;2025;36808129807.0
 GSYH'nin Ulusal Paydaki Payı (OECD Kent) (%);fua;220;2023;593.7
 GSYH, SGP (OECD Kent) (Milyon $);fua;220;2023;13.8299
-Gayri Safi Katma Değer (GSKD) (Bin TL);country;25;2024;115952812585.0
-Gayri Safi Katma Değer (GSKD) (Bin TL);province;2025;2024;115952812599.0
-Gayri Safi Katma Değer (GSKD) (Bin TL);region12;300;2024;115952812596.0
-Gayri Safi Katma Değer (GSKD) (Bin TL);region26;650;2024;115952812588.0
-Gayri Safi Katma Değer (GSKD) Değişim Oranı (%);country;15;2024;86.2
-Gayri Safi Katma Değer (GSKD) Değişim Oranı (%);province;1215;2024;6578.5
-Gayri Safi Katma Değer (GSKD) Değişim Oranı (%);region12;180;2024;987.4
-Gayri Safi Katma Değer (GSKD) Değişim Oranı (%);region26;390;2024;2164.3
-Gayrimenkul Faaliyetleri Girişim Sayısı;country;15;2024;907338.0
-Gayrimenkul Faaliyetleri Girişim Sayısı;province;1215;2024;907338.0
-Gayrimenkul Faaliyetleri Girişim Sayısı;region12;180;2024;907338.0
-Gayrimenkul Faaliyetleri Girişim Sayısı;region26;390;2024;907338.0
-Gayrisafi Yurt İçi Hasıla (GSYH) (Bin TL);country;25;2024;130236865523.0
-Gayrisafi Yurt İçi Hasıla (GSYH) (Bin TL);province;2025;2024;130236865515.0
-Gayrisafi Yurt İçi Hasıla (GSYH) (Bin TL);region12;300;2024;130236865523.0
-Gayrisafi Yurt İçi Hasıla (GSYH) (Bin TL);region26;650;2024;130236865510.0
-Gayrisafi Yurt İçi Hasıla (GSYH) Değişim Oranı (%);country;26;2025;131.0
-Gayrisafi Yurt İçi Hasıla (GSYH) Değişim Oranı (%);province;1944;2024;9111.8
-Gayrisafi Yurt İçi Hasıla (GSYH) Değişim Oranı (%);region12;288;2024;1375.3
-Gayrisafi Yurt İçi Hasıla (GSYH) Değişim Oranı (%);region26;624;2024;2997.3
+Gayri Safi Katma Değer (GSKD) (Bin TL);country;26;2025;172133070190.0
+Gayri Safi Katma Değer (GSKD) (Bin TL);province;2106;2025;172133070208.0
+Gayri Safi Katma Değer (GSKD) (Bin TL);region12;312;2025;172133070200.0
+Gayri Safi Katma Değer (GSKD) (Bin TL);region26;676;2025;172133070194.0
+Gayri Safi Katma Değer (GSKD) Değişim Oranı (%);country;16;2025;89.7
+Gayri Safi Katma Değer (GSKD) Değişim Oranı (%);province;1296;2025;6865.9
+Gayri Safi Katma Değer (GSKD) Değişim Oranı (%);region12;192;2025;1030.2
+Gayri Safi Katma Değer (GSKD) Değişim Oranı (%);region26;416;2025;2261.2
+Gayrimenkul Faaliyetleri Girişim Sayısı;country;16;2025;1002701.0
+Gayrimenkul Faaliyetleri Girişim Sayısı;province;1296;2025;1002701.0
+Gayrimenkul Faaliyetleri Girişim Sayısı;region12;192;2025;1002701.0
+Gayrimenkul Faaliyetleri Girişim Sayısı;region26;416;2025;1002701.0
+Gayrisafi Yurt İçi Hasıla (GSYH) (Bin TL);country;26;2025;193566137004.0
+Gayrisafi Yurt İçi Hasıla (GSYH) (Bin TL);province;2106;2025;193566136992.0
+Gayrisafi Yurt İçi Hasıla (GSYH) (Bin TL);region12;312;2025;193566137006.0
+Gayrisafi Yurt İçi Hasıla (GSYH) (Bin TL);region26;676;2025;193566136993.0
+Gayrisafi Yurt İçi Hasıla (GSYH) Değişim Oranı (%);country;26;2025;131.2
+Gayrisafi Yurt İçi Hasıla (GSYH) Değişim Oranı (%);province;2025;2025;9435.9
+Gayrisafi Yurt İçi Hasıla (GSYH) Değişim Oranı (%);region12;300;2025;1423.9
+Gayrisafi Yurt İçi Hasıla (GSYH) Değişim Oranı (%);region26;650;2025;3105.3
 Genel Seçimlere Katılım Oranı (OECD) (%);country;3;2023;260.35
 Genel Seçimlere Katılım Oranı (OECD) (%);province;243;2023;21179.551
 Genel Seçimlere Katılım Oranı (OECD) (%);region26;78;2023;6815.8162
@@ -1328,10 +1328,10 @@ Hibrit Taşıt Sayısı (OECD);region26;272;2024;888912.0
 Hizmetler Sektöründe Çalışan Nüfus (15+ yaş) (1000);country;17;2025;251580.0
 Hizmetler Sektöründe Çalışan Nüfus (15+ yaş) (1000);region12;180;2024;221728.0
 Hizmetler Sektöründe Çalışan Nüfus (15+ yaş) (1000);region26;442;2025;251590.0
-Hizmetler Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);country;25;2024;1526.8
-Hizmetler Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);province;2025;2024;112400.2
-Hizmetler Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region12;300;2024;17457.1
-Hizmetler Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region26;650;2024;36799.5
+Hizmetler Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);country;26;2025;1593.3
+Hizmetler Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);province;2106;2025;117360.9
+Hizmetler Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region12;312;2025;18221.3
+Hizmetler Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region26;676;2025;38410.1
 Hizmetler Sektörünün Toplam İstihdam İçerisindeki Payı (15+ yaş) (%);country;17;2025;911.1
 Hizmetler Sektörünün Toplam İstihdam İçerisindeki Payı (15+ yaş) (%);region12;180;2024;8951.4
 Hizmetler Sektörünün Toplam İstihdam İçerisindeki Payı (15+ yaş) (%);region26;442;2025;21793.5
@@ -1406,50 +1406,50 @@ Karayolu Trafik Kazaları: Bir Milyon Otomobil Başına Ölü Sayısı;region26;
 Kasten Öldürme Oranı (OECD) (Yüz Binde);country;12;2024;30.4
 Kasten Öldürme Oranı (OECD) (Yüz Binde);province;972;2024;2521.2
 Kasten Öldürme Oranı (OECD) (Yüz Binde);region26;312;2024;804.3
-Katma Değerde Sektör Payı: Bilgi ve İletişim (Cari Fiyatlarla) (%);country;25;2024;69.53
-Katma Değerde Sektör Payı: Bilgi ve İletişim (Cari Fiyatlarla) (%);province;2025;2024;2031.53
-Katma Değerde Sektör Payı: Bilgi ve İletişim (Cari Fiyatlarla) (%);region12;300;2024;501.79
-Katma Değerde Sektör Payı: Bilgi ve İletişim (Cari Fiyatlarla) (%);region26;650;2024;841.64
-Katma Değerde Sektör Payı: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);country;25;2024;52.83
-Katma Değerde Sektör Payı: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;3446.56
-Katma Değerde Sektör Payı: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;300;2024;595.43
-Katma Değerde Sektör Payı: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;650;2024;1190.25
-Katma Değerde Sektör Payı: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);country;25;2024;89.38
-Katma Değerde Sektör Payı: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;4020.08
-Katma Değerde Sektör Payı: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);region12;300;2024;769.89
-Katma Değerde Sektör Payı: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);region26;650;2024;1463.78
-Katma Değerde Sektör Payı: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);country;25;2024;237.94
-Katma Değerde Sektör Payı: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;21288.18
-Katma Değerde Sektör Payı: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);region12;300;2024;3048.51
-Katma Değerde Sektör Payı: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);region26;650;2024;6483.85
-Katma Değerde Sektör Payı: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);country;25;2024;302.44
-Katma Değerde Sektör Payı: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;37640.5
-Katma Değerde Sektör Payı: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;300;2024;4895.54
-Katma Değerde Sektör Payı: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;650;2024;10787.45
-Katma Değerde Sektör Payı: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);country;25;2024;121.68
-Katma Değerde Sektör Payı: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;5424.29
-Katma Değerde Sektör Payı: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;300;2024;1085.13
-Katma Değerde Sektör Payı: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;650;2024;2155.48
-Katma Değerde Sektör Payı: Sanayi (Cari Fiyatlarla) (%);country;25;2024;584.39
-Katma Değerde Sektör Payı: Sanayi (Cari Fiyatlarla) (%);province;2025;2024;40283.39
-Katma Değerde Sektör Payı: Sanayi (Cari Fiyatlarla) (%);region12;300;2024;6385.67
-Katma Değerde Sektör Payı: Sanayi (Cari Fiyatlarla) (%);region26;650;2024;14064.76
-Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);country;25;2024;213.7
-Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);province;2025;2024;36388.4
-Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);region12;300;2024;4081.66
-Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);region26;650;2024;9852.72
-Katma Değerde Sektör Payı: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);country;25;2024;653.13
-Katma Değerde Sektör Payı: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);province;2025;2024;38550.47
-Katma Değerde Sektör Payı: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);region12;300;2024;6561.11
-Katma Değerde Sektör Payı: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);region26;650;2024;13877.49
-Katma Değerde Sektör Payı: İmalat Sanayi (Cari Fiyatlarla) (%);country;25;2024;494.23
-Katma Değerde Sektör Payı: İmalat Sanayi (Cari Fiyatlarla) (%);province;2025;2024;31630.44
-Katma Değerde Sektör Payı: İmalat Sanayi (Cari Fiyatlarla) (%);region12;300;2024;5190.57
-Katma Değerde Sektör Payı: İmalat Sanayi (Cari Fiyatlarla) (%);region26;650;2024;11399.13
-Katma Değerde Sektör Payı: İnşaat (Cari Fiyatlarla) (%);country;25;2024;175.03
-Katma Değerde Sektör Payı: İnşaat (Cari Fiyatlarla) (%);province;2025;2024;13426.75
-Katma Değerde Sektör Payı: İnşaat (Cari Fiyatlarla) (%);region12;300;2024;2075.2
-Katma Değerde Sektör Payı: İnşaat (Cari Fiyatlarla) (%);region26;650;2024;4282.37
+Katma Değerde Sektör Payı: Bilgi ve İletişim (Cari Fiyatlarla) (%);country;26;2025;72.5
+Katma Değerde Sektör Payı: Bilgi ve İletişim (Cari Fiyatlarla) (%);province;2106;2025;2091.97
+Katma Değerde Sektör Payı: Bilgi ve İletişim (Cari Fiyatlarla) (%);region12;312;2025;520.77
+Katma Değerde Sektör Payı: Bilgi ve İletişim (Cari Fiyatlarla) (%);region26;676;2025;871.36
+Katma Değerde Sektör Payı: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);country;26;2025;55.53
+Katma Değerde Sektör Payı: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;3575.54
+Katma Değerde Sektör Payı: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;312;2025;623.25
+Katma Değerde Sektör Payı: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;676;2025;1240.02
+Katma Değerde Sektör Payı: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);country;26;2025;93.48
+Katma Değerde Sektör Payı: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;4192.88
+Katma Değerde Sektör Payı: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);region12;312;2025;803.19
+Katma Değerde Sektör Payı: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);region26;676;2025;1525.9
+Katma Değerde Sektör Payı: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);country;26;2025;248.31
+Katma Değerde Sektör Payı: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;22294.99
+Katma Değerde Sektör Payı: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);region12;312;2025;3190.53
+Katma Değerde Sektör Payı: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);region26;676;2025;6786.29
+Katma Değerde Sektör Payı: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);country;26;2025;315.34
+Katma Değerde Sektör Payı: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;39264.14
+Katma Değerde Sektör Payı: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;312;2025;5101.85
+Katma Değerde Sektör Payı: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;676;2025;11242.88
+Katma Değerde Sektör Payı: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);country;26;2025;127.81
+Katma Değerde Sektör Payı: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;5795.18
+Katma Değerde Sektör Payı: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;312;2025;1148.18
+Katma Değerde Sektör Payı: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;676;2025;2291.98
+Katma Değerde Sektör Payı: Sanayi (Cari Fiyatlarla) (%);country;26;2025;605.36
+Katma Değerde Sektör Payı: Sanayi (Cari Fiyatlarla) (%);province;2106;2025;41887.28
+Katma Değerde Sektör Payı: Sanayi (Cari Fiyatlarla) (%);region12;312;2025;6629.95
+Katma Değerde Sektör Payı: Sanayi (Cari Fiyatlarla) (%);region26;676;2025;14603.29
+Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);country;26;2025;219.59
+Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);province;2106;2025;37381.29
+Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);region12;312;2025;4191.1
+Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);region26;676;2025;10121.19
+Katma Değerde Sektör Payı: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);country;26;2025;680.49
+Katma Değerde Sektör Payı: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);province;2106;2025;40147.56
+Katma Değerde Sektör Payı: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);region12;312;2025;6833.83
+Katma Değerde Sektör Payı: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);region26;676;2025;14452.43
+Katma Değerde Sektör Payı: İmalat Sanayi (Cari Fiyatlarla) (%);country;26;2025;511.82
+Katma Değerde Sektör Payı: İmalat Sanayi (Cari Fiyatlarla) (%);province;2106;2025;32884.93
+Katma Değerde Sektör Payı: İmalat Sanayi (Cari Fiyatlarla) (%);region12;312;2025;5387.72
+Katma Değerde Sektör Payı: İmalat Sanayi (Cari Fiyatlarla) (%);region26;676;2025;11830.54
+Katma Değerde Sektör Payı: İnşaat (Cari Fiyatlarla) (%);country;26;2025;181.63
+Katma Değerde Sektör Payı: İnşaat (Cari Fiyatlarla) (%);province;2106;2025;13969.57
+Katma Değerde Sektör Payı: İnşaat (Cari Fiyatlarla) (%);region12;312;2025;2157.34
+Katma Değerde Sektör Payı: İnşaat (Cari Fiyatlarla) (%);region26;676;2025;4464.38
 Kent Nüfusu (OECD);fua;312;2024;448160102.0
 Kentsel Isı Adası, Yaz Geceleri (OECD Kent) (°C);fua;286;2023;700.8
 Kentsel Isı Adası, Yaz Gündüzleri (OECD Kent) (°C);fua;286;2023;214.0
@@ -1470,21 +1470,21 @@ Kişi Başına Canlı Hayvanlar Değeri (TL);country;15;2021;17368.0
 Kişi Başına Canlı Hayvanlar Değeri (TL);province;1215;2021;2494131.0
 Kişi Başına Canlı Hayvanlar Değeri (TL);region12;147;2021;268559.0
 Kişi Başına Canlı Hayvanlar Değeri (TL);region26;390;2021;651469.0
-Kişi Başına GSYH ($);country;25;2024;232569.0
-Kişi Başına GSYH ($);province;2025;2024;14404143.0
-Kişi Başına GSYH ($);region12;300;2024;2460740.0
-Kişi Başına GSYH ($);region26;650;2024;5031559.0
-Kişi Başına GSYH (TL);country;25;2024;1517335.0
-Kişi Başına GSYH (TL);province;2025;2024;94457071.0
-Kişi Başına GSYH (TL);region12;300;2024;16071896.0
-Kişi Başına GSYH (TL);region26;650;2024;32948507.0
-Kişi Başına GSYH Endeksi (Türkiye=100);province;2025;2024;154449.3458
-Kişi Başına GSYH Endeksi (Türkiye=100);region26;650;2024;54053.5169
+Kişi Başına GSYH ($);country;26;2025;250703.0
+Kişi Başına GSYH ($);province;2106;2025;15551877.0
+Kişi Başına GSYH ($);region12;312;2025;2653794.0
+Kişi Başına GSYH ($);region26;676;2025;5428621.0
+Kişi Başına GSYH (TL);country;26;2025;2233018.0
+Kişi Başına GSYH (TL);province;2106;2025;139712246.0
+Kişi Başına GSYH (TL);region12;312;2025;23690325.0
+Kişi Başına GSYH (TL);region26;676;2025;48611640.0
+Kişi Başına GSYH Endeksi (Türkiye=100);province;2106;2025;160785.5811
+Kişi Başına GSYH Endeksi (Türkiye=100);region26;676;2025;56244.4782
 Kişi Başına GSYH, SGP (OECD Kent) ($);fua;220;2023;5619734.0
-Kişi Başına GSYH, Satın Alma Gücü Paritesiyle (SGP) ($);country;12;2024;374950.0
-Kişi Başına GSYH, Satın Alma Gücü Paritesiyle (SGP) ($);province;972;2024;23133869.0
-Kişi Başına GSYH, Satın Alma Gücü Paritesiyle (SGP) ($);region12;144;2024;3938393.0
-Kişi Başına GSYH, Satın Alma Gücü Paritesiyle (SGP) ($);region26;312;2024;8077895.0
+Kişi Başına GSYH, Satın Alma Gücü Paritesiyle (SGP) ($);country;12;2024;375040.0
+Kişi Başına GSYH, Satın Alma Gücü Paritesiyle (SGP) ($);province;972;2024;23158745.0
+Kişi Başına GSYH, Satın Alma Gücü Paritesiyle (SGP) ($);region12;144;2024;3939825.0
+Kişi Başına GSYH, Satın Alma Gücü Paritesiyle (SGP) ($);region26;312;2024;8083539.0
 Kişi Başına Harcanabilir Hanehalkı Geliri (OECD) (TL);country;3;2021;36158.2
 Kişi Başına Harcanabilir Hanehalkı Geliri (OECD) (TL);region26;52;2021;666694.3
 Kişi Başına Harcanabilir Hanehalkı Geliri, SGP (OECD) ($);country;3;2021;18782.8
@@ -1522,10 +1522,10 @@ Kişi Başına İhracat ($) (Faaliyet İline Göre);province;324;2025;673128.3
 Kişi Başına İhracat ($) (Faaliyet İline Göre);region12;48;2025;123601.4
 Kişi Başına İhracat ($) (Faaliyet İline Göre);region26;104;2025;262499.8
 Kişi Başına İmalat Kaynaklı Sera Gazı (OECD Kent) (t CO2e);fua;312;2024;388.2063
-Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;country;15;2024;4781953.0
-Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;province;1215;2024;4781953.0
-Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;region12;180;2024;4781953.0
-Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;region26;390;2024;4781953.0
+Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;country;16;2025;5144713.0
+Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;province;1296;2025;5144713.0
+Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;region12;192;2025;5144713.0
+Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı;region26;416;2025;5144713.0
 Konut Fiyatlarından Memnuniyet (OECD) (%);region26;26;2024;767.3
 Konut Maliyetinin Harcanabilir Gelirdeki Payı (OECD) (%);country;12;2024;137.48
 Konut Maliyetinin Harcanabilir Gelirdeki Payı (OECD) (%);region26;311;2024;3556.16
@@ -1597,10 +1597,10 @@ Kültür, Sanat Eğlence, Dinlence ve Spor İthalatı (1000 $);country;12;2024;3
 Kültür, Sanat Eğlence, Dinlence ve Spor İthalatı (1000 $);province;350;2024;371478.0
 Kültür, Sanat Eğlence, Dinlence ve Spor İthalatı (1000 $);region12;125;2024;371493.0
 Kültür, Sanat Eğlence, Dinlence ve Spor İthalatı (1000 $);region26;220;2024;371486.0
-Kültür, Sanat, Eğlence, Dinlence ve Spor Girişim Sayısı;country;15;2024;800576.0
-Kültür, Sanat, Eğlence, Dinlence ve Spor Girişim Sayısı;province;1215;2024;800576.0
-Kültür, Sanat, Eğlence, Dinlence ve Spor Girişim Sayısı;region12;180;2024;800576.0
-Kültür, Sanat, Eğlence, Dinlence ve Spor Girişim Sayısı;region26;390;2024;800576.0
+Kültür, Sanat, Eğlence, Dinlence ve Spor Girişim Sayısı;country;16;2025;880933.0
+Kültür, Sanat, Eğlence, Dinlence ve Spor Girişim Sayısı;province;1296;2025;880933.0
+Kültür, Sanat, Eğlence, Dinlence ve Spor Girişim Sayısı;region12;192;2025;880933.0
+Kültür, Sanat, Eğlence, Dinlence ve Spor Girişim Sayısı;region26;416;2025;880933.0
 Kümes Hayvanı Sayısı;country;31;2025;9028718709.0
 Kümes Hayvanı Sayısı;province;2503;2025;9028718709.0
 Kümes Hayvanı Sayısı;region12;196;2025;4943446259.0
@@ -1646,10 +1646,10 @@ Lise veya Dengi Mezunu;district;11663;2024;182033770.0
 Lokanta ve Oteller Grubu Fiyat Düzeyi Endeksi (Türkiye=100);country;4;2024;400.0
 Lokanta ve Oteller Grubu Fiyat Düzeyi Endeksi (Türkiye=100);region26;104;2024;10400.07
 Lokanta ve Oteller Grubunun Toplam Harcama İçerisindeki Payı (2017-2019) (%);region26;26;2019;147.8
-Madencilik ve Taşocakçılığı Girişim Sayısı;country;15;2024;93841.0
-Madencilik ve Taşocakçılığı Girişim Sayısı;province;1214;2024;93841.0
-Madencilik ve Taşocakçılığı Girişim Sayısı;region12;180;2024;93841.0
-Madencilik ve Taşocakçılığı Girişim Sayısı;region26;390;2024;93841.0
+Madencilik ve Taşocakçılığı Girişim Sayısı;country;16;2025;100654.0
+Madencilik ve Taşocakçılığı Girişim Sayısı;province;1295;2025;100654.0
+Madencilik ve Taşocakçılığı Girişim Sayısı;region12;192;2025;100654.0
+Madencilik ve Taşocakçılığı Girişim Sayısı;region26;416;2025;100654.0
 Madencilik ve Taşocakçılığı Sektöründe İhracatın İthalatı Karşılama Oranı (%);country;12;2024;127.3
 Madencilik ve Taşocakçılığı Sektöründe İhracatın İthalatı Karşılama Oranı (%);province;702;2024;53780393.0
 Madencilik ve Taşocakçılığı Sektöründe İhracatın İthalatı Karşılama Oranı (%);region12;144;2024;237430.0
@@ -1730,10 +1730,10 @@ Mesken Elektrik Tüketimi (MWh);country;24;2023;1035676997.0
 Mesken Elektrik Tüketimi (MWh);province;1944;2023;1035677022.0
 Mesken Elektrik Tüketimi (MWh);region12;178;2023;812276403.0
 Mesken Elektrik Tüketimi (MWh);region26;624;2023;1035677004.0
-Mesleki, Bilimsel ve Teknik Faaliyetler Girişim Sayısı;country;15;2024;3590864.0
-Mesleki, Bilimsel ve Teknik Faaliyetler Girişim Sayısı;province;1215;2024;3590864.0
-Mesleki, Bilimsel ve Teknik Faaliyetler Girişim Sayısı;region12;180;2024;3590864.0
-Mesleki, Bilimsel ve Teknik Faaliyetler Girişim Sayısı;region26;390;2024;3590864.0
+Mesleki, Bilimsel ve Teknik Faaliyetler Girişim Sayısı;country;16;2025;3955957.0
+Mesleki, Bilimsel ve Teknik Faaliyetler Girişim Sayısı;province;1296;2025;3955957.0
+Mesleki, Bilimsel ve Teknik Faaliyetler Girişim Sayısı;region12;192;2025;3955957.0
+Mesleki, Bilimsel ve Teknik Faaliyetler Girişim Sayısı;region26;416;2025;3955957.0
 Mesleki, Bilimsel ve Teknik Faaliyetler Sektöründe İhracatın İthalatı Karşılama Oranı (%);country;12;2024;1096.7
 Mesleki, Bilimsel ve Teknik Faaliyetler Sektöründe İhracatın İthalatı Karşılama Oranı (%);province;83;2024;148518.8
 Mesleki, Bilimsel ve Teknik Faaliyetler Sektöründe İhracatın İthalatı Karşılama Oranı (%);region12;71;2024;65365.4
@@ -3636,10 +3636,10 @@ Sabit İnternet İndirme Hızı (OECD Kent) (Türkiye=100);fua;182;2025;-950.9
 Sanayi Sektöründe Çalışan Nüfus (15+ yaş) (1000);country;17;2025;124784.0
 Sanayi Sektöründe Çalışan Nüfus (15+ yaş) (1000);region12;180;2024;110604.0
 Sanayi Sektöründe Çalışan Nüfus (15+ yaş) (1000);region26;442;2025;124775.0
-Sanayi Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);country;25;2024;759.4
-Sanayi Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);province;2025;2024;53710.6
-Sanayi Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region12;300;2024;8461.4
-Sanayi Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region26;650;2024;18348.6
+Sanayi Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);country;26;2025;787.0
+Sanayi Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);province;2106;2025;55858.0
+Sanayi Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region12;312;2025;8787.8
+Sanayi Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region26;676;2025;19069.2
 Sanayi Sektörünün Toplam İstihdam İçerisindeki Payı (15+ yaş) (%);country;17;2025;454.0
 Sanayi Sektörünün Toplam İstihdam İçerisindeki Payı (15+ yaş) (%);region12;180;2024;4358.7
 Sanayi Sektörünün Toplam İstihdam İçerisindeki Payı (15+ yaş) (%);region26;442;2025;10583.1
@@ -3674,50 +3674,50 @@ Sebze Ekilen Tarım Alanı (Hektar);country;30;2024;25032756.0
 Sebze Ekilen Tarım Alanı (Hektar);province;2409;2024;25032832.0
 Sebze Ekilen Tarım Alanı (Hektar);region12;195;2024;11834854.0
 Sebze Ekilen Tarım Alanı (Hektar);region26;780;2024;25032788.0
-Sektörlere Göre Katma Değer: Bilgi ve İletişim (Cari Fiyatlarla) (Bin TL);country;25;2024;3186906637.0
-Sektörlere Göre Katma Değer: Bilgi ve İletişim (Cari Fiyatlarla) (Bin TL);province;2025;2024;3186906631.0
-Sektörlere Göre Katma Değer: Bilgi ve İletişim (Cari Fiyatlarla) (Bin TL);region12;300;2024;3186906636.0
-Sektörlere Göre Katma Değer: Bilgi ve İletişim (Cari Fiyatlarla) (Bin TL);region26;650;2024;3186906631.0
-Sektörlere Göre Katma Değer: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;25;2024;2751716408.0
-Sektörlere Göre Katma Değer: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2025;2024;2751716393.0
-Sektörlere Göre Katma Değer: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;300;2024;2751716406.0
-Sektörlere Göre Katma Değer: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;650;2024;2751716411.0
-Sektörlere Göre Katma Değer: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;25;2024;4214716907.0
-Sektörlere Göre Katma Değer: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2025;2024;4214716906.0
-Sektörlere Göre Katma Değer: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;300;2024;4214716916.0
-Sektörlere Göre Katma Değer: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;650;2024;4214716909.0
-Sektörlere Göre Katma Değer: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;25;2024;9298370959.0
-Sektörlere Göre Katma Değer: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2025;2024;9298370966.0
-Sektörlere Göre Katma Değer: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;300;2024;9298370959.0
-Sektörlere Göre Katma Değer: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;650;2024;9298370954.0
-Sektörlere Göre Katma Değer: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;25;2024;14073936117.0
-Sektörlere Göre Katma Değer: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2025;2024;14073936115.0
-Sektörlere Göre Katma Değer: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;300;2024;14073936117.0
-Sektörlere Göre Katma Değer: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;650;2024;14073936124.0
-Sektörlere Göre Katma Değer: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;25;2024;6473236488.0
-Sektörlere Göre Katma Değer: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2025;2024;6473236475.0
-Sektörlere Göre Katma Değer: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;300;2024;6473236495.0
-Sektörlere Göre Katma Değer: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;650;2024;6473236485.0
-Sektörlere Göre Katma Değer: Sanayi (Cari Fiyatlarla) (Bin TL);country;25;2024;28282320031.0
-Sektörlere Göre Katma Değer: Sanayi (Cari Fiyatlarla) (Bin TL);province;2025;2024;28282320061.0
-Sektörlere Göre Katma Değer: Sanayi (Cari Fiyatlarla) (Bin TL);region12;300;2024;28282320035.0
-Sektörlere Göre Katma Değer: Sanayi (Cari Fiyatlarla) (Bin TL);region26;650;2024;28282320034.0
-Sektörlere Göre Katma Değer: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (Bin TL);country;25;2024;8297402719.0
-Sektörlere Göre Katma Değer: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (Bin TL);province;2025;2024;8297402725.0
-Sektörlere Göre Katma Değer: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (Bin TL);region12;300;2024;8297402726.0
-Sektörlere Göre Katma Değer: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (Bin TL);region26;650;2024;8297402724.0
-Sektörlere Göre Katma Değer: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (Bin TL);country;25;2024;31800499191.0
-Sektörlere Göre Katma Değer: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (Bin TL);province;2025;2024;31800499192.0
-Sektörlere Göre Katma Değer: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (Bin TL);region12;300;2024;31800499198.0
-Sektörlere Göre Katma Değer: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (Bin TL);region26;650;2024;31800499201.0
-Sektörlere Göre Katma Değer: İmalat Sanayi (Cari Fiyatlarla) (Bin TL);country;25;2024;24018543737.0
-Sektörlere Göre Katma Değer: İmalat Sanayi (Cari Fiyatlarla) (Bin TL);province;2025;2024;24018543730.0
-Sektörlere Göre Katma Değer: İmalat Sanayi (Cari Fiyatlarla) (Bin TL);region12;300;2024;24018543743.0
-Sektörlere Göre Katma Değer: İmalat Sanayi (Cari Fiyatlarla) (Bin TL);region26;650;2024;24018543733.0
-Sektörlere Göre Katma Değer: İnşaat (Cari Fiyatlarla) (Bin TL);country;25;2024;7573707124.0
-Sektörlere Göre Katma Değer: İnşaat (Cari Fiyatlarla) (Bin TL);province;2025;2024;7573707126.0
-Sektörlere Göre Katma Değer: İnşaat (Cari Fiyatlarla) (Bin TL);region12;300;2024;7573707123.0
-Sektörlere Göre Katma Değer: İnşaat (Cari Fiyatlarla) (Bin TL);region26;650;2024;7573707132.0
+Sektörlere Göre Katma Değer: Bilgi ve İletişim (Cari Fiyatlarla) (Bin TL);country;26;2025;4859933259.0
+Sektörlere Göre Katma Değer: Bilgi ve İletişim (Cari Fiyatlarla) (Bin TL);province;2106;2025;4859933257.0
+Sektörlere Göre Katma Değer: Bilgi ve İletişim (Cari Fiyatlarla) (Bin TL);region12;312;2025;4859933259.0
+Sektörlere Göre Katma Değer: Bilgi ve İletişim (Cari Fiyatlarla) (Bin TL);region26;676;2025;4859933255.0
+Sektörlere Göre Katma Değer: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;26;2025;4262212782.0
+Sektörlere Göre Katma Değer: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2106;2025;4262212772.0
+Sektörlere Göre Katma Değer: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;312;2025;4262212780.0
+Sektörlere Göre Katma Değer: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;676;2025;4262212785.0
+Sektörlere Göre Katma Değer: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;26;2025;6516940575.0
+Sektörlere Göre Katma Değer: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2106;2025;6516940576.0
+Sektörlere Göre Katma Değer: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;312;2025;6516940582.0
+Sektörlere Göre Katma Değer: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;676;2025;6516940577.0
+Sektörlere Göre Katma Değer: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;26;2025;15127344644.0
+Sektörlere Göre Katma Değer: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2106;2025;15127344654.0
+Sektörlere Göre Katma Değer: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;312;2025;15127344644.0
+Sektörlere Göre Katma Değer: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;676;2025;15127344641.0
+Sektörlere Göre Katma Değer: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;26;2025;21325125909.0
+Sektörlere Göre Katma Değer: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2106;2025;21325125907.0
+Sektörlere Göre Katma Değer: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;312;2025;21325125909.0
+Sektörlere Göre Katma Değer: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;676;2025;21325125915.0
+Sektörlere Göre Katma Değer: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);country;26;2025;9923124682.0
+Sektörlere Göre Katma Değer: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);province;2106;2025;9923124672.0
+Sektörlere Göre Katma Değer: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region12;312;2025;9923124686.0
+Sektörlere Göre Katma Değer: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (Bin TL);region26;676;2025;9923124685.0
+Sektörlere Göre Katma Değer: Sanayi (Cari Fiyatlarla) (Bin TL);country;26;2025;40039713572.0
+Sektörlere Göre Katma Değer: Sanayi (Cari Fiyatlarla) (Bin TL);province;2106;2025;40039713601.0
+Sektörlere Göre Katma Değer: Sanayi (Cari Fiyatlarla) (Bin TL);region12;312;2025;40039713578.0
+Sektörlere Göre Katma Değer: Sanayi (Cari Fiyatlarla) (Bin TL);region26;676;2025;40039713571.0
+Sektörlere Göre Katma Değer: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (Bin TL);country;26;2025;11606728914.0
+Sektörlere Göre Katma Değer: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (Bin TL);province;2106;2025;11606728917.0
+Sektörlere Göre Katma Değer: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (Bin TL);region12;312;2025;11606728921.0
+Sektörlere Göre Katma Değer: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (Bin TL);region26;676;2025;11606728918.0
+Sektörlere Göre Katma Değer: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (Bin TL);country;26;2025;47184186631.0
+Sektörlere Göre Katma Değer: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (Bin TL);province;2106;2025;47184186627.0
+Sektörlere Göre Katma Değer: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (Bin TL);region12;312;2025;47184186642.0
+Sektörlere Göre Katma Değer: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (Bin TL);region26;676;2025;47184186640.0
+Sektörlere Göre Katma Değer: İmalat Sanayi (Cari Fiyatlarla) (Bin TL);country;26;2025;33899626386.0
+Sektörlere Göre Katma Değer: İmalat Sanayi (Cari Fiyatlarla) (Bin TL);province;2106;2025;33899626377.0
+Sektörlere Göre Katma Değer: İmalat Sanayi (Cari Fiyatlarla) (Bin TL);region12;312;2025;33899626392.0
+Sektörlere Göre Katma Değer: İmalat Sanayi (Cari Fiyatlarla) (Bin TL);region26;676;2025;33899626378.0
+Sektörlere Göre Katma Değer: İnşaat (Cari Fiyatlarla) (Bin TL);country;26;2025;11287759218.0
+Sektörlere Göre Katma Değer: İnşaat (Cari Fiyatlarla) (Bin TL);province;2106;2025;11287759221.0
+Sektörlere Göre Katma Değer: İnşaat (Cari Fiyatlarla) (Bin TL);region12;312;2025;11287759217.0
+Sektörlere Göre Katma Değer: İnşaat (Cari Fiyatlarla) (Bin TL);region26;676;2025;11287759227.0
 Sendikalaşma Oranı (%);country;11;2024;142.06
 Sendikalaşma Oranı (%);province;891;2024;13661.46
 Seçilmiş Ölüm Nedenlerine Göre Ölüm Sayısı: Bilinmeyen;country;7;2024;161889.0
@@ -3827,10 +3827,10 @@ Su Temini İşleri ve Hizmetleri Çevresel Yatırım Harcamaları (TL);country;1
 Su Temini İşleri ve Hizmetleri Çevresel Yatırım Harcamaları (TL);province;1139;2016;19357782577.0
 Su Temini İşleri ve Hizmetleri Çevresel Yatırım Harcamaları (TL);region12;81;2016;15903626371.0
 Su Temini İşleri ve Hizmetleri Çevresel Yatırım Harcamaları (TL);region26;390;2016;19357782573.0
-"Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Girişim Sayısı";country;15;2024;76450.0
-"Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Girişim Sayısı";province;1194;2024;76450.0
-"Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Girişim Sayısı";region12;180;2024;76450.0
-"Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Girişim Sayısı";region26;390;2024;76450.0
+"Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Girişim Sayısı";country;16;2025;83628.0
+"Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Girişim Sayısı";province;1275;2025;83628.0
+"Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Girişim Sayısı";region12;192;2025;83628.0
+"Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Girişim Sayısı";region26;416;2025;83628.0
 "Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Sektöründe İhracatın İthalatı Karşılama Oranı (%)";country;12;2024;102.4
 "Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Sektöründe İhracatın İthalatı Karşılama Oranı (%)";province;517;2024;367810.9
 "Su Temini; Kanalizasyon, Atık Yönetimi ve İyileştirme Faaliyetleri Sektöründe İhracatın İthalatı Karşılama Oranı (%)";region12;141;2024;13833.8
@@ -3944,10 +3944,10 @@ Tarım Sektöründe Çalışan Nüfus (15+ yaş) (1000);region26;442;2025;89902.
 Tarım Sektörünün Toplam İstihdam İçerisindeki Payı (15+ yaş) (%);country;17;2025;334.9
 Tarım Sektörünün Toplam İstihdam İçerisindeki Payı (15+ yaş) (%);region12;180;2024;4691.2
 Tarım Sektörünün Toplam İstihdam İçerisindeki Payı (15+ yaş) (%);region26;442;2025;11825.2
-Tarım, Ormancılık ve Balıkçılık Girişim Sayısı;country;15;2024;473545.0
-Tarım, Ormancılık ve Balıkçılık Girişim Sayısı;province;1215;2024;473545.0
-Tarım, Ormancılık ve Balıkçılık Girişim Sayısı;region12;180;2024;473545.0
-Tarım, Ormancılık ve Balıkçılık Girişim Sayısı;region26;390;2024;473545.0
+Tarım, Ormancılık ve Balıkçılık Girişim Sayısı;country;16;2025;515631.0
+Tarım, Ormancılık ve Balıkçılık Girişim Sayısı;province;1296;2025;515631.0
+Tarım, Ormancılık ve Balıkçılık Girişim Sayısı;region12;192;2025;515631.0
+Tarım, Ormancılık ve Balıkçılık Girişim Sayısı;region26;416;2025;515631.0
 Tarım, Ormancılık ve Balıkçılık Sektöründe İhracatın İthalatı Karşılama Oranı (%);country;12;2024;787.2
 Tarım, Ormancılık ve Balıkçılık Sektöründe İhracatın İthalatı Karşılama Oranı (%);province;873;2024;872035.9
 Tarım, Ormancılık ve Balıkçılık Sektöründe İhracatın İthalatı Karşılama Oranı (%);region12;144;2024;24551.7
@@ -3988,10 +3988,10 @@ Tarımsal Faaliyetler Elektrik Tüketimi (MWh);country;14;2023;104191367.0
 Tarımsal Faaliyetler Elektrik Tüketimi (MWh);province;1130;2023;104191357.0
 Tarımsal Faaliyetler Elektrik Tüketimi (MWh);region12;168;2023;104281999.0
 Tarımsal Faaliyetler Elektrik Tüketimi (MWh);region26;364;2023;104191361.0
-Tarımın Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);country;25;2024;213.9
-Tarımın Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);province;2025;2024;36389.9
-Tarımın Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region12;300;2024;4081.7
-Tarımın Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region26;650;2024;9851.6
+Tarımın Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);country;26;2025;219.7
+Tarımın Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);province;2106;2025;37383.4
+Tarımın Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region12;312;2025;4191.5
+Tarımın Sektörünün Ekonomi İçindeki Payı (Cari Fiyatlarla) (%);region26;676;2025;10120.4
 Tekstilde Kullanılan Ham Bitkiler Üretim Miktarı (Ton);country;30;2024;25447929.0
 Tekstilde Kullanılan Ham Bitkiler Üretim Miktarı (Ton);province;906;2024;25447929.0
 Tekstilde Kullanılan Ham Bitkiler Üretim Miktarı (Ton);region12;180;2024;12634782.0
@@ -4102,10 +4102,10 @@ Toplanan Atık Miktarı (1000 Ton);province;1214;2024;414046.0
 Toplanan Atık Miktarı (1000 Ton);region12;103;2024;275031.0
 Toplanan Atık Miktarı (1000 Ton);region26;390;2024;414049.0
 Toprak Nemi Anomalisi (OECD Kent) (%);fua;338;2025;-782.4
-"Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";country;15;2024;19598280.0
-"Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";province;1215;2024;19598280.0
-"Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";region12;180;2024;19598280.0
-"Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";region26;390;2024;19598280.0
+"Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";country;16;2025;21153439.0
+"Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";province;1296;2025;21153439.0
+"Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";region12;192;2025;21153439.0
+"Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";region26;416;2025;21153439.0
 Trafik Kazalarında Yaralı Sayısı;country;31;2025;6804147.0
 Trafik Kazalarında Yaralı Sayısı;province;2504;2025;6804147.0
 Trafik Kazalarında Yaralı Sayısı;region12;207;2025;4899750.0
@@ -4207,45 +4207,45 @@ TÜFE Yıllık Değişim (Aralık-Aralık, 2003=100): Ulaştırma (%);country;21
 TÜFE Yıllık Değişim (Aralık-Aralık, 2003=100): Ulaştırma (%);region26;442;2021;5662.94
 TÜFE Yıllık Değişim (Aralık-Aralık, 2003=100): Çeşitli Mal ve Hizmetler (%);country;21;2025;421.05
 TÜFE Yıllık Değişim (Aralık-Aralık, 2003=100): Çeşitli Mal ve Hizmetler (%);region26;442;2021;6467.16
-Türkiye GSKD'si İçindeki Pay (Cari Fiyatlarla) (%);province;2025;2024;2500.14
-Türkiye GSKD'si İçindeki Pay (Cari Fiyatlarla) (%);region12;50;2024;803.95
-Türkiye GSKD'si İçindeki Pay (Cari Fiyatlarla) (%);region26;75;2024;1139.73
-Türkiye GSYH'si İçindeki Pay (Cari Fiyatlarla) (%);province;2025;2024;2500.14
-Türkiye GSYH'si İçindeki Pay (Cari Fiyatlarla) (%);region12;50;2024;803.95
-Türkiye GSYH'si İçindeki Pay (Cari Fiyatlarla) (%);region26;75;2024;1139.73
-Türkiye Sektör Katma Değeri İçindeki Pay: Bilgi ve İletişim (Cari Fiyatlarla) (%);province;2025;2024;2499.84
-Türkiye Sektör Katma Değeri İçindeki Pay: Bilgi ve İletişim (Cari Fiyatlarla) (%);region12;58;2024;1716.32
-Türkiye Sektör Katma Değeri İçindeki Pay: Bilgi ve İletişim (Cari Fiyatlarla) (%);region26;106;2024;2055.53
-Türkiye Sektör Katma Değeri İçindeki Pay: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;2499.91
-Türkiye Sektör Katma Değeri İçindeki Pay: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;55;2024;953.4
-Türkiye Sektör Katma Değeri İçindeki Pay: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;76;2024;1428.13
-Türkiye Sektör Katma Değeri İçindeki Pay: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;2500.12
-Türkiye Sektör Katma Değeri İçindeki Pay: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);region12;50;2024;1368.41
-Türkiye Sektör Katma Değeri İçindeki Pay: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);region26;76;2024;1751.67
-Türkiye Sektör Katma Değeri İçindeki Pay: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;2500.29
-Türkiye Sektör Katma Değeri İçindeki Pay: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);region12;50;2024;818.57
-Türkiye Sektör Katma Değeri İçindeki Pay: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);region26;75;2024;1104.7
-Türkiye Sektör Katma Değeri İçindeki Pay: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;2500.0
-Türkiye Sektör Katma Değeri İçindeki Pay: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;50;2024;485.61
-Türkiye Sektör Katma Değeri İçindeki Pay: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;75;2024;879.37
-Türkiye Sektör Katma Değeri İçindeki Pay: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2025;2024;2500.18
-Türkiye Sektör Katma Değeri İçindeki Pay: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;50;2024;1148.58
-Türkiye Sektör Katma Değeri İçindeki Pay: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;85;2024;1669.76
-Türkiye Sektör Katma Değeri İçindeki Pay: Sanayi (Cari Fiyatlarla) (%);province;2025;2024;2499.93
-Türkiye Sektör Katma Değeri İçindeki Pay: Sanayi (Cari Fiyatlarla) (%);region12;50;2024;691.06
-Türkiye Sektör Katma Değeri İçindeki Pay: Sanayi (Cari Fiyatlarla) (%);region26;76;2024;1028.97
-Türkiye Sektör Katma Değeri İçindeki Pay: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);province;2025;2024;2500.03
-Türkiye Sektör Katma Değeri İçindeki Pay: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);region12;50;2024;118.3
-Türkiye Sektör Katma Değeri İçindeki Pay: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);region26;75;2024;181.88
-Türkiye Sektör Katma Değeri İçindeki Pay: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);province;2025;2024;2499.84
-Türkiye Sektör Katma Değeri İçindeki Pay: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);region12;50;2024;1031.31
-Türkiye Sektör Katma Değeri İçindeki Pay: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);region26;83;2024;1356.54
-Türkiye Sektör Katma Değeri İçindeki Pay: İmalat Sanayi (Cari Fiyatlarla) (%);province;2025;2024;2500.29
-Türkiye Sektör Katma Değeri İçindeki Pay: İmalat Sanayi (Cari Fiyatlarla) (%);region12;51;2024;718.23
-Türkiye Sektör Katma Değeri İçindeki Pay: İmalat Sanayi (Cari Fiyatlarla) (%);region26;105;2024;1044.19
-Türkiye Sektör Katma Değeri İçindeki Pay: İnşaat (Cari Fiyatlarla) (%);province;2025;2024;2499.79
-Türkiye Sektör Katma Değeri İçindeki Pay: İnşaat (Cari Fiyatlarla) (%);region12;50;2024;901.62
-Türkiye Sektör Katma Değeri İçindeki Pay: İnşaat (Cari Fiyatlarla) (%);region26;75;2024;1312.42
+Türkiye GSKD'si İçindeki Pay (Cari Fiyatlarla) (%);province;2106;2025;2600.12
+Türkiye GSKD'si İçindeki Pay (Cari Fiyatlarla) (%);region12;52;2025;835.47
+Türkiye GSKD'si İçindeki Pay (Cari Fiyatlarla) (%);region26;78;2025;1184.47
+Türkiye GSYH'si İçindeki Pay (Cari Fiyatlarla) (%);province;2106;2025;2600.12
+Türkiye GSYH'si İçindeki Pay (Cari Fiyatlarla) (%);region12;52;2025;835.47
+Türkiye GSYH'si İçindeki Pay (Cari Fiyatlarla) (%);region26;78;2025;1184.47
+Türkiye Sektör Katma Değeri İçindeki Pay: Bilgi ve İletişim (Cari Fiyatlarla) (%);province;2106;2025;2599.9
+Türkiye Sektör Katma Değeri İçindeki Pay: Bilgi ve İletişim (Cari Fiyatlarla) (%);region12;61;2025;1798.48
+Türkiye Sektör Katma Değeri İçindeki Pay: Bilgi ve İletişim (Cari Fiyatlarla) (%);region26;113;2025;2142.46
+Türkiye Sektör Katma Değeri İçindeki Pay: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;2599.96
+Türkiye Sektör Katma Değeri İçindeki Pay: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;58;2025;1024.54
+Türkiye Sektör Katma Değeri İçindeki Pay: Diğer Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;79;2025;1499.32
+Türkiye Sektör Katma Değeri İçindeki Pay: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;2600.12
+Türkiye Sektör Katma Değeri İçindeki Pay: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);region12;52;2025;1429.08
+Türkiye Sektör Katma Değeri İçindeki Pay: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%);region26;79;2025;1823.88
+Türkiye Sektör Katma Değeri İçindeki Pay: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;2600.27
+Türkiye Sektör Katma Değeri İçindeki Pay: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);region12;52;2025;847.74
+Türkiye Sektör Katma Değeri İçindeki Pay: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%);region26;78;2025;1144.25
+Türkiye Sektör Katma Değeri İçindeki Pay: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;2600.04
+Türkiye Sektör Katma Değeri İçindeki Pay: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;52;2025;504.69
+Türkiye Sektör Katma Değeri İçindeki Pay: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;78;2025;913.31
+Türkiye Sektör Katma Değeri İçindeki Pay: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);province;2106;2025;2600.19
+Türkiye Sektör Katma Değeri İçindeki Pay: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region12;52;2025;1196.86
+Türkiye Sektör Katma Değeri İçindeki Pay: Mesleki, İdari ve Destek Hizmet Faaliyetleri (Cari Fiyatlarla) (%);region26;89;2025;1724.61
+Türkiye Sektör Katma Değeri İçindeki Pay: Sanayi (Cari Fiyatlarla) (%);province;2106;2025;2599.94
+Türkiye Sektör Katma Değeri İçindeki Pay: Sanayi (Cari Fiyatlarla) (%);region12;52;2025;714.57
+Türkiye Sektör Katma Değeri İçindeki Pay: Sanayi (Cari Fiyatlarla) (%);region26;79;2025;1066.91
+Türkiye Sektör Katma Değeri İçindeki Pay: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);province;2106;2025;2599.99
+Türkiye Sektör Katma Değeri İçindeki Pay: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);region12;52;2025;122.09
+Türkiye Sektör Katma Değeri İçindeki Pay: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%);region26;78;2025;189.84
+Türkiye Sektör Katma Değeri İçindeki Pay: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);province;2106;2025;2599.87
+Türkiye Sektör Katma Değeri İçindeki Pay: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);region12;52;2025;1071.89
+Türkiye Sektör Katma Değeri İçindeki Pay: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%);region26;86;2025;1409.28
+Türkiye Sektör Katma Değeri İçindeki Pay: İmalat Sanayi (Cari Fiyatlarla) (%);province;2106;2025;2600.28
+Türkiye Sektör Katma Değeri İçindeki Pay: İmalat Sanayi (Cari Fiyatlarla) (%);region12;53;2025;742.1
+Türkiye Sektör Katma Değeri İçindeki Pay: İmalat Sanayi (Cari Fiyatlarla) (%);region26;109;2025;1082.9
+Türkiye Sektör Katma Değeri İçindeki Pay: İnşaat (Cari Fiyatlarla) (%);province;2106;2025;2599.84
+Türkiye Sektör Katma Değeri İçindeki Pay: İnşaat (Cari Fiyatlarla) (%);region12;52;2025;929.98
+Türkiye Sektör Katma Değeri İçindeki Pay: İnşaat (Cari Fiyatlarla) (%);region26;78;2025;1353.91
 Türüne Göre Hanehalkı Sayısı: Geniş Aileli;country;12;2025;42471079.0
 Türüne Göre Hanehalkı Sayısı: Geniş Aileli;province;972;2025;42471079.0
 Türüne Göre Hanehalkı Sayısı: Geniş Aileli;region12;144;2025;42471079.0
@@ -4265,10 +4265,10 @@ Türüne Göre Hanehalkı Sayısı: Çok Kişilik, Çekirdek Aile Olmayan;region
 Ulaştırma Grubu Fiyat Düzeyi Endeksi (Türkiye=100);country;4;2024;400.0
 Ulaştırma Grubu Fiyat Düzeyi Endeksi (Türkiye=100);region26;104;2024;10400.03
 Ulaştırma Grubunun Toplam Harcama İçerisindeki Payı (2017-2019) (%);region26;26;2019;468.2
-Ulaştırma ve Depolama Girişim Sayısı;country;15;2024;8059831.0
-Ulaştırma ve Depolama Girişim Sayısı;province;1215;2024;8059831.0
-Ulaştırma ve Depolama Girişim Sayısı;region12;180;2024;8059831.0
-Ulaştırma ve Depolama Girişim Sayısı;region26;390;2024;8059831.0
+Ulaştırma ve Depolama Girişim Sayısı;country;16;2025;8748141.0
+Ulaştırma ve Depolama Girişim Sayısı;province;1296;2025;8748141.0
+Ulaştırma ve Depolama Girişim Sayısı;region12;192;2025;8748141.0
+Ulaştırma ve Depolama Girişim Sayısı;region26;416;2025;8748141.0
 Ulaştırma ve Depolama Sektöründe İhracatın İthalatı Karşılama Oranı (%);country;4;2024;276.4
 Ulaştırma ve Depolama Sektöründe İhracatın İthalatı Karşılama Oranı (%);province;8;2024;610.1
 Ulaştırma ve Depolama Sektöründe İhracatın İthalatı Karşılama Oranı (%);region12;4;2024;609.9
@@ -5089,15 +5089,15 @@ Yaşa Göre Net Okullaşma Oranı: 5 Yaş (%);country;10;2024;762.62
 Yaşa Göre Net Okullaşma Oranı: 5 Yaş (%);province;810;2024;65167.69
 Yaşa Göre Net Okullaşma Oranı: 6-9 Yaş (%);country;10;2024;982.91
 Yaşa Göre Net Okullaşma Oranı: 6-9 Yaş (%);province;810;2024;79166.47
-Yaşa Göre Standartlaştırılmış Ölüm Hızı (OECD) (Binde);country;12;2024;121.689
-Yaşa Göre Standartlaştırılmış Ölüm Hızı (OECD) (Binde);province;972;2024;9797.382
-Yaşa Göre Standartlaştırılmış Ölüm Hızı (OECD) (Binde);region26;312;2024;3095.202
-Yaşa Göre Standartlaştırılmış Ölüm Hızı, Erkek (OECD) (Binde);country;12;2024;127.445
-Yaşa Göre Standartlaştırılmış Ölüm Hızı, Erkek (OECD) (Binde);province;972;2024;10338.04
-Yaşa Göre Standartlaştırılmış Ölüm Hızı, Erkek (OECD) (Binde);region26;312;2024;3263.429
-Yaşa Göre Standartlaştırılmış Ölüm Hızı, Kadın (OECD) (Binde);country;12;2024;115.81
-Yaşa Göre Standartlaştırılmış Ölüm Hızı, Kadın (OECD) (Binde);province;972;2024;9294.496
-Yaşa Göre Standartlaştırılmış Ölüm Hızı, Kadın (OECD) (Binde);region26;312;2024;2921.277
+Yaşa Göre Standartlaştırılmış Ölüm Hızı (OECD) (Binde);country;12;2024;121.683
+Yaşa Göre Standartlaştırılmış Ölüm Hızı (OECD) (Binde);province;972;2024;9606.6354
+Yaşa Göre Standartlaştırılmış Ölüm Hızı (OECD) (Binde);region26;312;2024;3095.0805
+Yaşa Göre Standartlaştırılmış Ölüm Hızı, Erkek (OECD) (Binde);country;12;2024;127.4367
+Yaşa Göre Standartlaştırılmış Ölüm Hızı, Erkek (OECD) (Binde);province;972;2024;10105.0674
+Yaşa Göre Standartlaştırılmış Ölüm Hızı, Erkek (OECD) (Binde);region26;312;2024;3262.4283
+Yaşa Göre Standartlaştırılmış Ölüm Hızı, Kadın (OECD) (Binde);country;12;2024;115.8081
+Yaşa Göre Standartlaştırılmış Ölüm Hızı, Kadın (OECD) (Binde);province;972;2024;9070.699
+Yaşa Göre Standartlaştırılmış Ölüm Hızı, Kadın (OECD) (Binde);region26;312;2024;2921.2209
 Yaşam Memnuniyeti (OECD) (0-10);region26;26;2024;126.2
 Yaşam Memnuniyetindeki Değişim, 2014/15-2024/25 (OECD) (Puan);country;1;2025;-0.34
 Yaşam Memnuniyetindeki Değişim, 2014/15-2024/25 (OECD) (Puan);region26;21;2025;-8.15
@@ -5368,10 +5368,10 @@ Yıllık TÜFE Değişim Oranı (Aralık, Önceki Yılın Aynı Ayına Göre) (%
 İdari Yapı: İlçe Sayısı;country;20;2025;19267.0
 İdari Yapı: İlçe Sayısı;province;1620;2025;19267.0
 İdari Yapı: İlçe Sayısı;region26;520;2025;19267.0
-İdari ve Destek Hizmet Faaliyetleri Girişim Sayısı;country;15;2024;934657.0
-İdari ve Destek Hizmet Faaliyetleri Girişim Sayısı;province;1215;2024;934657.0
-İdari ve Destek Hizmet Faaliyetleri Girişim Sayısı;region12;180;2024;934657.0
-İdari ve Destek Hizmet Faaliyetleri Girişim Sayısı;region26;390;2024;934657.0
+İdari ve Destek Hizmet Faaliyetleri Girişim Sayısı;country;16;2025;1021439.0
+İdari ve Destek Hizmet Faaliyetleri Girişim Sayısı;province;1296;2025;1021439.0
+İdari ve Destek Hizmet Faaliyetleri Girişim Sayısı;region12;192;2025;1021439.0
+İdari ve Destek Hizmet Faaliyetleri Girişim Sayısı;region26;416;2025;1021439.0
 İhracatın İthalatı Karşılama Oranı (%);country;12;2024;881.1
 İhracatın İthalatı Karşılama Oranı (%);province;969;2024;381846.9
 İhracatın İthalatı Karşılama Oranı (%);region12;144;2024;26152.0
@@ -5492,10 +5492,10 @@ Yıllık TÜFE Değişim Oranı (Aralık, Önceki Yılın Aynı Ayına Göre) (%
 İllerde Yaşam Endeksi: Yaşam Memnuniyeti (0-1);province;81;2015;43.5258
 İllerde Yaşam Endeksi: Çalışma Hayatı (0-1);province;81;2015;43.8268
 İllerde Yaşam Endeksi: Çevre (0-1);province;81;2015;47.8403
-İmalat Girişim Sayısı;country;15;2024;6583167.0
-İmalat Girişim Sayısı;province;1215;2024;6583167.0
-İmalat Girişim Sayısı;region12;180;2024;6583167.0
-İmalat Girişim Sayısı;region26;390;2024;6583167.0
+İmalat Girişim Sayısı;country;16;2025;7103765.0
+İmalat Girişim Sayısı;province;1296;2025;7103765.0
+İmalat Girişim Sayısı;region12;192;2025;7103765.0
+İmalat Girişim Sayısı;region26;416;2025;7103765.0
 İmalat Sanayinde Teknoloji Düzeyine Göre İstihdam Oranı (%) (Düşük Teknoloji);country;15;2024;759.4
 İmalat Sanayinde Teknoloji Düzeyine Göre İstihdam Oranı (%) (Düşük Teknoloji);province;1215;2024;69677.2
 İmalat Sanayinde Teknoloji Düzeyine Göre İstihdam Oranı (%) (Düşük Teknoloji);region12;180;2024;10176.2
@@ -5532,10 +5532,10 @@ Yıllık TÜFE Değişim Oranı (Aralık, Önceki Yılın Aynı Ayına Göre) (%
 İniş-Kalkış Yapan Uçak Sayısı;province;1428;2024;23756563.0
 İniş-Kalkış Yapan Uçak Sayısı;region12;186;2024;21611097.0
 İniş-Kalkış Yapan Uçak Sayısı;region26;528;2024;23756563.0
-İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri Girişim Sayısı;country;15;2024;768485.0
-İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri Girişim Sayısı;province;1215;2024;768485.0
-İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri Girişim Sayısı;region12;180;2024;768485.0
-İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri Girişim Sayısı;region26;390;2024;768485.0
+İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri Girişim Sayısı;country;16;2025;858810.0
+İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri Girişim Sayısı;province;1296;2025;858810.0
+İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri Girişim Sayısı;region12;192;2025;858810.0
+İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri Girişim Sayısı;region26;416;2025;858810.0
 İnternet Hızının OECD Ortalamasından Farkı (%);region26;26;2024;-1649.3
 İntihar Sayısı: Erkek;country;30;2024;61586.0
 İntihar Sayısı: Erkek;province;2378;2024;61587.0
@@ -5546,10 +5546,10 @@ Yıllık TÜFE Değişim Oranı (Aralık, Önceki Yılın Aynı Ayına Göre) (%
 İntihar Sayısı: Toplam;country;30;2024;87560.0
 İntihar Sayısı: Toplam;province;2402;2024;87561.0
 İntihar Sayısı: Toplam;region26;780;2024;87560.0
-İnşaat Girişim Sayısı;country;15;2024;3983754.0
-İnşaat Girişim Sayısı;province;1215;2024;3983754.0
-İnşaat Girişim Sayısı;region12;180;2024;3983754.0
-İnşaat Girişim Sayısı;region26;390;2024;3983754.0
+İnşaat Girişim Sayısı;country;16;2025;4344541.0
+İnşaat Girişim Sayısı;province;1296;2025;4344541.0
+İnşaat Girişim Sayısı;region12;192;2025;4344541.0
+İnşaat Girişim Sayısı;region26;416;2025;4344541.0
 İstihdam (15 Yaş ve Üzeri-1000 Kişi);country;22;2025;568325.0
 İstihdam (15 Yaş ve Üzeri-1000 Kişi);region12;180;2024;412422.0
 İstihdam (15 Yaş ve Üzeri-1000 Kişi);region26;572;2025;568310.0
@@ -5586,78 +5586,78 @@ Yıllık TÜFE Değişim Oranı (Aralık, Önceki Yılın Aynı Ayına Göre) (%
 İçme ve Kullanma Suyu Şebekesi ile Hizmet Verilen Nüfusun Belediye Nüfusu İçindeki Oranı (%);province;1214;2024;117648.15
 İçme ve Kullanma Suyu Şebekesi ile Hizmet Verilen Nüfusun Belediye Nüfusu İçindeki Oranı (%);region12;103;2024;10076.55
 İçme ve Kullanma Suyu Şebekesi ile Hizmet Verilen Nüfusun Belediye Nüfusu İçindeki Oranı (%);region26;390;2024;37923.35
-İş Kayıtlarına Göre Girişim Sayısı: Bilgi ve İletişim;country;16;2024;749963.0
-İş Kayıtlarına Göre Girişim Sayısı: Bilgi ve İletişim;province;1296;2024;749963.0
-İş Kayıtlarına Göre Girişim Sayısı: Bilgi ve İletişim;region12;71;2024;514489.0
-İş Kayıtlarına Göre Girişim Sayısı: Bilgi ve İletişim;region26;416;2024;749963.0
-İş Kayıtlarına Göre Girişim Sayısı: Diğer Hizmetler;country;16;2024;5118052.0
-İş Kayıtlarına Göre Girişim Sayısı: Diğer Hizmetler;province;1296;2024;5118052.0
-İş Kayıtlarına Göre Girişim Sayısı: Diğer Hizmetler;region12;71;2024;2475863.0
-İş Kayıtlarına Göre Girişim Sayısı: Diğer Hizmetler;region26;416;2024;5118052.0
-İş Kayıtlarına Göre Girişim Sayısı: Elektrik, Gaz, Buhar ve İklimlendirme;country;16;2024;92744.0
-İş Kayıtlarına Göre Girişim Sayısı: Elektrik, Gaz, Buhar ve İklimlendirme;province;1218;2024;92744.0
-İş Kayıtlarına Göre Girişim Sayısı: Elektrik, Gaz, Buhar ve İklimlendirme;region12;71;2024;56829.0
-İş Kayıtlarına Göre Girişim Sayısı: Elektrik, Gaz, Buhar ve İklimlendirme;region26;414;2024;92744.0
-İş Kayıtlarına Göre Girişim Sayısı: Eğitim;country;16;2024;407719.0
-İş Kayıtlarına Göre Girişim Sayısı: Eğitim;province;1296;2024;407719.0
-İş Kayıtlarına Göre Girişim Sayısı: Eğitim;region12;71;2024;242789.0
-İş Kayıtlarına Göre Girişim Sayısı: Eğitim;region26;416;2024;407719.0
-İş Kayıtlarına Göre Girişim Sayısı: Finans ve Sigorta;country;16;2024;402192.0
-İş Kayıtlarına Göre Girişim Sayısı: Finans ve Sigorta;province;1296;2024;402192.0
-İş Kayıtlarına Göre Girişim Sayısı: Finans ve Sigorta;region12;71;2024;212538.0
-İş Kayıtlarına Göre Girişim Sayısı: Finans ve Sigorta;region26;416;2024;402192.0
-İş Kayıtlarına Göre Girişim Sayısı: Gayrimenkul;country;16;2024;936417.0
-İş Kayıtlarına Göre Girişim Sayısı: Gayrimenkul;province;1296;2024;936417.0
-İş Kayıtlarına Göre Girişim Sayısı: Gayrimenkul;region12;71;2024;559293.0
-İş Kayıtlarına Göre Girişim Sayısı: Gayrimenkul;region26;416;2024;936417.0
-İş Kayıtlarına Göre Girişim Sayısı: Konaklama ve Yiyecek Hizmetleri;country;16;2024;4892343.0
-İş Kayıtlarına Göre Girişim Sayısı: Konaklama ve Yiyecek Hizmetleri;province;1296;2024;4892343.0
-İş Kayıtlarına Göre Girişim Sayısı: Konaklama ve Yiyecek Hizmetleri;region12;71;2024;2322049.0
-İş Kayıtlarına Göre Girişim Sayısı: Konaklama ve Yiyecek Hizmetleri;region26;416;2024;4892343.0
-İş Kayıtlarına Göre Girişim Sayısı: Kültür, Sanat, Eğlence ve Spor;country;16;2024;825374.0
-İş Kayıtlarına Göre Girişim Sayısı: Kültür, Sanat, Eğlence ve Spor;province;1296;2024;825374.0
-İş Kayıtlarına Göre Girişim Sayısı: Kültür, Sanat, Eğlence ve Spor;region12;71;2024;453222.0
-İş Kayıtlarına Göre Girişim Sayısı: Kültür, Sanat, Eğlence ve Spor;region26;416;2024;825374.0
-İş Kayıtlarına Göre Girişim Sayısı: Madencilik ve Taş Ocakçılığı;country;16;2024;97154.0
-İş Kayıtlarına Göre Girişim Sayısı: Madencilik ve Taş Ocakçılığı;province;1295;2024;97154.0
-İş Kayıtlarına Göre Girişim Sayısı: Madencilik ve Taş Ocakçılığı;region12;71;2024;44460.0
-İş Kayıtlarına Göre Girişim Sayısı: Madencilik ve Taş Ocakçılığı;region26;416;2024;97154.0
-İş Kayıtlarına Göre Girişim Sayısı: Mesleki, Bilimsel ve Teknik Faaliyetler;country;16;2024;3711957.0
-İş Kayıtlarına Göre Girişim Sayısı: Mesleki, Bilimsel ve Teknik Faaliyetler;province;1296;2024;3711957.0
-İş Kayıtlarına Göre Girişim Sayısı: Mesleki, Bilimsel ve Teknik Faaliyetler;region12;71;2024;2246433.0
-İş Kayıtlarına Göre Girişim Sayısı: Mesleki, Bilimsel ve Teknik Faaliyetler;region26;416;2024;3711957.0
-İş Kayıtlarına Göre Girişim Sayısı: Su Temini, Kanalizasyon ve Atık Yönetimi;country;16;2024;76742.0
-İş Kayıtlarına Göre Girişim Sayısı: Su Temini, Kanalizasyon ve Atık Yönetimi;province;1266;2024;76742.0
-İş Kayıtlarına Göre Girişim Sayısı: Su Temini, Kanalizasyon ve Atık Yönetimi;region12;71;2024;43308.0
-İş Kayıtlarına Göre Girişim Sayısı: Su Temini, Kanalizasyon ve Atık Yönetimi;region26;416;2024;76742.0
-İş Kayıtlarına Göre Girişim Sayısı: Tarım, Ormancılık ve Balıkçılık;country;16;2024;505535.0
-İş Kayıtlarına Göre Girişim Sayısı: Tarım, Ormancılık ve Balıkçılık;province;1296;2024;505535.0
-İş Kayıtlarına Göre Girişim Sayısı: Tarım, Ormancılık ve Balıkçılık;region12;71;2024;210839.0
-İş Kayıtlarına Göre Girişim Sayısı: Tarım, Ormancılık ve Balıkçılık;region26;416;2024;505535.0
-İş Kayıtlarına Göre Girişim Sayısı: Toptan ve Perakende Ticaret;country;16;2024;20356444.0
-İş Kayıtlarına Göre Girişim Sayısı: Toptan ve Perakende Ticaret;province;1296;2024;20356444.0
-İş Kayıtlarına Göre Girişim Sayısı: Toptan ve Perakende Ticaret;region12;71;2024;10166283.0
-İş Kayıtlarına Göre Girişim Sayısı: Toptan ve Perakende Ticaret;region26;416;2024;20356444.0
-İş Kayıtlarına Göre Girişim Sayısı: Ulaştırma ve Depolama;country;16;2024;8338364.0
-İş Kayıtlarına Göre Girişim Sayısı: Ulaştırma ve Depolama;province;1296;2024;8338364.0
-İş Kayıtlarına Göre Girişim Sayısı: Ulaştırma ve Depolama;region12;71;2024;3971116.0
-İş Kayıtlarına Göre Girişim Sayısı: Ulaştırma ve Depolama;region26;416;2024;8338364.0
-İş Kayıtlarına Göre Girişim Sayısı: İdari ve Destek Hizmetleri;country;16;2024;946444.0
-İş Kayıtlarına Göre Girişim Sayısı: İdari ve Destek Hizmetleri;province;1296;2024;946444.0
-İş Kayıtlarına Göre Girişim Sayısı: İdari ve Destek Hizmetleri;region12;71;2024;592044.0
-İş Kayıtlarına Göre Girişim Sayısı: İdari ve Destek Hizmetleri;region26;416;2024;946444.0
-İş Kayıtlarına Göre Girişim Sayısı: İmalat;country;16;2024;6824303.0
-İş Kayıtlarına Göre Girişim Sayısı: İmalat;province;1296;2024;6824303.0
-İş Kayıtlarına Göre Girişim Sayısı: İmalat;region12;71;2024;3787545.0
-İş Kayıtlarına Göre Girişim Sayısı: İmalat;region26;416;2024;6824303.0
-İş Kayıtlarına Göre Girişim Sayısı: İnsan Sağlığı ve Sosyal Hizmetler;country;16;2024;800045.0
-İş Kayıtlarına Göre Girişim Sayısı: İnsan Sağlığı ve Sosyal Hizmetler;province;1296;2024;800045.0
-İş Kayıtlarına Göre Girişim Sayısı: İnsan Sağlığı ve Sosyal Hizmetler;region12;71;2024;518303.0
-İş Kayıtlarına Göre Girişim Sayısı: İnsan Sağlığı ve Sosyal Hizmetler;region26;416;2024;800045.0
-İş Kayıtlarına Göre Girişim Sayısı: İnşaat;country;16;2024;4068792.0
-İş Kayıtlarına Göre Girişim Sayısı: İnşaat;province;1296;2024;4068792.0
-İş Kayıtlarına Göre Girişim Sayısı: İnşaat;region12;71;2024;2234964.0
-İş Kayıtlarına Göre Girişim Sayısı: İnşaat;region26;416;2024;4068792.0
+İş Kayıtlarına Göre Girişim Sayısı: Bilgi ve İletişim;country;17;2025;840994.0
+İş Kayıtlarına Göre Girişim Sayısı: Bilgi ve İletişim;province;1377;2025;840994.0
+İş Kayıtlarına Göre Girişim Sayısı: Bilgi ve İletişim;region12;83;2025;605520.0
+İş Kayıtlarına Göre Girişim Sayısı: Bilgi ve İletişim;region26;442;2025;840994.0
+İş Kayıtlarına Göre Girişim Sayısı: Diğer Hizmetler;country;17;2025;5515475.0
+İş Kayıtlarına Göre Girişim Sayısı: Diğer Hizmetler;province;1377;2025;5515475.0
+İş Kayıtlarına Göre Girişim Sayısı: Diğer Hizmetler;region12;83;2025;2873286.0
+İş Kayıtlarına Göre Girişim Sayısı: Diğer Hizmetler;region26;442;2025;5515475.0
+İş Kayıtlarına Göre Girişim Sayısı: Elektrik, Gaz, Buhar ve İklimlendirme;country;17;2025;100944.0
+İş Kayıtlarına Göre Girişim Sayısı: Elektrik, Gaz, Buhar ve İklimlendirme;province;1299;2025;100944.0
+İş Kayıtlarına Göre Girişim Sayısı: Elektrik, Gaz, Buhar ve İklimlendirme;region12;83;2025;65029.0
+İş Kayıtlarına Göre Girişim Sayısı: Elektrik, Gaz, Buhar ve İklimlendirme;region26;440;2025;100944.0
+İş Kayıtlarına Göre Girişim Sayısı: Eğitim;country;17;2025;451541.0
+İş Kayıtlarına Göre Girişim Sayısı: Eğitim;province;1377;2025;451541.0
+İş Kayıtlarına Göre Girişim Sayısı: Eğitim;region12;83;2025;286611.0
+İş Kayıtlarına Göre Girişim Sayısı: Eğitim;region26;442;2025;451541.0
+İş Kayıtlarına Göre Girişim Sayısı: Finans ve Sigorta;country;17;2025;427114.0
+İş Kayıtlarına Göre Girişim Sayısı: Finans ve Sigorta;province;1377;2025;427114.0
+İş Kayıtlarına Göre Girişim Sayısı: Finans ve Sigorta;region12;83;2025;237460.0
+İş Kayıtlarına Göre Girişim Sayısı: Finans ve Sigorta;region26;442;2025;427114.0
+İş Kayıtlarına Göre Girişim Sayısı: Gayrimenkul;country;17;2025;1031780.0
+İş Kayıtlarına Göre Girişim Sayısı: Gayrimenkul;province;1377;2025;1031780.0
+İş Kayıtlarına Göre Girişim Sayısı: Gayrimenkul;region12;83;2025;654656.0
+İş Kayıtlarına Göre Girişim Sayısı: Gayrimenkul;region26;442;2025;1031780.0
+İş Kayıtlarına Göre Girişim Sayısı: Konaklama ve Yiyecek Hizmetleri;country;17;2025;5255103.0
+İş Kayıtlarına Göre Girişim Sayısı: Konaklama ve Yiyecek Hizmetleri;province;1377;2025;5255103.0
+İş Kayıtlarına Göre Girişim Sayısı: Konaklama ve Yiyecek Hizmetleri;region12;83;2025;2684809.0
+İş Kayıtlarına Göre Girişim Sayısı: Konaklama ve Yiyecek Hizmetleri;region26;442;2025;5255103.0
+İş Kayıtlarına Göre Girişim Sayısı: Kültür, Sanat, Eğlence ve Spor;country;17;2025;905731.0
+İş Kayıtlarına Göre Girişim Sayısı: Kültür, Sanat, Eğlence ve Spor;province;1377;2025;905731.0
+İş Kayıtlarına Göre Girişim Sayısı: Kültür, Sanat, Eğlence ve Spor;region12;83;2025;533579.0
+İş Kayıtlarına Göre Girişim Sayısı: Kültür, Sanat, Eğlence ve Spor;region26;442;2025;905731.0
+İş Kayıtlarına Göre Girişim Sayısı: Madencilik ve Taş Ocakçılığı;country;17;2025;103967.0
+İş Kayıtlarına Göre Girişim Sayısı: Madencilik ve Taş Ocakçılığı;province;1376;2025;103967.0
+İş Kayıtlarına Göre Girişim Sayısı: Madencilik ve Taş Ocakçılığı;region12;83;2025;51273.0
+İş Kayıtlarına Göre Girişim Sayısı: Madencilik ve Taş Ocakçılığı;region26;442;2025;103967.0
+İş Kayıtlarına Göre Girişim Sayısı: Mesleki, Bilimsel ve Teknik Faaliyetler;country;17;2025;4077050.0
+İş Kayıtlarına Göre Girişim Sayısı: Mesleki, Bilimsel ve Teknik Faaliyetler;province;1377;2025;4077050.0
+İş Kayıtlarına Göre Girişim Sayısı: Mesleki, Bilimsel ve Teknik Faaliyetler;region12;83;2025;2611526.0
+İş Kayıtlarına Göre Girişim Sayısı: Mesleki, Bilimsel ve Teknik Faaliyetler;region26;442;2025;4077050.0
+İş Kayıtlarına Göre Girişim Sayısı: Su Temini, Kanalizasyon ve Atık Yönetimi;country;17;2025;83920.0
+İş Kayıtlarına Göre Girişim Sayısı: Su Temini, Kanalizasyon ve Atık Yönetimi;province;1347;2025;83920.0
+İş Kayıtlarına Göre Girişim Sayısı: Su Temini, Kanalizasyon ve Atık Yönetimi;region12;83;2025;50486.0
+İş Kayıtlarına Göre Girişim Sayısı: Su Temini, Kanalizasyon ve Atık Yönetimi;region26;442;2025;83920.0
+İş Kayıtlarına Göre Girişim Sayısı: Tarım, Ormancılık ve Balıkçılık;country;17;2025;547621.0
+İş Kayıtlarına Göre Girişim Sayısı: Tarım, Ormancılık ve Balıkçılık;province;1377;2025;547621.0
+İş Kayıtlarına Göre Girişim Sayısı: Tarım, Ormancılık ve Balıkçılık;region12;83;2025;252925.0
+İş Kayıtlarına Göre Girişim Sayısı: Tarım, Ormancılık ve Balıkçılık;region26;442;2025;547621.0
+İş Kayıtlarına Göre Girişim Sayısı: Toptan ve Perakende Ticaret;country;17;2025;21911603.0
+İş Kayıtlarına Göre Girişim Sayısı: Toptan ve Perakende Ticaret;province;1377;2025;21911603.0
+İş Kayıtlarına Göre Girişim Sayısı: Toptan ve Perakende Ticaret;region12;83;2025;11721442.0
+İş Kayıtlarına Göre Girişim Sayısı: Toptan ve Perakende Ticaret;region26;442;2025;21911603.0
+İş Kayıtlarına Göre Girişim Sayısı: Ulaştırma ve Depolama;country;17;2025;9026674.0
+İş Kayıtlarına Göre Girişim Sayısı: Ulaştırma ve Depolama;province;1377;2025;9026674.0
+İş Kayıtlarına Göre Girişim Sayısı: Ulaştırma ve Depolama;region12;83;2025;4659426.0
+İş Kayıtlarına Göre Girişim Sayısı: Ulaştırma ve Depolama;region26;442;2025;9026674.0
+İş Kayıtlarına Göre Girişim Sayısı: İdari ve Destek Hizmetleri;country;17;2025;1033226.0
+İş Kayıtlarına Göre Girişim Sayısı: İdari ve Destek Hizmetleri;province;1377;2025;1033226.0
+İş Kayıtlarına Göre Girişim Sayısı: İdari ve Destek Hizmetleri;region12;83;2025;678826.0
+İş Kayıtlarına Göre Girişim Sayısı: İdari ve Destek Hizmetleri;region26;442;2025;1033226.0
+İş Kayıtlarına Göre Girişim Sayısı: İmalat;country;17;2025;7344901.0
+İş Kayıtlarına Göre Girişim Sayısı: İmalat;province;1377;2025;7344901.0
+İş Kayıtlarına Göre Girişim Sayısı: İmalat;region12;83;2025;4308143.0
+İş Kayıtlarına Göre Girişim Sayısı: İmalat;region26;442;2025;7344901.0
+İş Kayıtlarına Göre Girişim Sayısı: İnsan Sağlığı ve Sosyal Hizmetler;country;17;2025;890370.0
+İş Kayıtlarına Göre Girişim Sayısı: İnsan Sağlığı ve Sosyal Hizmetler;province;1377;2025;890370.0
+İş Kayıtlarına Göre Girişim Sayısı: İnsan Sağlığı ve Sosyal Hizmetler;region12;83;2025;608628.0
+İş Kayıtlarına Göre Girişim Sayısı: İnsan Sağlığı ve Sosyal Hizmetler;region26;442;2025;890370.0
+İş Kayıtlarına Göre Girişim Sayısı: İnşaat;country;17;2025;4429579.0
+İş Kayıtlarına Göre Girişim Sayısı: İnşaat;province;1377;2025;4429579.0
+İş Kayıtlarına Göre Girişim Sayısı: İnşaat;region12;83;2025;2595751.0
+İş Kayıtlarına Göre Girişim Sayısı: İnşaat;region26;442;2025;4429579.0
 İşgücü (15 Yaş ve Üzeri-1000 Kişi);country;22;2025;636415.0
 İşgücü (15 Yaş ve Üzeri-1000 Kişi);region12;180;2024;461987.0
 İşgücü (15 Yaş ve Üzeri-1000 Kişi);region26;572;2025;636415.0
