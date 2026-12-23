@@ -109,7 +109,7 @@ export function atlasMenusu() {
 
 /* ------------------------------------------------------------------ kapak haritası ve kart görselleri */
 
-const KAPAK_GOSTERGE = ['gsyh', 'universite', 'yas', 'dogurganlik', 'otomobil'];
+const KAPAK_GOSTERGE = ['gsyh', 'issizlik', 'universite', 'yas', 'dogurganlik', 'otomobil'];
 const KAPAK_RENK = ['#f3e3d3', '#e2b48f', '#cc8058', '#a8502e', '#6e2a14'];
 const azalt = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 

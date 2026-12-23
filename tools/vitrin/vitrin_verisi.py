@@ -206,6 +206,7 @@ SURU = [  # (anahtar, ad, gösterge, ondalık, birim, grup)
     ("mevduat", "Kişi başı mevduat", "Kişi Başına Toplam Mevduat (TL)", 0, "TL", "Ekonomi ve üretim"),
     ("elektrik", "Kişi başı elektrik tüketimi", "Kişi Başına Toplam Elektrik Tüketimi (KWh)", 0, "kWh", "Ekonomi ve üretim"),
     ("sanayi", "Sanayinin katma değerdeki payı", "Katma Değerde Sektör Payı: Sanayi (Cari Fiyatlarla) (%)", 1, "%", "Ekonomi ve üretim"),
+    ("issizlik", "İşsizlik oranı", "İşsizlik Oranı (15+ yaş) (%)", 1, "%", "Ekonomi ve üretim"),
     ("tarim", "Tarımın katma değerdeki payı", "Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%)", 1, "%", "Ekonomi ve üretim"),
     ("yas", "Ortanca yaş", "Ortanca Yaş", 1, "yaş", "Nüfus ve aile"),
     ("dogurganlik", "Doğurganlık", "Doğurganlık Hızı (Çocuk Sayısı)", 2, "çocuk", "Nüfus ve aile"),
@@ -232,9 +233,10 @@ def main():
 
     def son(gosterge, yil=None):
         """(yıl, {il: değer}) — en son yıl (ya da verilen yıl)."""
-        if yil is None:
-            yil = db.execute("SELECT max(time) FROM values_long v JOIN entities e ON e.geo=v.geo "
-                             "WHERE e.level='province' AND indicator=? AND value IS NOT NULL", (gosterge,)).fetchone()[0]
+        if yil is None:  # en az 80 ilde değeri olan son yıl (ör. işsizlikte son yıl yalnız 3 büyük il için yayımlanır)
+            yil = db.execute("SELECT max(t) FROM (SELECT time t, count(*) n FROM values_long v JOIN entities e ON e.geo=v.geo "
+                             "WHERE e.level='province' AND indicator=? AND value IS NOT NULL GROUP BY time) WHERE n >= 80",
+                             (gosterge,)).fetchone()[0]
         d = {g: v for g, v in db.execute("SELECT v.geo, value FROM values_long v JOIN entities e ON e.geo=v.geo "
                                           "WHERE e.level='province' AND indicator=? AND time=? AND value IS NOT NULL",
                                           (gosterge, yil))}
