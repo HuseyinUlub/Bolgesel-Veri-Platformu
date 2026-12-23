@@ -24,6 +24,7 @@ const pages = {
   grafik: resolve(__dirname, 'grafik.html'), // trgrafik, ilcegrafik yerine tek sayfa
   katalog: resolve(__dirname, 'katalog.html'), // bütün göstergelerin listesi
   analiz: resolve(__dirname, 'analiz.html'), // Analiz Masası: il göstergeleri, bulgular, ilişki, yer
+  karne: resolve(__dirname, 'karne.html'), // il ve Düzey 2 karnesi (yazdırılabilir)
   // ilharita: resolve(__dirname, 'ilharita.html'),   // taşındıkça açılacak
 };
 

@@ -691,6 +691,7 @@ export function profil(kap, V) {
   // açılış birimi: adresteki ?profil=KOD varsa o, yoksa rastgele (crypto: bazı gömülü ortamlarda Math.random sabit tohumlu)
   const adrestenKod = new URLSearchParams(location.search).get('profil');
   let i = B.findIndex((x) => x.kod === adrestenKod);
+  if (i >= 0 && !location.hash) setTimeout(() => kap.scrollIntoView({ behavior: 'smooth', block: 'start' }), 900);
   if (i < 0) i = (crypto?.getRandomValues?.(new Uint32Array(1))[0] ?? Math.floor(Math.random() * 2 ** 32)) % B.length;
   // düzey düğmeleri (Düzey 2 verisi varsa)
   if (DUZEY.d2) {
@@ -718,7 +719,11 @@ export function profil(kap, V) {
   }
   const siraBul = (g, j) => 1 + g.deger.filter((v) => v != null && v > g.deger[j]).length;
 
-  const sec = (yeni) => { i = yeni; secim.value = B[i].kod; ciz(); };
+  const sec = (yeni) => {
+    i = yeni; secim.value = B[i].kod; ciz();
+    // seçili birim adrese yazılır: ?profil=KOD#ana-profil bağlantısı aynı profili açar
+    try { const q = new URLSearchParams(location.search); q.set('profil', B[i].kod); history.replaceState(null, '', `?${q}${location.hash}`); } catch (e) { /* önemsiz */ }
+  };
   secim.addEventListener('change', () => sec(B.findIndex((b) => b.kod === secim.value)));
   ozet.addEventListener('click', (e) => {
     const b = e.target.closest('[data-i]');
@@ -785,6 +790,7 @@ export function profil(kap, V) {
     ozet.innerHTML = `<p class="vt-profil-il" style="--renk:${BOLGE_RENK[il.bolge]}"><i></i>${duzey === 'd2' ? `${esc(il.kod)} · ` : ''}${esc(il.ad)} <span>${bolgeEtiketi(il)}</span></p>
       <p>${P.Tekil}, yüksek ya da düşük değerin olumlu sayıldığı ${say} göstergenin <strong>${iyi} tanesinde</strong> Türkiye değerinden daha iyi durumdadır.
         Güçlü yönleri: ${yaz(guclu)}. Gelişim alanları: ${yaz(gelisim)}. <span class="ikincil">Sıralar en iyi değerden başlar.${duzey === 'd2' && P.disarida?.length ? ` Düzey 2 için yayımlanmayan göstergeler (${esc(P.disarida.join(', ').toLocaleLowerCase('tr'))}) bölge profilinde yer almaz.` : ''}</span></p>
+      <p class="vt-karne"><a href="karne.html?birim=${esc(il.kod)}">${duzey === 'd2' ? 'Bölge' : 'İl'} karnesini aç (yazdırılabilir)</a></p>
       <p class="vt-benzer">Göstergeler bakımından en çok benzediği ${P.cogul}: ${P.benzer[i].map((j) => `<button type="button" data-i="${j}">${esc(duzey === 'd2' ? `${B[j].kod} ${B[j].ad}` : B[j].ad)}</button>`).join(' ')}</p>`;
   };
   secim.value = B[i].kod;

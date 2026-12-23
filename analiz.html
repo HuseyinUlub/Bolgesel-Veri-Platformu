@@ -7,6 +7,7 @@
     <title>Analiz Masası · Türkiye Bölgesel Veri Analizleri</title>
     <meta name="description" content="İl göstergelerini haritada inceleyin; bölgeler arası farkı, coğrafi kümelenmeyi, zaman içindeki değişimi ve göstergeler arası ilişkileri veriden hesaplanan bulgularla görün.">
     <link rel="icon" href="/img/logo.png">
+  <script src="ok/mobil-menu.js" defer></script>
 </head>
 
 <body>
@@ -64,7 +65,7 @@
     </div>
     <div class="duzen">
       <div class="calisma">
-        <div class="am-arac" id="g-arac" data-k="g"><button type="button" class="am-ozel-ac" aria-expanded="false" aria-controls="g-ozel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h3M8 12h6"/><circle cx="10.5" cy="4" r="1.6"/><circle cx="6.5" cy="12" r="1.6"/></svg>Özelleştir</button><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="png">PNG</button><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
+        <div class="am-arac" id="g-arac" data-k="g"><button type="button" class="am-ozel-ac" aria-expanded="false" aria-controls="g-ozel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h3M8 12h6"/><circle cx="10.5" cy="4" r="1.6"/><circle cx="6.5" cy="12" r="1.6"/></svg>Özelleştir</button><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="png">PNG</button><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button><button type="button" data-indir="baglanti" title="Seçili gösterge, düzey, yıl ve il adrese yazılır">Bağlantıyı Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
         <div class="am-ozel" id="g-ozel" hidden>
           <label class="am-o-genis">Başlık<input id="g-o-baslik" type="text" autocomplete="off"></label>
           <label class="am-o-genis">Alt başlık<input id="g-o-alt" type="text" autocomplete="off"></label>
@@ -102,7 +103,7 @@
     </div>
     <div class="duzen">
       <div class="calisma">
-        <div class="am-arac" id="i-arac" data-k="i"><button type="button" class="am-ozel-ac" aria-expanded="false" aria-controls="i-ozel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h3M8 12h6"/><circle cx="10.5" cy="4" r="1.6"/><circle cx="6.5" cy="12" r="1.6"/></svg>Özelleştir</button><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="png">PNG</button><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
+        <div class="am-arac" id="i-arac" data-k="i"><button type="button" class="am-ozel-ac" aria-expanded="false" aria-controls="i-ozel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h3M8 12h6"/><circle cx="10.5" cy="4" r="1.6"/><circle cx="6.5" cy="12" r="1.6"/></svg>Özelleştir</button><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="png">PNG</button><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button><button type="button" data-indir="baglanti" title="Seçili gösterge, düzey, yıl ve il adrese yazılır">Bağlantıyı Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
         <div class="am-ozel" id="i-ozel" hidden>
           <label class="am-o-genis">Başlık<input id="i-o-baslik" type="text" autocomplete="off"></label>
           <label class="am-o-genis">Alt başlık<input id="i-o-alt" type="text" autocomplete="off"></label>
@@ -124,8 +125,8 @@
     </div>
     <div class="duzen">
       <div class="calisma">
-        <div class="am-arac" id="y-arac" data-k="y"><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
-        <div class="fig-baslik" id="y-baslik"></div><div class="fig-alt">Her göstergede son yıl · sıra 1 = en yüksek değer · şerit: 81 ilin dağılımı, nokta: seçili il · eşit değerler aynı sırayı alır · sıra değişimi: 5 yıl önceye göre (karşılaştırma yılı satırda yazılır), yeşil iyileşme, kırmızı kötüleşme, gri yönü belirsiz</div>
+        <div class="am-arac" id="y-arac" data-k="y"><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button><button type="button" data-indir="baglanti" title="Seçili gösterge, düzey, yıl ve il adrese yazılır">Bağlantıyı Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
+        <div class="fig-baslik" id="y-baslik"></div><div class="fig-alt">Her göstergede son yıl · sıra 1 = en yüksek değer · şerit: bütün il ya da bölgelerin dağılımı, nokta: seçili birim · eşit değerler aynı sırayı alır · sıra değişimi: 5 yıl önceye göre (karşılaştırma yılı satırda yazılır), yeşil iyileşme, kırmızı kötüleşme, gri yönü belirsiz</div>
         <div class="tablo-kap" id="y-tablo"></div>
       </div>
       <div class="bulgular" id="y-bulgular" aria-live="polite"></div>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İl ve Bölge Karnesi · Türkiye Bölgesel Veri Analizleri</title>
+    <meta name="description" content="Seçilen il ya da Düzey 2 bölgesinin temel göstergelerini Türkiye ile karşılaştıran, tek sayfada yazdırılabilir karne.">
+  <script src="ok/mobil-menu.js" defer></script>
+  <script type="module" crossorigin src="./assets/karne-ChlhYtF8.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/format-zNeBYXPk.js">
+  <link rel="modulepreload" crossorigin href="./assets/ajanslar-CKW66IJI.js">
+  <link rel="stylesheet" crossorigin href="./assets/format-TMpkceY5.css">
+  <link rel="stylesheet" crossorigin href="./assets/karne-B1Wd7qzj.css">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <meta name="theme-color" content="#0b1733">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="Türkiye Bölgesel Veri Analizleri">
+    <meta property="og:title" content="İl ve Bölge Karnesi · Türkiye Bölgesel Veri Analizleri">
+    <meta property="og:description" content="Seçilen il ya da Düzey 2 bölgesinin temel göstergelerini Türkiye ile karşılaştıran, tek sayfada yazdırılabilir karne.">
+    <meta property="og:url" content="https://bolgeselveriportali.ekutlu.com/karne.html">
+    <meta property="og:image" content="https://bolgeselveriportali.ekutlu.com/img/og.png">
+    <meta property="og:image:secure_url" content="https://bolgeselveriportali.ekutlu.com/img/og.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Türkiye Bölgesel Veri Analizleri: il ve bölge göstergeleri haritası">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="İl ve Bölge Karnesi · Türkiye Bölgesel Veri Analizleri">
+    <meta name="twitter:description" content="Seçilen il ya da Düzey 2 bölgesinin temel göstergelerini Türkiye ile karşılaştıran, tek sayfada yazdırılabilir karne.">
+    <meta name="twitter:image" content="https://bolgeselveriportali.ekutlu.com/img/og.png">
+</head>
+
+<body>
+    <header class="ust-cubuk">
+        <a class="marka" href="./">
+            <img src="./img/logo.png" alt="T.C. Sanayi ve Teknoloji Bakanlığı">
+            <span id="site-baslik"></span>
+        </a>
+        <nav class="ust-nav">
+            <a href="./">Ana Sayfa</a>
+            <a href="analiz.html">Analiz Masası</a>
+            <a href="okuryazarlik.html">Kalkınma Okuryazarlığı</a>
+            <a href="katalog.html">Veri Kataloğu</a>
+            <a href="hakkinda.html">Hakkında</a>
+        </nav>
+    </header>
+
+<main class="karne-sayfa">
+  <section class="karne-denetim" aria-label="Karne seçimi">
+    <div>
+      <p class="etiket">İl ve Bölge Karnesi</p>
+      <p class="karne-aciklama">Seçilen birimin temel göstergeleri Türkiye değeri ve 81 il ya da 26 bölge içindeki sırasıyla tek sayfada sunulur. Yazdırma penceresinde "PDF olarak kaydet" seçilerek PDF elde edilebilir.</p>
+    </div>
+    <div class="karne-secim">
+      <label for="k-dz">Düzey</label>
+      <select id="k-dz"><option value="il">İl</option><option value="d2">Düzey 2</option></select>
+      <label for="k-birim">Birim</label>
+      <select id="k-birim"></select>
+      <button type="button" id="k-yazdir">Yazdır / PDF</button>
+      <button type="button" id="k-baglanti">Bağlantıyı Kopyala</button>
+      <span class="karne-durum" role="status" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <article class="karne" id="karne" aria-live="polite">
+    <p class="karne-yukleniyor">Karne hazırlanıyor…</p>
+  </article>
+</main>
+
+</body>
+
+</html>

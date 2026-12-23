@@ -37,6 +37,7 @@ import '../styles/radar.css';
 import { geometri, manifest, kategoriVerisi, turkiyeSerisi, yillar, ilTipolojisi, DUZEYLER } from '../lib/data.js';
 import { ustBasliklar, kaynaksizAd, seciciOgeleri, ustBul } from '../lib/basliklar.js';
 import { gostergeSecici } from '../lib/gosterge-secici.js';
+import { AJANSLAR } from '../lib/ajanslar.js';
 import { bolgeRadari, komsular } from '../lib/radar.js';
 import { indir, csv, dosyaAdi } from '../lib/arac.js';
 import { SIRALI, IKI_YONLU, NOKTA_PALET, renkler as paletRenk, lejantOku, pngYap, bulgularMetni } from '../lib/analiz-disa.js';
@@ -256,6 +257,10 @@ function baslat({ V, M }) {
 
   const ilkKur = KUR.get(G.find((g) => g.k === 'gsyh')?.id) ?? G[0];
   const gs = { id: ilkKur.id, duzey: 'il', mod: 'duzey', yil: null, taban: null, secili: null, alt: 'bolge' };
+  const P0 = new URLSearchParams(location.search);
+  let seciliAdres = P0.get('secili');
+  // İlişki ve Yer sekmelerinin adres parametreleri; sekme henüz açılmadıysa adresteki değer korunur
+  const EK_ADRES = Object.fromEntries(['iy', 'ix', 'iduzey', 'iyil', 'il'].filter((k) => P0.get(k)).map((k) => [k, P0.get(k)]));
   const gSec = document.getElementById('g-sec'), gYil = document.getElementById('g-yil'), gTaban = document.getElementById('g-taban'), gDuzey = document.getElementById('g-duzey');
   const harita = haritaKur(document.getElementById('g-harita'));
   const seritKap = document.getElementById('g-serit');
@@ -309,10 +314,15 @@ function baslat({ V, M }) {
     gDuzey.innerHTML = t.duzeyler.map((d) => `<option value="${d}"${d === gs.duzey ? ' selected' : ''}>${DUZEY_AD[d]}</option>`).join('');
   }
 
+  // Adres: üç sekmenin seçimleri birlikte yazılır; bağlantı kopyalanınca aynı görünüm açılır
   function adresiYaz() {
     const p = new URLSearchParams({ gosterge: gs.id, duzey: gs.duzey });
-    if (gs.yil) p.set('yil', gs.yil);
+    if (gs.yil) p.set('yil', gs.yil); else if (P0.get('yil')) p.set('yil', P0.get('yil'));
     if (gs.mod !== 'duzey') p.set('gorunum', gs.mod);
+    const K = katmanlar.get(`${gs.id}|${gs.duzey}`);
+    if (gs.secili != null && K?.birimler?.[gs.secili]) p.set('secili', K.birimler[gs.secili].k);
+    else if (seciliAdres) p.set('secili', seciliAdres);
+    for (const [k, v] of Object.entries(EK_ADRES)) if (v != null && v !== '') p.set(k, v);
     try { history.replaceState(null, '', `?${p}${location.hash}`); } catch (e) { /* önemsiz */ }
   }
 
@@ -333,6 +343,7 @@ function baslat({ V, M }) {
       return;
     }
     if (no !== cizNo) return;
+    if (seciliAdres) { const j = K.birimler?.findIndex((x) => x.k === seciliAdres); if (j >= 0) gs.secili = j; seciliAdres = null; }
     kaynakYaz(t);
     const tr = gs.duzey === 'tr';
     document.getElementById('g-harita-kap').hidden = tr;
@@ -493,7 +504,7 @@ function baslat({ V, M }) {
       const kom = (K.komsu?.[i] ?? []).map((j) => a[j]).filter((x) => x != null);
       bul.unshift(`<div class="kart"><h3>Seçili ${tek}</h3><p><strong>${esc(ad(i))}</strong>: ${a[i] == null ? 'veri yok' : `${dg(g, a[i])} · ${siraE(a)[i]}. sıra / ${v.length}`}<br>
         ${kom.length ? `Komşuların ortalaması ${nf(d3.mean(kom), g.ond)}` : ''}${dz === 'il' ? ` · ${esc(V.bolgeler[IL[i].b])} ortalaması ${nf(ort(a.map((x, j) => (IL[j].b === IL[i].b ? x : null))), g.ond)}` : ''}</p>
-        <p>${dz === 'il' ? `<button class="bag" type="button" data-yer="${i}">${esc(ad(i))} ilinin bütün göstergelerini aç</button> · ` : ''}<button class="bag" type="button" data-temizle="1">seçimi kaldır</button></p></div>`);
+        <p>${dz === 'il' ? `<button class="bag" type="button" data-yer="${i}">${esc(ad(i))} ilinin bütün göstergelerini aç</button> · ` : dz === 'duzey2' && B2.findIndex((x) => x.k === B[i].k) >= 0 ? `<button class="bag" type="button" data-yer="${B2.findIndex((x) => x.k === B[i].k)}" data-yer-dz="d2">${esc(B[i].k)} bölgesinin bütün göstergelerini aç</button> · ` : ''}<button class="bag" type="button" data-temizle="1">seçimi kaldır</button></p></div>`);
     }
     harita.boya(renk, etiket, (i) => birimSec(i, t, K));
     harita.sec(gs.secili, gs.secili != null ? K.komsu?.[gs.secili] ?? [] : []);
@@ -548,7 +559,7 @@ function baslat({ V, M }) {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.git) { gs.mod = b.dataset.git; gCiz(); }
     if (b.dataset.temizle) { gs.secili = null; radar.kapat(); gCiz(); }
-    if (b.dataset.yer != null) { ys.il = +b.dataset.yer; radar.kapat(); sekmeAc('yer'); }
+    if (b.dataset.yer != null) { yerAc(b.dataset.yerDz === 'd2' ? 'd2' : 'il', +b.dataset.yer); radar.kapat(); }
   });
 
   function kivilcim(seri, vurguYil) {
@@ -623,6 +634,10 @@ function baslat({ V, M }) {
   // İki eksen her zaman aynı düzeydedir: il (81) ya da Düzey 2 (26 bölge). Yalnızca Düzey 2'de yayımlanan bir gösterge
   // seçilirse ekran Düzey 2'ye geçer; Düzey 2'de karşılığı olmayan bir gösterge varsa yerine varsayılan konur.
   const is = { y: 'dogurganlik', x: 'kadinuni', yil: null, renk: 'bolge', olcek: 'dog', duzey: 'il', not: '', boyut: 'nufus', capraz: true };
+  if (P0.get('iy')) is.y = P0.get('iy');
+  if (P0.get('ix')) is.x = P0.get('ix');
+  if (P0.get('iduzey') === 'd2') is.duzey = 'd2';
+  if (P0.get('iyil')) is.yil = +P0.get('iyil');
   const IDZ = {
     il: { n: N, tek: 'il', cogul: 'iller', yer: 'illerde', Cogul: 'İller', sayi: '81 il', varsayY: 'dogurganlik', varsayX: 'kadinuni' },
     d2: { n: N2, tek: 'bölge', cogul: 'bölgeler', yer: 'bölgelerde', Cogul: 'Bölgeler', sayi: '26 Düzey 2 bölgesi', varsayY: 'istihdam', varsayX: 'kadinuni' },
@@ -716,12 +731,19 @@ function baslat({ V, M }) {
     return { b, y, a: tab[y] };
   }
 
+  let ilkIliski = !!P0.get('iyil');
   function iCiz(yilKoru = false) {
+    if (!GK.has(is.y)) is.y = 'dogurganlik';
+    if (!GK.has(is.x)) is.x = 'kadinuni';
+    if (!IDZ[is.duzey]) is.duzey = 'il';
     const dz = is.duzey, D = IDZ[dz];
     const gy = GK.get(is.y), gx = GK.get(is.x);
     iYS.deger(is.y); iXS.deger(is.x);
     const yillar = ortakDz(gx, gy, dz);
-    if (!yilKoru || !yillar.includes(is.yil)) is.yil = yillar.at(-1);
+    if (!(yilKoru || ilkIliski) || !yillar.includes(is.yil)) is.yil = yillar.at(-1);
+    ilkIliski = false;
+    Object.assign(EK_ADRES, { iy: is.y, ix: is.x, iduzey: is.duzey === 'il' ? '' : is.duzey, iyil: is.yil });
+    adresiYaz();
     iYil.innerHTML = yillar.map((y) => `<option${y === is.yil ? ' selected' : ''}>${y}</option>`).join('');
     const bul = [];
     const notKart = is.not ? `<div class="kart"><p class="not">${esc(is.not)}</p></div>` : '';
@@ -783,7 +805,7 @@ function baslat({ V, M }) {
       .attr('fill', (d) => renk(d[2])).attr('fill-opacity', BD ? 0.72 : 0.9).attr('stroke', (d) => (BD ? renk(d[2]) : 'var(--zemin)')).attr('stroke-width', BD ? 1 : 1.2).style('cursor', dz === 'il' ? 'pointer' : 'default')
       .on('pointermove', (ev, d) => { ip.innerHTML = `<strong>${esc(birimAd(d[2], dz))}</strong>${dz === 'd2' ? `<br><small>Düzey 1: ${esc(B2[d[2]].d1)}</small>` : ''}<br>${esc(gx.ad)}: ${dg(gx, d[0])}<br>${esc(gy.ad)}: ${dg(gy, d[1])}${BD && BD.a[d[2]] != null ? `<br><small>${esc(BD.b.ad)}: ${buyukluk(BD.a[d[2]], BD.b.birim)} (${BD.y})</small>` : ''}`; konum(iKap, ip, ev); })
       .on('pointerleave', () => (ip.style.opacity = 0))
-      .on('click', (ev, d) => { if (dz === 'il') { ys.il = d[2]; sekmeAc('yer'); } });
+      .on('click', (ev, d) => { if (dz === 'il') yerAc('il', d[2]); else yerAc('d2', d[2]); });
     // il düzeyinde yalnız genel eğilimden en çok ayrışanlar; Düzey 2'de ayrışanlar (kalın) ve çakışmadan yerleşebilen
     // diğer bölgeler adlandırılır. Yerleşim: önce sağ, sonra sol; dolu alanla çakışan etiket atlanır.
     const fs = dz === 'il' ? 12.5 : 11.5;
@@ -851,47 +873,90 @@ function baslat({ V, M }) {
   document.getElementById('i-bulgular').addEventListener('click', (e) => { const b = e.target.closest('button[data-x]'); if (b) { is.x = b.dataset.x; is.not = ''; iCiz(); } });
 
   /* ================= YER ================= */
-  const ys = { il: IL.findIndex((i) => i.a === 'Ankara') };
+  // Düzey: il (81) ya da Düzey 2 bölgesi (26); bölge düzeyinde yalnız bölge verisi yayımlanan göstergeler
+  const YDZ = {
+    il: { U: IL, n: N, ad: (j) => IL[j].a, tek: 'il', cogul: 'iller', etiket: 'İl',
+      yillar: (g) => g.yillar, deger: (g, y) => deger(g, y), tr: (g, y) => g.tr[y], var: () => true },
+    d2: { U: B2, n: N2, ad: (j) => `${B2[j].k} · ${B2[j].a}`, tek: 'bölge', cogul: 'bölgeler', etiket: 'Düzey 2 bölgesi',
+      yillar: (g) => Object.keys(g.d2?.deger ?? {}).map(Number).sort((a, b) => a - b), deger: (g, y) => g.d2?.deger[y] || Array(N2).fill(null),
+      tr: (g, y) => g.d2?.tr?.[y] ?? g.tr[y], var: (g) => !!g.d2 },
+  };
+  const ilAdres = IL.findIndex((i) => i.k === P0.get('il'));
+  const d2Adres = B2.findIndex((b) => b.k === P0.get('il'));
+  const ys = d2Adres >= 0 ? { dz: 'd2', il: d2Adres } : { dz: 'il', il: ilAdres >= 0 ? ilAdres : IL.findIndex((i) => i.a === 'Ankara') };
   const yIl = document.getElementById('y-il');
-  yIl.innerHTML = IL.map((il, i) => [il.a, i]).sort((a, b) => a[0].localeCompare(b[0], 'tr')).map(([a, i]) => `<option value="${i}">${esc(a)}</option>`).join('');
+  const yDzK = document.createElement('div');
+  yDzK.className = 'alan-k';
+  yDzK.innerHTML = '<label for="y-dz">Düzey</label><select id="y-dz"><option value="il">İl</option><option value="d2">Düzey 2</option></select>';
+  yIl.closest('.alan-k').before(yDzK);
+  const yDz = yDzK.querySelector('select');
+  yDz.value = ys.dz;
+  const yListe = () => {
+    const D = YDZ[ys.dz];
+    yIl.previousElementSibling.textContent = D.etiket;
+    yIl.innerHTML = D.U.map((u, j) => [ys.dz === 'il' ? u.a : `${u.k} · ${u.a}`, j]).sort((a, b) => a[0].localeCompare(b[0], 'tr')).map(([a, j]) => `<option value="${j}">${esc(a)}</option>`).join('');
+  };
+  yListe();
+  yDz.addEventListener('change', () => {
+    const eski = ys.dz === 'il' ? IL[ys.il] : B2[ys.il];
+    ys.dz = yDz.value;
+    // il → bağlı olduğu Düzey 2; bölge → bölgenin ilk ili
+    ys.il = ys.dz === 'd2' ? Math.max(0, B2.findIndex((b) => b.k === eski.k.slice(0, 4))) : Math.max(0, IL.findIndex((i) => i.k.slice(0, 4) === eski.k));
+    yListe(); yCiz();
+  });
   yIl.addEventListener('change', () => { ys.il = +yIl.value; yCiz(); });
+  function yerAc(dz, j) { ys.dz = dz; ys.il = j; yDz.value = dz; yListe(); sekmeAc('yer'); }
 
   function yCiz() {
-    const i = ys.il;
+    const i = ys.il, D = YDZ[ys.dz], ad = D.ad;
+    EK_ADRES.il = D.U[i]?.k;
+    adresiYaz();
     yIl.value = i;
-    document.getElementById('y-baslik').textContent = `${ilAd(i)}: bütün göstergelerde konum`;
+    document.getElementById('y-baslik').textContent = `${ad(i)}: bütün göstergelerde konum`;
     const satirlar = [], guclu = [], yerSatir = [];
-    const bas = '<thead><tr><th>Gösterge</th><th class="say">Değer</th><th class="say">Sıra</th><th>81 il içinde</th><th class="say">Sıra değişimi</th></tr></thead><tbody>';
+    const bas = `<thead><tr><th>Gösterge</th><th class="say">Değer</th><th class="say">Sıra</th><th>${D.n} ${D.tek} içinde</th><th class="say">Sıra değişimi</th></tr></thead><tbody>`;
     let html = '';
-    gruplar.forEach(([grup, l], gi) => {
+    const GY = G.filter((g) => D.var(g) && D.yillar(g).length);
+    gruplar.forEach(([grup, l0], gi) => {
+      const l = l0.filter((g) => D.var(g) && D.yillar(g).length);
+      if (!l.length) return;
       let satir = '';
       l.forEach((g) => {
-        const y = g.yillar.at(-1), a = deger(g, y), r = siraE(a), n = a.filter((v) => v != null).length;
+        const yl = D.yillar(g), y = yl.at(-1), a = D.deger(g, y), r = siraE(a), n = a.filter((v) => v != null).length;
         // karşılaştırma yılı: 5 yıl önce; o yıl yoksa en fazla 7 yıl öncesine kadar en yakın yıl
-        const y5 = g.yillar.filter((yy) => yy <= y - 5 && yy >= y - 7).at(-1);
-        const r5 = y5 != null ? siraE(deger(g, y5))[i] : null;
+        const y5 = yl.filter((yy) => yy <= y - 5 && yy >= y - 7).at(-1);
+        const r5 = y5 != null ? siraE(D.deger(g, y5))[i] : null;
         const fark = r5 != null && r[i] != null ? r5 - r[i] : null;
-        const x = d3.scaleLinear().domain(d3.extent(a.filter((v) => v != null))).range([4, 156]);
-        const serit = `<svg class="serit" viewBox="0 0 160 16">${a.map((v) => (v == null ? '' : `<line x1="${x(v)}" x2="${x(v)}" y1="4" y2="12" stroke="var(--soluk)" stroke-opacity=".45"/>`)).join('')}${g.tr[y] != null ? `<line x1="${x(g.tr[y])}" x2="${x(g.tr[y])}" y1="1" y2="15" stroke="var(--ikincil)" stroke-dasharray="2 2"/>` : ''}${a[i] != null ? `<circle cx="${x(a[i])}" cy="8" r="4.5" fill="var(--vurgu)" stroke="var(--zemin)"/>` : ''}</svg>`;
+        const ext = d3.extent(a.filter((v) => v != null));
+        const x = d3.scaleLinear().domain(ext[0] === ext[1] ? [ext[0] - 1, ext[1] + 1] : ext).range([4, 156]);
+        const trv = D.tr(g, y);
+        const serit = `<svg class="serit" viewBox="0 0 160 16">${a.map((v) => (v == null ? '' : `<line x1="${x(v)}" x2="${x(v)}" y1="4" y2="12" stroke="var(--soluk)" stroke-opacity=".45"/>`)).join('')}${trv != null && trv >= ext[0] && trv <= ext[1] ? `<line x1="${x(trv)}" x2="${x(trv)}" y1="1" y2="15" stroke="var(--ikincil)" stroke-dasharray="2 2"/>` : ''}${a[i] != null ? `<circle cx="${x(a[i])}" cy="8" r="4.5" fill="var(--vurgu)" stroke="var(--zemin)"/>` : ''}</svg>`;
         satir += `<tr><td>${esc(g.ad)} <span class="not">${y}</span></td><td class="say">${a[i] == null ? '–' : dg(g, a[i])}</td><td class="say">${r[i] ?? '–'}${r[i] ? ` / ${n}` : ''}</td><td>${serit}</td>
           <td class="say">${fark == null ? '<span class="not">–</span>' : fark === 0 ? '<span class="not">aynı</span>' : `<span class="degisim ${!g.yon ? '' : fark * g.yon > 0 ? 'art' : 'az'}">${fark > 0 ? '▲' : '▼'} ${Math.abs(fark)}</span> <span class="not">${y5} yılına göre</span>`}</td></tr>`;
-        yerSatir.push([grup, g.ad, g.birim, y, a[i] ?? '', r[i] ?? '', n, g.tr[y] ?? '', y5 ?? '', r5 ?? '']);
+        yerSatir.push([grup, g.ad, g.birim, y, a[i] ?? '', r[i] ?? '', n, trv ?? '', y5 ?? '', r5 ?? '']);
         if (g.yon && r[i] && !HASSAS.test(g.ad)) { const rIyi = siraE(a, g.yon)[i]; guclu.push({ g, yuzde: 1 - (rIyi - 1) / (n - 1), r: rIyi, n }); }
       });
       html += `<details class="yer-grup"${gi < 2 ? ' open' : ''}><summary>${esc(grup)} <span>${l.length} gösterge</span></summary><table class="yer-tablo">${bas}${satir}</tbody></table></details>`;
     });
     document.getElementById('y-tablo').innerHTML = html;
-    sonY = { ad: `${ilAd(i)} gostergeler`, satirlar: [['Tema', 'Gösterge', 'Birim', 'Yıl', ilAd(i), 'Sıra', 'Birim sayısı', 'Türkiye', 'Karşılaştırma yılı (5 yıl önce)', 'Karşılaştırma yılındaki sıra'], ...yerSatir] };
+    sonY = { ad: `${ad(i)} gostergeler`, satirlar: [['Tema', 'Gösterge', 'Birim', 'Yıl', ad(i), 'Sıra', 'Birim sayısı', 'Türkiye', 'Karşılaştırma yılı (5 yıl önce)', 'Karşılaştırma yılındaki sıra'], ...yerSatir] };
     guclu.sort((a, b) => b.yuzde - a.yuzde);
-    // benzer iller: bütün göstergelerin son yılı, z-puanı uzaklığı
-    const Z = G.map((g) => { const a = deger(g, g.yillar.at(-1)); const v = a.filter((x) => x != null); const m = d3.mean(v), s = d3.deviation(v); return a.map((x) => (x == null ? null : (x - m) / s)); });
-    const uz = IL.map((_, j) => { if (j === i) return [Infinity, j]; let t = 0, n = 0; Z.forEach((z) => { if (z[i] != null && z[j] != null) { t += (z[i] - z[j]) ** 2; n++; } }); return [Math.sqrt(t / n), j]; }).sort((a, b) => a[0] - b[0]);
+    // benzer birimler: bütün göstergelerin son yılı, z-puanı uzaklığı
+    const Z = GY.map((g) => { const a = D.deger(g, D.yillar(g).at(-1)); const v = a.filter((x) => x != null); const m = d3.mean(v), s = d3.deviation(v) || 1; return a.map((x) => (x == null ? null : (x - m) / s)); });
+    const uz = D.U.map((_, j) => { if (j === i) return [Infinity, j]; let t = 0, n = 0; Z.forEach((z) => { if (z[i] != null && z[j] != null) { t += (z[i] - z[j]) ** 2; n++; } }); return [n ? Math.sqrt(t / n) : Infinity, j]; }).sort((a, b) => a[0] - b[0]);
+    const tekB = D.tek === 'il' ? 'il' : 'bölge';
     const bul = [];
     bul.push(`<div class="kart vurgulu"><h3>Güçlü ve zayıf yanlar</h3><p class="not">İyi yönü belli olan ${guclu.length} gösterge içinde konum · sıra en iyiden başlar</p>
       <div class="ikili"><div><div class="alt-b">Öne çıktığı</div><div class="liste">${guclu.slice(0, 4).map((o) => `<span>${esc(o.g.ad)}</span><span>${o.r}. / ${o.n} <small class="not">${o.g.yon === 1 ? 'en yüksekten' : 'en düşükten'}</small></span>`).join('')}</div></div>
       <div><div class="alt-b">Geride kaldığı</div><div class="liste">${guclu.slice(-4).reverse().map((o) => `<span>${esc(o.g.ad)}</span><span>${o.r}. / ${o.n} <small class="not">${o.g.yon === 1 ? 'en yüksekten' : 'en düşükten'}</small></span>`).join('')}</div></div></div></div>`);
-    bul.push(`<div class="kart"><h3>Benzer iller</h3><p class="not">${G.length} göstergenin tamamında en yakın profile sahip iller</p><div class="liste">${uz.slice(0, 5).map(([d, j]) => `<span><button class="bag" type="button" data-il="${j}">${esc(ilAd(j))}</button></span><span>${esc(V.bolgeler[IL[j].b])}</span>`).join('')}</div></div>`);
-    bul.push(`<div class="kart"><h3>Bağlam</h3><p>${esc(ilAd(i))}, ${esc(V.bolgeler[IL[i].b])} bölgesinde yer almakta ve OECD sınıflamasında <strong>${esc(V.oecdSinif[IL[i].o] ?? '–')}</strong> iller arasında bulunmaktadır. Nüfusu ${nf(IL[i].n)} kişidir.</p></div>`);
+    bul.push(`<div class="kart"><h3>Benzer ${D.cogul}</h3><p class="not">${GY.length} göstergenin tamamında en yakın profile sahip ${D.cogul}</p><div class="liste">${uz.slice(0, 5).map(([, j]) => `<span><button class="bag" type="button" data-il="${j}">${esc(ad(j))}</button></span><span>${ys.dz === 'il' ? esc(V.bolgeler[IL[j].b]) : esc(B2[j].d1 ?? '')}</span>`).join('')}</div></div>`);
+    if (ys.dz === 'il') {
+      bul.push(`<div class="kart"><h3>Bağlam</h3><p>${esc(ad(i))}, ${esc(V.bolgeler[IL[i].b])} bölgesinde yer almakta ve OECD sınıflamasında <strong>${esc(V.oecdSinif[IL[i].o] ?? '–')}</strong> iller arasında bulunmaktadır. Nüfusu ${nf(IL[i].n)} kişidir.</p></div>`);
+    } else {
+      const ilAdlari = IL.filter((il) => il.k.slice(0, 4) === B2[i].k).map((il) => il.a);
+      bul.push(`<div class="kart"><h3>Bağlam</h3><p>${esc(B2[i].k)} Düzey 2 bölgesi ${ilAdlari.map(esc).join(', ')} illerinden oluşur ve ${esc(B2[i].d1 ?? '')} Düzey 1 bölgesinde yer alır${AJANSLAR[B2[i].k] ? `; bölgede ${esc(AJANSLAR[B2[i].k][0])} görev yapmaktadır` : ''}. Bölge düzeyinde verisi yayımlanmayan göstergeler bu tabloda yer almaz.</p></div>`);
+    }
+    bul.unshift(`<div class="kart"><h3>Karne</h3><p>${esc(ad(i))} için temel göstergeleri tek sayfada toplayan yazdırılabilir karne: <a class="bag" href="karne.html?birim=${D.U[i].k}" target="_blank" rel="noopener">${esc(ys.dz === 'il' ? 'İl karnesini aç' : 'Bölge karnesini aç')}</a></p></div>`);
     bul.push('<p class="otomatik-not">Bulgular platform verisinden otomatik olarak hesaplanmaktadır; ilişkiler nedensellik göstermez.</p>');
     document.getElementById('y-bulgular').innerHTML = bul.join('');
   }
@@ -1002,6 +1067,7 @@ function baslat({ V, M }) {
       const b = e.target.closest('button[data-indir]'); if (!b) return;
       const ne = b.dataset.indir;
       try {
+        if (ne === 'baglanti') { await panoya(location.href); yaz('Bağlantı kopyalandı; açan kişi aynı görünümü görür.'); return; }
         if (ne === 'png') {
           b.disabled = true; durum.textContent = 'Görsel hazırlanıyor…';
           const o = f.png();

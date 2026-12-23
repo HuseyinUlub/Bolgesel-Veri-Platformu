@@ -333,3 +333,6 @@ body.atlas-menu-acik .atlas-menu { top: 56px; }
 .vt-kart-diger ul { list-style: none; margin: 0; padding: 0; max-height: 220px; overflow-y: auto; }
 .vt-kart-diger li { font-size: 13.5px; line-height: 1.35; padding: 3px 0; }
 .vt-kart-diger li span { display: block; font-size: 12px; color: var(--ikincil, #5f5f5f); }
+
+.vt-karne { margin: 6px 0; font-size: 14px; }
+.vt-karne a { color: var(--vurgu, #b0401f); }
