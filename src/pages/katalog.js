@@ -23,6 +23,7 @@ import { SITE } from '../site.config.js';
 import { esc, sayi, slugify } from '../lib/format.js';
 import { manifest, kategoriVerisi } from '../lib/data.js';
 import { sadelestir } from '../lib/arama.js';
+import { guncellik, kunyeHtml, guncellikKaydi, tarihYaz } from '../lib/kunye.js';
 import { ustBasliklar, ESKI_UST, KATEGORI_IKON, konu, skaAmaci, kaynaksizAd, kisaKaynak } from '../lib/basliklar.js';
 
 const $ = (s) => document.querySelector(s);
@@ -46,13 +47,16 @@ const YIL_ESIK = [
   { deger: '2020', etiket: 'Son verisi 2020 ve sonrası' },
 ];
 
-const durum = { q: '', ust: '', duzey: new Set(), kaynak: new Set(), yil: '' };
+const durum = { q: '', ust: '', duzey: new Set(), kaynak: new Set(), yil: '', tr: false };
+/** Yalnızca Türkiye düzeyinde yayımlanan göstergeler (çoğu SKA) varsayılan olarak listelenmez */
+const yalnizTr = (d) => d.g.duzeyler.length === 1 && d.g.duzeyler[0] === 'country';
+let G = null; // veri/guncellik.json
 let M;
 let ustler = [];
 let dizin = []; // { g, k, u, metin, kaynak, son }
 
 async function init() {
-  M = await manifest();
+  [M, G] = await Promise.all([manifest(), guncellik()]);
   ustler = ustBasliklar(M);
   for (const u of ustler) {
     for (const k of u.kats) {
@@ -61,6 +65,7 @@ async function init() {
           g, k, u,
           kaynak: kisaKaynak(g),
           son: g.yillar?.at(-1) ?? 0,
+          eski: guncellikKaydi(G, g.id)?.eski ?? (new Date().getFullYear() - (g.yillar?.at(-1) ?? 9999) >= 6),
           metin: sadelestir(`${g.ad} ${k.ad} ${u.ad} ${g.not ?? ''} ${g.kaynak ?? ''}`),
         });
       }
@@ -69,7 +74,7 @@ async function init() {
   sayaclar();
   adrestenOku();
   // telefonda ikincil süzgeçler kapalı başlar (seçili süzgeç varsa açık)
-  if (matchMedia('(max-width: 760px)').matches && !durum.duzey.size && !durum.kaynak.size && !durum.yil) $('#ek-suzgec').open = false;
+  if (matchMedia('(max-width: 760px)').matches && !durum.duzey.size && !durum.kaynak.size && !durum.yil && !durum.tr) $('#ek-suzgec').open = false;
   suzgecleriKur();
   olaylar();
   ciz();
@@ -79,26 +84,33 @@ function sayaclar() {
   const kaynaklar = new Set(dizin.map((d) => d.kaynak));
   const [ilk, son] = [Math.min(...dizin.map((d) => d.g.yillar?.[0] ?? 9999)), Math.max(...dizin.map((d) => d.son))];
   $('#sayaclar').innerHTML = [
-    [sayi(dizin.length, 0), 'gösterge'],
+    [sayi(dizin.filter((d) => !yalnizTr(d)).length, 0), 'bölgesel gösterge'],
+    [sayi(dizin.filter(yalnizTr).length, 0), 'Türkiye düzeyi gösterge'],
     [M.kategoriler.length, 'kategori'],
     [ustler.length, 'tema'],
     [kaynaklar.size, 'kaynak kurum'],
     [`${ilk}–${son}`, 'yıl aralığı'],
   ].map(([v, e]) => `<div><dt>${e}</dt><dd>${v}</dd></div>`).join('');
+  if (G?.veriTarihi) $('#son-guncelleme').innerHTML = `Son veri güncellemesi: <b>${tarihYaz(G.veriTarihi)}</b> · <a href="hakkinda.html#guncellemeler">Değişiklik günlüğü</a>`;
 }
 
 // ------------------------------------------------------------------ süzgeçler
 function suzgecleriKur() {
   const say = (f) => dizin.filter(f).length;
+  const gorunur = (x) => durum.tr || !yalnizTr(x);
   $('#f-ust').innerHTML =
-    secenek('radio', 'ust', '', 'Tümü', dizin.length, !durum.ust) +
-    ustler.map((u) => secenek('radio', 'ust', u.id, u.ad, u.sayi, durum.ust === u.id, u.ikon)).join('');
+    secenek('radio', 'ust', '', 'Tümü', say(gorunur), !durum.ust) +
+    ustler.map((u) => secenek('radio', 'ust', u.id, u.ad, say((x) => x.u === u && gorunur(x)), durum.ust === u.id, u.ikon)).join('');
   $('#f-duzey').innerHTML = DUZEY.map((d) =>
     secenek('checkbox', 'duzey', d.veri, d.etiket, say((x) => x.g.duzeyler.includes(d.veri)), durum.duzey.has(d.veri))).join('');
   const kaynaklar = [...new Set(dizin.map((d) => d.kaynak))]
     .map((k) => [k, say((x) => x.kaynak === k)])
     .sort((a, b) => b[1] - a[1]);
   $('#f-kaynak').innerHTML = kaynaklar.map(([k, n]) => secenek('checkbox', 'kaynak', k, k, n, durum.kaynak.has(k))).join('');
+  $('#f-tr').innerHTML = `<label class="filtre-secenek">
+    <input type="checkbox" name="tr" value="1" ${durum.tr ? 'checked' : ''}>
+    <span class="fs-ad">Yalnızca Türkiye düzeyinde yayımlanan göstergeleri de listele</span><span class="fs-n" data-n>${sayi(say(yalnizTr), 0)}</span>
+  </label>`;
   $('#f-yil').innerHTML = YIL_ESIK.map((y) =>
     secenek('radio', 'yil', y.deger, y.etiket, y.deger ? say((x) => x.son >= +y.deger) : dizin.length, durum.yil === y.deger)).join('');
 }
@@ -122,6 +134,7 @@ function olaylar() {
     const i = e.target;
     if (i.name === 'ust') durum.ust = i.value;
     else if (i.name === 'yil') durum.yil = i.value;
+    else if (i.name === 'tr') { durum.tr = i.checked; suzgecleriKur(); }
     else if (i.name === 'duzey' || i.name === 'kaynak') {
       const s = durum[i.name];
       i.checked ? s.add(i.value) : s.delete(i.value);
@@ -129,7 +142,7 @@ function olaylar() {
     ciz();
   });
   $('#f-temizle').addEventListener('click', () => {
-    Object.assign(durum, { q: '', ust: '', yil: '' });
+    Object.assign(durum, { q: '', ust: '', yil: '', tr: false });
     durum.duzey.clear();
     durum.kaynak.clear();
     ara.value = '';
@@ -150,15 +163,26 @@ function olaylar() {
     const d = e.target;
     if (d.tagName === 'DETAILS' && d.open && !d.dataset.dolu) satirlariDoldur(d);
   }, true);
+  $('#sonuc-durum').addEventListener('click', (e) => {
+    if (!e.target.closest('[data-tr-goster]')) return;
+    durum.tr = true;
+    suzgecleriKur();
+    ciz();
+  });
   $('#liste').addEventListener('click', (e) => {
     const b = e.target.closest('[data-csv]');
     if (b) csvIndir(b.dataset.csv, b);
+    const k = e.target.closest('[data-kunye]');
+    if (k) kunyeAc(k);
+
   });
 }
 
-function suzulmus() {
+/** Türkiye düzeyi süzgeci dışındaki bütün süzgeçler */
+function suzulmus(trDahil = durum.tr || durum.duzey.has('country')) {
   const parcalar = sadelestir(durum.q).split(' ').filter(Boolean);
   return dizin.filter((d) =>
+    (trDahil || !yalnizTr(d)) &&
     (!durum.ust || d.u.id === durum.ust) &&
     (!durum.duzey.size || d.g.duzeyler.some((v) => durum.duzey.has(v))) &&
     (!durum.kaynak.size || durum.kaynak.has(d.kaynak)) &&
@@ -166,7 +190,7 @@ function suzulmus() {
     parcalar.every((q) => d.metin.includes(q)));
 }
 
-const suzgecVar = () => !!(durum.q.trim() || durum.ust || durum.duzey.size || durum.kaynak.size || durum.yil);
+const suzgecVar = () => !!(durum.q.trim() || durum.ust || durum.duzey.size || durum.kaynak.size || durum.yil || durum.tr);
 
 // ------------------------------------------------------------------ liste
 let sonListe = new Map(); // kategori adı → [d]
@@ -176,13 +200,15 @@ function ciz() {
   const liste = suzulmus();
   const aktif = suzgecVar();
   $('#f-temizle').hidden = !aktif;
-  $('#sonuc-durum').innerHTML = aktif
+  const gizli = durum.tr || durum.duzey.has('country') ? 0 : suzulmus(true).length - liste.length;
+  const gizliNot = gizli ? ` <button type="button" class="tr-goster" data-tr-goster>Yalnızca Türkiye düzeyindeki ${sayi(gizli, 0)} gösterge listelenmedi; listele</button>` : '';
+  $('#sonuc-durum').innerHTML = (aktif
     ? `<strong>${sayi(liste.length, 0)}</strong> gösterge bulundu <span>(toplam ${sayi(dizin.length, 0)})</span>`
-    : `<strong>${sayi(dizin.length, 0)}</strong> gösterge, ${ustler.length} tema altında`;
+    : `<strong>${sayi(liste.length, 0)}</strong> bölgesel gösterge, ${ustler.length} tema altında`) + gizliNot;
 
   // Süzgeç yokken üst başlık kartları: genel bakış
   $('#ust-kartlar').hidden = aktif;
-  if (!aktif) $('#ust-kartlar').innerHTML = ustler.map(ustKarti).join('');
+  if (!aktif) $('#ust-kartlar').innerHTML = ustler.map((u) => ustKarti(u, liste)).join('');
 
   sonListe = new Map();
   for (const d of liste) {
@@ -209,12 +235,14 @@ function ciz() {
   if (acik) document.querySelectorAll('#liste details[open]').forEach(satirlariDoldur);
 }
 
-function ustKarti(u) {
-  const ornek = u.kats.slice(0, 7).map((k) => `<li>${esc(k.ad)} <span>${sayi(k.gostergeler.length, 0)}</span></li>`).join('');
+function ustKarti(u, liste) {
+  const n = (k) => liste.filter((d) => d.k === k).length;
+  const kats = u.kats.filter((k) => n(k));
+  const ornek = kats.slice(0, 7).map((k) => `<li>${esc(k.ad)} <span>${sayi(n(k), 0)}</span></li>`).join('');
   return `<button type="button" class="ust-kart" data-ust="${u.id}">
     <span class="uk-ikon"><i class="fas ${u.ikon}" aria-hidden="true"></i></span>
     <span class="uk-ad">${esc(u.ad)}</span>
-    <span class="uk-n">${sayi(u.sayi, 0)} gösterge</span>
+    <span class="uk-n">${sayi(kats.reduce((t, k) => t + n(k), 0), 0)} gösterge</span>
     <span class="uk-aciklama">${esc(u.aciklama)}</span>
     <ul class="uk-kats">${ornek}</ul>
   </button>`;
@@ -272,12 +300,13 @@ function satir(d, grup, parcalar) {
     <div class="g-meta">
       <span class="g-kaynak${oecd ? ' g-kaynak--oecd' : ''}" title="${esc(g.kaynak ?? '')}">${esc(d.kaynak)}</span>
       <span class="g-duzeyler">${duzeyler.map((x) => `<span>${x.etiket}</span>`).join('')}</span>
-      <span class="g-yil">${yil}</span>
+      <span class="g-yil">${yil}${d.eski ? '<span class="g-eski" title="Son yılı altı yıldan eski">Eski veri</span>' : ''}</span>
       <span class="g-eylem">
         ${href ? (gez.gezgin === 'tr'
           ? `<a href="${href}" title="Veri Gezgini'nde Türkiye zaman serisi olarak aç"><i class="fas fa-chart-line" aria-hidden="true"></i> Grafikte aç</a>`
           : `<a href="${href}" title="Veri Gezgini'nde haritada aç"><i class="fas fa-map-location-dot" aria-hidden="true"></i> Haritada aç</a>`) : ''}
         ${g.duzeyler.includes('district') ? `<a href="harita.html?${new URLSearchParams({ duzey: 'ilce', kategori: d.k.ad, gosterge: g.id })}" title="İlçe düzeyinde haritada aç"><i class="fas fa-map" aria-hidden="true"></i> İlçe haritası</a>` : ''}
+        <button type="button" data-kunye="${esc(g.id)}" aria-expanded="false" title="Tanım, kaynak, kapsam ve güncellik bilgisi"><i class="fas fa-circle-info" aria-hidden="true"></i> Künye</button>
         <button type="button" data-csv="${esc(g.id)}" title="Bütün yıl ve bölgeleri CSV olarak indir"><i class="fas fa-download" aria-hidden="true"></i> CSV</button>
       </span>
     </div>
@@ -300,6 +329,21 @@ function vurgula(ad, parcalar) {
     out += esc(ad[i]);
   }
   return out + (acik ? '</mark>' : '');
+}
+
+/** Satırın altında gösterge künyesini açar/kapatır */
+function kunyeAc(dugme) {
+  const li = dugme.closest('.g-satir');
+  const var_ = li.querySelector('.g-kunye');
+  if (var_) {
+    var_.remove();
+    dugme.setAttribute('aria-expanded', 'false');
+    return;
+  }
+  const g = M.gostergeById.get(dugme.dataset.kunye);
+  if (!g) return;
+  li.insertAdjacentHTML('beforeend', `<div class="g-kunye">${kunyeHtml(g, G)}</div>`);
+  dugme.setAttribute('aria-expanded', 'true');
 }
 
 // ------------------------------------------------------------------ CSV
@@ -345,6 +389,7 @@ function adrestenOku() {
   durum.q = p.get('q') ?? '';
   const ust = ESKI_UST[p.get('ust')] ?? p.get('ust');
   durum.ust = ustler.some((u) => u.id === ust) ? ust : '';
+  durum.tr = p.get('tr') === '1';
   durum.yil = YIL_ESIK.some((y) => y.deger === p.get('yil')) ? p.get('yil') : '';
   for (const v of (p.get('duzey') ?? '').split(',').filter(Boolean)) durum.duzey.add(v);
   for (const v of (p.get('kaynak') ?? '').split(',').filter(Boolean)) durum.kaynak.add(v);
@@ -357,6 +402,7 @@ function adreseYaz() {
   if (durum.duzey.size) p.set('duzey', [...durum.duzey].join(','));
   if (durum.kaynak.size) p.set('kaynak', [...durum.kaynak].join(','));
   if (durum.yil) p.set('yil', durum.yil);
+  if (durum.tr) p.set('tr', '1');
   const s = p.toString();
   history.replaceState(null, '', s ? `?${s}` : location.pathname);
 }

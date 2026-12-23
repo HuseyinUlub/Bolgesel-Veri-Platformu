@@ -146,8 +146,15 @@ export async function bilesik(o) {
 
 export async function pngYap(o) {
   const { W, H, metin } = await bilesik(o);
+  const src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(metin)}`;
+  // Gömülü yazı tipleri görselin ilk çiziminde henüz yüklenmemiş olabilir (kalın metinler boş çıkar):
+  // görsel bir kez ısındırılıp kısa bir beklemeden sonra yeniden çözülür.
+  const isit = new Image();
+  isit.src = src;
+  await isit.decode();
+  await new Promise((r) => setTimeout(r, 300));
   const img = new Image();
-  img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(metin)}`;
+  img.src = src;
   await img.decode();
   const c = document.createElement('canvas');
   c.width = W * 2; c.height = H * 2;

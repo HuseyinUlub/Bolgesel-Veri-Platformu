@@ -7,13 +7,15 @@
     <title>Veri Kataloğu · Türkiye Bölgesel Veri Analizleri</title>
     <meta name="description" content="Platformdaki bütün göstergeler tek listede: tema, kategori, kaynak, bölge düzeyi ve yıla göre süzün; haritada açın ya da CSV olarak indirin.">
   <script src="ok/mobil-menu.js" defer></script>
-  <script type="module" crossorigin src="./assets/katalog-CAV_c4sA.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/format-zNeBYXPk.js">
-  <link rel="modulepreload" crossorigin href="./assets/data-j2D5PtRo.js">
+    <script src="ok/arama.js" defer></script>
+  <script type="module" crossorigin src="./assets/katalog-BZwb8sAL.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/format-BwrLyh4k.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-qlQFM-xT.js">
   <link rel="modulepreload" crossorigin href="./assets/indir-DtewI3rI.js">
   <link rel="modulepreload" crossorigin href="./assets/arama-CcNF1NiH.js">
-  <link rel="stylesheet" crossorigin href="./assets/format-TMpkceY5.css">
-  <link rel="stylesheet" crossorigin href="./assets/katalog-BFAOZNOM.css">
+  <link rel="modulepreload" crossorigin href="./assets/kunye-L0C5NSK3.js">
+  <link rel="stylesheet" crossorigin href="./assets/format-vUznympz.css">
+  <link rel="stylesheet" crossorigin href="./assets/katalog-OBhsWpsC.css">
   <link rel="stylesheet" crossorigin href="./assets/latin-ext-500-Dl550LbO.css">
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -61,9 +63,11 @@
             <p class="ust-etiket">Veri Kataloğu</p>
             <h1>Platformdaki Tüm Göstergeler</h1>
             <p class="giris">Platformdaki göstergeler TÜİK'in istatistiksel tema başlıklarına göre sınıflandırılmıştır. Göstergelere adıyla arama yapılarak
-                ya da kaynak, bölge düzeyi ve yıl ölçütlerine göre süzülerek erişilebilir. Her gösterge Analiz Masası'nda
-                haritada görüntülenebilir veya CSV biçiminde indirilebilir.</p>
+                ya da kaynak, bölge düzeyi ve yıl ölçütlerine göre süzülerek erişilebilir. Yalnızca Türkiye düzeyinde yayımlanan
+                Sürdürülebilir Kalkınma göstergeleri süzgeçlerden listeye eklenebilir. Her gösterge Analiz Masası'nda
+                haritada görüntülenebilir veya CSV biçiminde indirilebilir; künyesinde tanımı, kaynağı ve güncellik durumu yer alır.</p>
             <dl class="sayaclar" id="sayaclar"></dl>
+            <p class="son-guncelleme" id="son-guncelleme"></p>
         </section>
 
         <div class="katalog-duzen">
@@ -85,6 +89,10 @@
                 <fieldset>
                     <legend class="filtre-baslik">Kaynak</legend>
                     <div id="f-kaynak" class="filtre-liste"></div>
+                </fieldset>
+                <fieldset>
+                    <legend class="filtre-baslik">Kapsam</legend>
+                    <div id="f-tr" class="filtre-liste"></div>
                 </fieldset>
                 <fieldset>
                     <legend class="filtre-baslik">Güncellik</legend>

@@ -168,3 +168,24 @@
 @media (max-width: 560px) { .analiz .am-indir { margin-left: 0; } .analiz .am-durum { text-align: left; } }
 
 .otomatik-not { font-size: 12.5px; color: var(--soluk, #8c8c8c); margin: 10px 0 0; line-height: 1.45; }
+
+/* Seçilen birimlerin zaman içinde karşılaştırılması */
+.kars { margin-top: 28px; border-top: 1px solid var(--cizgi, #e3e3e0); padding-top: 14px; }
+.kars-denetim { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0; }
+.kars-denetim select { font: inherit; font-size: 14px; padding: 5px 8px; border: 1px solid #cfcfca; background: #fff; }
+.kars-secili { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.kars-cip { border: 1px solid var(--r); color: var(--r); background: #fff; border-radius: 14px; padding: 3px 10px; font: inherit; font-size: 13px; cursor: pointer; }
+.kars-cip:hover { background: var(--r); color: #fff; }
+.kars-tab { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 6px; }
+.kars-tab th { text-align: left; font-weight: 600; color: var(--ikincil, #5f5f5f); font-size: 12px; border-bottom: 1px solid var(--cizgi, #e3e3e0); padding: 4px 6px; }
+.kars-tab td { padding: 4px 6px; border-bottom: 1px solid #f0f0ec; }
+.kars-tab .say { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.kars-nokta { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.kars-bolge { font-size: 13px; color: var(--ikincil, #5f5f5f); display: inline-flex; gap: 5px; align-items: center; }
+.kars-bolge[hidden] { display: none; }
+
+/* Gösterge künyesi */
+.kunye-kutu { margin: 8px 0 0; font-size: 13.5px; }
+.kunye-kutu summary { cursor: pointer; color: var(--vurgu, #a0522d); font-weight: 600; padding: 4px 0; }
+.kunye-kutu[open] summary { margin-bottom: 6px; }
+.kunye-govde { padding: 10px 14px; background: #f6f5ef; border-left: 3px solid var(--vurgu, #a0522d); border-radius: 0 6px 6px 0; }

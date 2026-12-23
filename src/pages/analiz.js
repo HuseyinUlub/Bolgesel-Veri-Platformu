@@ -37,10 +37,11 @@ import '../styles/radar.css';
 import { geometri, manifest, kategoriVerisi, turkiyeSerisi, yillar, ilTipolojisi, DUZEYLER } from '../lib/data.js';
 import { ustBasliklar, kaynaksizAd, seciciOgeleri, ustBul } from '../lib/basliklar.js';
 import { gostergeSecici } from '../lib/gosterge-secici.js';
+import { guncellik, kunyeHtml } from '../lib/kunye.js';
 import { AJANSLAR } from '../lib/ajanslar.js';
 import { bolgeRadari, komsular } from '../lib/radar.js';
 import { indir, csv, dosyaAdi } from '../lib/arac.js';
-import { SIRALI, IKI_YONLU, NOKTA_PALET, renkler as paletRenk, lejantOku, pngYap, bulgularMetni } from '../lib/analiz-disa.js';
+import { SIRALI, IKI_YONLU, NOKTA_PALET, renkler as paletRenk, lejantOku, pngYap, bilesik, bulgularMetni } from '../lib/analiz-disa.js';
 
 const d3 = { select, scaleLinear, scaleLog, ascending, deviation, extent, groups, max, mean, min, quantileSorted, range, shuffle, sum, geoMercator, geoPath, line, precisionFixed };
 
@@ -308,6 +309,10 @@ function baslat({ V, M }) {
     const kn = SITE.kategoriNotlari?.[t.kat];
     document.getElementById('g-kaynak').innerHTML = `${m.kaynak ? `Kaynak: ${esc(m.kaynak)}` : ''}${e ? ` <span class="kaynak-etiket">${e[0]}</span> ${esc(e[1])}${m.kaynakTuru === 'oecd-ulusal' ? esc(m.kaynakAciklama ?? '') : ''}` : ''}
       ${m.not ? `<br>Not: ${esc(m.not)}` : ''}${kn ? `<br>${esc(kn)}` : ''}`;
+    const ku = document.getElementById('g-kunye');
+    ku.querySelector('.kunye-govde').innerHTML = kunyeHtml(m, null, { ekNot: kn });
+    ku.dataset.id = m.id;
+    guncellik().then((G) => { if (G && ku.dataset.id === m.id) ku.querySelector('.kunye-govde').innerHTML = kunyeHtml(m, G, { ekNot: kn }); });
   }
 
   function duzeySeciciKur(t) {
@@ -355,7 +360,98 @@ function baslat({ V, M }) {
     yillariKur(K);
     adresiYaz();
     duzeyCiz(t, K);
+    karsCiz(t, K);
   }
+
+  /* Seçilen birimlerin zaman içinde karşılaştırılması (çoklu il/bölge, Türkiye referansıyla) */
+  const KARS_RENK = ['#b0401f', '#2f6b9a', '#3f8a4f', '#8a5aa8', '#c48a18', '#4a4a4a'];
+  const kars = { kodlar: (P0.get('kars') || '').split(',').filter(Boolean), duzey: null };
+  const karsKap = document.getElementById('g-kars-grafik');
+  const karsSvg = d3.select(karsKap).append('svg');
+  let karsSon = null;
+  function karsCiz(t, K) {
+    if (kars.duzey && kars.duzey !== gs.duzey) kars.kodlar = [];
+    kars.duzey = gs.duzey;
+    const B = K.birimler, ad = (i) => B[i]?.a ?? B[i]?.k;
+    // haritada seçilen birim listede yoksa eklenir
+    if (gs.secili != null && B[gs.secili] && !kars.kodlar.includes(B[gs.secili].k)) kars.kodlar = [...kars.kodlar, B[gs.secili].k].slice(-6);
+    const idx = kars.kodlar.map((k) => B.findIndex((b) => b.k === k)).filter((i) => i >= 0);
+    const sel = document.getElementById('g-kars-ekle');
+    const sirali = B.map((b, i) => [gs.duzey === 'il' ? b.a : `${b.k} · ${b.a}`, i]).sort((p, q) => p[0].localeCompare(q[0], 'tr'));
+    sel.innerHTML = `<option value="">Seçin…</option>${sirali.filter(([, i]) => !idx.includes(i)).map(([a, i]) => `<option value="${i}">${esc(a)}</option>`).join('')}`;
+    document.getElementById('g-kars-secili').innerHTML = idx.map((i, n) => `<button type="button" class="kars-cip" data-cikar="${B[i].k}" style="--r:${KARS_RENK[n]}" title="Listeden çıkar">${esc(gs.duzey === 'il' ? ad(i) : B[i].k)} ×</button>`).join('');
+    EK_ADRES.kars = kars.kodlar.join(',');
+    adresiYaz();
+    const W = 760, H = 300, mg = { l: 60, r: 110, t: 14, b: 28 };
+    karsSvg.attr('viewBox', `0 0 ${W} ${H}`); karsSvg.selectAll('*').remove();
+    const tablo = document.getElementById('g-kars-tablo');
+    if (!idx.length) { karsSvg.attr('height', 0); tablo.innerHTML = '<p class="not">Karşılaştırma için listeden birim ekleyin ya da haritada bir birime tıklayın.</p>'; return; }
+    karsSvg.attr('height', null);
+    const yillar = K.yillar;
+    const seriler = idx.map((i, n) => ({ ad: gs.duzey === 'il' ? ad(i) : B[i].k, renk: KARS_RENK[n], s: yillar.map((y) => [y, K.deger(y)[i]]).filter((d) => d[1] != null) }));
+    // il düzeyinde: seçilen illerin bağlı olduğu Düzey 2 bölgeleri (noktalı çizgi)
+    const bolgeK = document.getElementById('g-kars-bolge-k');
+    bolgeK.hidden = gs.duzey !== 'il' || !t.duzeyler.includes('duzey2');
+    if (!bolgeK.hidden && document.getElementById('g-kars-bolge').checked) {
+      const K2 = katmanlar.get(`${gs.id}|duzey2`);
+      if (!K2) { katman(t, 'duzey2').then(() => karsCiz(t, K)).catch(() => {}); }
+      else {
+        const d2ler = [...new Set(idx.map((i) => B[i].k.slice(0, 4)))];
+        d2ler.forEach((k) => {
+          const j = K2.birimler.findIndex((b) => b.k === k); if (j < 0) return;
+          const n = idx.findIndex((i) => B[i].k.slice(0, 4) === k);
+          seriler.push({ ad: k, renk: KARS_RENK[n], bolge: true, s: K2.yillar.filter((y) => y >= yillar[0] && y <= yillar.at(-1)).map((y) => [y, K2.deger(y)[j]]).filter((d) => d[1] != null) });
+        });
+      }
+    }
+    const tr = { ad: 'Türkiye', renk: '#555', s: yillar.map((y) => [y, K.tr(y)]).filter((d) => d[1] != null), tr: true };
+    // Türkiye değeri birimlerin ölçeğindeyse (oran, ortalama) çizilir; toplam göstergelerde dışarıda kalır
+    const trUygun = tr.s.length && tr.s.every((d) => d[1] <= d3.max(K.yillar.flatMap((y) => K.deger(y).filter((v) => v != null))) * 1.01);
+    const L = trUygun ? [...seriler, tr] : seriler;
+    karsSon = { t, L, seriler, tr, trUygun };
+    const hepsi = L.flatMap((x) => x.s);
+    if (!hepsi.length) { tablo.innerHTML = '<p class="not">Seçilen birimler için veri bulunmamaktadır.</p>'; return; }
+    const x = d3.scaleLinear().domain(d3.extent(hepsi, (d) => d[0])).range([mg.l, W - mg.r]);
+    const lo = d3.min(hepsi, (d) => d[1]), hi = d3.max(hepsi, (d) => d[1]);
+    const y = d3.scaleLinear().domain([Math.min(0, lo), hi === lo ? hi + 1 : hi]).nice().range([H - mg.b, mg.t]);
+    const ge = karsSvg.append('g').attr('class', 'eksen');
+    const yt = y.ticks(5), fy = tikB(yt);
+    yt.forEach((v) => { ge.append('line').attr('x1', mg.l).attr('x2', W - mg.r).attr('y1', y(v)).attr('y2', y(v)); ge.append('text').attr('x', mg.l - 6).attr('y', y(v) + 3.5).attr('text-anchor', 'end').text(fy(v)); });
+    const ys = [...new Set(hepsi.map((d) => d[0]))].sort((p, q) => p - q);
+    (ys.length <= 12 ? ys : x.ticks(8).filter(Number.isInteger)).forEach((v) => ge.append('text').attr('x', x(v)).attr('y', H - 8).attr('text-anchor', 'middle').text(v));
+    const ip = karsKap.querySelector('.ipucu');
+    const etiketler = [];
+    L.forEach((sr) => {
+      if (!sr.s.length) return;
+      karsSvg.append('path').attr('d', d3.line().x((d) => x(d[0])).y((d) => y(d[1]))(sr.s)).attr('fill', 'none').attr('stroke', sr.renk).attr('stroke-width', sr.tr || sr.bolge ? 1.6 : 2.4).attr('stroke-dasharray', sr.tr ? '5 4' : sr.bolge ? '1.5 3' : null);
+      karsSvg.append('g').selectAll('circle').data(sr.s).join('circle').attr('cx', (d) => x(d[0])).attr('cy', (d) => y(d[1])).attr('r', sr.s.length > 25 ? 2 : 3.2)
+        .attr('fill', sr.renk).attr('stroke', 'var(--zemin)')
+        .on('pointermove', (ev, d) => { ip.innerHTML = `<strong>${esc(sr.ad)}</strong> · ${d[0]}<br>${dg(t, d[1])}`; konum(karsKap, ip, ev); })
+        .on('pointerleave', () => (ip.style.opacity = 0));
+      const son = sr.s.at(-1); etiketler.push({ ad: sr.ad, renk: sr.renk, x: x(son[0]) + 6, y: y(son[1]) });
+    });
+    // çizgi sonu etiketleri: çakışmasın diye dikeyde aralanır
+    etiketler.sort((p, q) => p.y - q.y).forEach((e, k, a) => { if (k && e.y - a[k - 1].y < 12) e.y = a[k - 1].y + 12; });
+    etiketler.forEach((e) => karsSvg.append('text').attr('x', e.x).attr('y', e.y + 4).attr('fill', e.renk).attr('font-size', 12).attr('font-weight', 600).text(e.ad));
+    // başlangıç, bitiş ve değişim tablosu
+    const satir = (sr) => { if (!sr.s.length) return ''; const [y0, v0] = sr.s[0], [y1, v1] = sr.s.at(-1); const fark = v1 - v0;
+      return `<tr><td><span class="kars-nokta" style="background:${sr.renk}"></span>${esc(sr.ad)}</td><td class="say">${y0}</td><td class="say">${dg(t, v0)}</td><td class="say">${y1}</td><td class="say">${dg(t, v1)}</td><td class="say">${isr(fark, t.ond)}</td><td class="say">${v0 ? `${isr((fark / Math.abs(v0)) * 100, 1)}%` : '–'}</td></tr>`; };
+    tablo.innerHTML = `<table class="kars-tab"><thead><tr><th>Birim</th><th class="say">Başlangıç</th><th class="say">Değer</th><th class="say">Bitiş</th><th class="say">Değer</th><th class="say">Fark</th><th class="say">Değişim</th></tr></thead><tbody>${[...seriler, ...(tr.s.length ? [tr] : [])].map(satir).join('')}</tbody></table>
+      ${trUygun ? '' : '<p class="not">Türkiye değeri birimlerin toplamı niteliğinde olduğundan grafikte gösterilmemiştir; tabloda yer alır.</p>'}`;
+  }
+  document.getElementById('g-kars-ekle').addEventListener('change', (e) => {
+    const K = katmanlar.get(`${gs.id}|${gs.duzey}`); const i = +e.target.value;
+    if (!K || e.target.value === '') return;
+    kars.kodlar = [...kars.kodlar, K.birimler[i].k].slice(-6); karsCiz(tanim(gs.id), K);
+  });
+  document.getElementById('g-kars-secili').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-cikar]'); if (!b) return;
+    kars.kodlar = kars.kodlar.filter((k) => k !== b.dataset.cikar);
+    if (gs.secili != null) { const K0 = katmanlar.get(`${gs.id}|${gs.duzey}`); if (K0?.birimler[gs.secili]?.k === b.dataset.cikar) gs.secili = null; }
+    gCiz();
+  });
+  document.getElementById('g-kars-bolge').addEventListener('change', () => { const K = katmanlar.get(`${gs.id}|${gs.duzey}`); if (K) karsCiz(tanim(gs.id), K); });
+  document.getElementById('g-kars-temizle').addEventListener('click', () => { kars.kodlar = []; gs.secili = null; gCiz(); });
 
   /* Türkiye düzeyi: zaman serisi ve özet */
   function trCiz(t, K) {
@@ -1068,11 +1164,12 @@ function baslat({ V, M }) {
       const ne = b.dataset.indir;
       try {
         if (ne === 'baglanti') { await panoya(location.href); yaz('Bağlantı kopyalandı; açan kişi aynı görünümü görür.'); return; }
-        if (ne === 'png') {
+        if (ne === 'png' || ne === 'svg') {
           b.disabled = true; durum.textContent = 'Görsel hazırlanıyor…';
           const o = f.png();
-          if (!o.svg) throw new Error('grafik yok');
-          sonuc(await indir(`${dosyaAdi(o.baslik)}.png`, await pngYap(o)), 'PNG indirildi.');
+          if (!o?.svg) throw new Error('grafik yok');
+          if (ne === 'png') sonuc(await indir(`${dosyaAdi(o.baslik)}.png`, await pngYap(o)), 'PNG indirildi.');
+          else sonuc(await indir(`${dosyaAdi(o.baslik)}.svg`, (await bilesik(o)).metin, 'image/svg+xml;charset=utf-8'), 'SVG indirildi; vektörel olarak düzenlenebilir.');
         } else if (ne === 'csv') {
           const c = f.csv(); if (!c) throw new Error('veri yok');
           sonuc(await indir(`${dosyaAdi(c.ad)}.csv`, csv(c.satirlar), 'text/csv;charset=utf-8'), 'CSV indirildi.');
@@ -1095,6 +1192,25 @@ function baslat({ V, M }) {
     png: () => ({ svg: iSvg.node(), baslik: $id('i-baslik').textContent, alt: $id('i-alt').textContent, lejant: lejantOku($id('i-lejant')), kaynak: iKaynak() }),
     csv: () => sonI,
     txt: () => ({ ad: $id('i-baslik').textContent, metin: bulgularMetni($id('i-bulgular'), { baslik: $id('i-baslik').textContent, alt: $id('i-alt').textContent, kaynak: iKaynak() }) }),
+  });
+  // Karşılaştırma grafiği: lejant seri adlarından, CSV bütün yıllardan
+  aracBagla('k', {
+    png: () => {
+      if (!karsSon?.seriler.length) return null;
+      const { t, L, trUygun } = karsSon;
+      const lejant = L.map((sr) => ({ renk: sr.renk, yuvarlak: true, metin: sr.ad }));
+      const notlar = [];
+      if (L.some((sr) => sr.bolge)) notlar.push('Noktalı çizgiler illerin bağlı olduğu Düzey 2 bölgeleridir.');
+      notlar.push(trUygun ? 'Türkiye değeri kesikli çizgiyle gösterilmiştir.' : 'Türkiye değeri birimlerin toplamı niteliğinde olduğundan gösterilmemiştir.');
+      return { svg: karsSvg.node(), baslik: `${t.ad}: Seçilen Birimlerin Karşılaştırılması`, alt: t.birim || '', lejant: [...lejant, { not: notlar.join(' ') }], kaynak: gKaynak() };
+    },
+    csv: () => {
+      if (!karsSon?.seriler.length) return null;
+      const { t, seriler, tr } = karsSon;
+      const tum = [...seriler, ...(tr.s.length ? [tr] : [])];
+      const yl = [...new Set(tum.flatMap((sr) => sr.s.map((d) => d[0])))].sort((p, q) => p - q);
+      return { ad: `${t.ad} karsilastirma`, satirlar: [['Yıl', ...tum.map((sr) => sr.ad)], ...yl.map((yy) => [yy, ...tum.map((sr) => sr.s.find((d) => d[0] === yy)?.[1] ?? '')])] };
+    },
   });
   aracBagla('y', {
     csv: () => sonY,

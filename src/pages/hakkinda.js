@@ -16,7 +16,8 @@ import '../styles/hakkinda.css';
 import { geoMercator, geoPath } from 'd3-geo';
 import { araclarMenusu } from '../lib/menu.js';
 import { SITE } from '../site.config.js';
-import { esc } from '../lib/format.js';
+import { esc, sayi as sayiB } from '../lib/format.js';
+import { guncellik, tarihYaz } from '../lib/kunye.js';
 import { geometri, kategoriVerisi, manifest } from '../lib/data.js';
 import { TOPRAK } from '../lib/motifler.js';
 import { AJANSLAR, DUZEY1, d1Kodu } from '../lib/ajanslar.js';
@@ -217,3 +218,22 @@ for (const id of baglar.keys()) {
   const s = document.getElementById(id);
   if (s) gozlem.observe(s);
 }
+
+// Değişiklik günlüğü ve güncellik özeti (veri/guncellik.json)
+guncellik().then((G) => {
+  if (!G) { $('#guncellemeler').hidden = true; return; }
+  const n = G.durumlar.map(() => 0);
+  for (const r of Object.values(G.g)) n[r[0]] += 1;
+  const say = (d) => n[G.durumlar.indexOf(d)] ?? 0;
+  const toplam = Object.keys(G.g).length;
+  $('#guncelleme-ozet').innerHTML = `Son veri güncellemesi: <b>${tarihYaz(G.veriTarihi)}</b>. `
+    + `Kaynağın yayın takvimine göre izlenebilen ${sayiB(toplam, 0)} göstergenin ${sayiB(say('Güncel'), 0)} tanesinde kaynağın yayımladığı son yıl platformda yer alıyor; `
+    + `${sayiB(say('Güncelleme Bekliyor') + say('Gecikmiş'), 0)} göstergede daha yeni bir yılın yayımlanmış olması bekleniyor, `
+    + `${sayiB(say('Dönemsel / Tek Seferlik'), 0)} gösterge ise dönemsel ya da tek seferlik yayımlanıyor.`;
+  $('#gunluk').innerHTML = G.gunluk.map((r) => `<li>
+    <time datetime="${esc(r.tarih)}">${tarihYaz(r.tarih)}</time>
+    <span class="gunluk-tur gunluk-tur--${esc(r.tur.toLocaleLowerCase('tr').replace(/[^a-zçğıöşü]/g, ''))}">${esc(r.tur)}</span>
+    <b>${esc(r.baslik)}</b>
+    <p>${esc(r.aciklama)}</p>
+  </li>`).join('');
+});

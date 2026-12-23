@@ -101,3 +101,16 @@
 .kk-lejant .kk-kir { background: #e4ded3; border: 1px solid #d3cbbd; }
 .kk-lejant .kk-orta { background: #efbe2e; }
 .kk-lejant .kk-yogun { background: #c7331d; }
+
+/* Değişiklik günlüğü */
+.guncelleme-ozet { font-size: 15px; color: var(--ikincil); }
+.gunluk { list-style: none; margin: 18px 0 0 7px; padding: 0; border-left: 2px solid var(--cizgi); }
+.gunluk li { position: relative; padding: 0 0 18px 18px; }
+.gunluk li::before { content: ''; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: #fff; border: 2px solid var(--ikincil); }
+.gunluk time { font-family: var(--es-aralik, monospace); font-size: 12.5px; color: var(--ikincil); margin-right: 8px; }
+.gunluk b { display: block; margin-top: 2px; }
+.gunluk p { margin: 3px 0 0; font-size: 15px; }
+.gunluk-tur { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 3px; border: 1px solid currentColor; color: #5b6474; }
+.gunluk-tur--veri { color: #1f6f8b; }
+.gunluk-tur--düzeltme { color: #9a5b00; }
+.gunluk-tur--özellik { color: #1f7a4d; }

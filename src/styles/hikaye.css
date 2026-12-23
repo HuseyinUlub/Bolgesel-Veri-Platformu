@@ -320,3 +320,16 @@ strong { font-weight: 600; color: #1f1f1f; }
     .ust-cubuk .ust-nav > a, .ust-cubuk .araclar-menu { flex: none; }
     .araclar-menu nav { position: fixed; top: var(--ust-yukseklik, 56px); right: 8px; left: auto; }
 }
+
+/* Gösterge künyesi (src/lib/kunye.js): Veri Kataloğu ve Analiz Masası */
+.kunye { display: grid; gap: 0; margin: 0; font-size: .88rem; line-height: 1.45; }
+.kunye > div { display: grid; grid-template-columns: 11.5rem 1fr; gap: .9rem; padding: .4rem 0; border-top: 1px solid var(--cizgi, #e3e1da); }
+.kunye > div:first-child { border-top: 0; }
+.kunye dt { color: var(--ikincil, #5b6474); font-weight: 600; }
+.kunye dd { margin: 0; }
+.kunye-ek { color: var(--ikincil, #5b6474); }
+.kunye-rozet { display: inline-block; padding: .05rem .45rem; border-radius: 3px; font-size: .78rem; font-weight: 600; margin-right: .25rem; border: 1px solid currentColor; }
+.kunye-rozet--iyi { color: #1f7a4d; }
+.kunye-rozet--uyari { color: #9a5b00; }
+.kunye-rozet--notr { color: #5b6474; }
+@media (max-width: 640px) { .kunye > div { grid-template-columns: 1fr; gap: .1rem; } }

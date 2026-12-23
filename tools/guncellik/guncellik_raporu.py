@@ -2,7 +2,9 @@
 
 Girdi : build/veri.db, public/veri/manifest.json (sitede listelenen göstergeler),
         kaynaklar/yayin-takvimi.csv (kaynak / bülten bazında yayın takvimi)
-Çıktı : build/guncellik.html (filtrelenebilir tablo), build/guncellik.csv
+Çıktı : build/guncellik.html (filtrelenebilir tablo), build/guncellik.csv,
+        public/veri/guncellik.json (sitedeki gösterge künyeleri ve değişiklik günlüğü için;
+        günlük kaynaklar/degisiklik-gunlugu.csv dosyasından okunur)
 
 Beklenen son yıl iki yoldan belirlenir:
   1. Takvim: göstergeye uyan ilk takvim satırı (kaynak ve gösterge adı düzenli ifade, kategori birebir).
@@ -81,7 +83,7 @@ def main() -> None:
             duzey = next((d for d in DUZEY_SIRA if d in son[ind]), None)
             if not duzey:
                 continue
-            kayitlar.append({"gosterge": ind, "kategori": kat["ad"], "kaynak": db_kaynak.get(ind) or g.get("kaynak", ""),
+            kayitlar.append({"id": g["id"], "gosterge": ind, "kategori": kat["ad"], "kaynak": db_kaynak.get(ind) or g.get("kaynak", ""),
                              "kaynakKisa": g.get("kaynakKisa", ""), "duzey": duzey, "son": son[ind][duzey]})
 
     # emsal: aynı kaynak + kategori
@@ -141,9 +143,35 @@ def main() -> None:
             w.writerow([k["durum"], k["kategori"], k["gosterge"], k["kaynak"], DUZEY_AD[k["duzey"]], k["son"],
                         k["beklenen"] or "", k["sonraki"], k["bulten"], k["yontem"], "Evet" if k["eski"] else ""])
     (cikti / "guncellik.html").write_text(sayfa(kayitlar, bugun), encoding="utf-8")
+    site_json(kayitlar)
     say = Counter(k["durum"] for k in kayitlar)
     print(f"{len(kayitlar)} gösterge: " + ", ".join(f"{d} {say[d]}" for d in DURUM_SIRA if say[d])
           + f"; eski seri {sum(k['eski'] for k in kayitlar)} → build/guncellik.html, build/guncellik.csv")
+
+
+def site_json(kayitlar) -> None:
+    """Sitenin okuduğu özet: gösterge kimliği → [durum, beklenen yıl, sonraki yayın, bülten, eski seri]
+    ve kaynaklar/degisiklik-gunlugu.csv'deki kayıtlar (en yeni üstte)."""
+    gunluk = []
+    yol = KOK / "kaynaklar" / "degisiklik-gunlugu.csv"
+    if yol.exists():
+        with yol.open(encoding="utf-8-sig") as f:
+            gunluk = [{"tarih": r["tarih"], "tur": r["tur"], "baslik": r["baslik"], "aciklama": r["aciklama"]}
+                      for r in csv.DictReader(f, delimiter=";") if r.get("tarih")]
+        gunluk.sort(key=lambda r: r["tarih"], reverse=True)
+    veri_tarihi = next((r["tarih"] for r in gunluk if r["tur"] == "Veri"), None)
+    # yinelenen metinler (durum, bülten, sonraki yayın) birer listeye alınıp sırayla anılır
+    durumlar, metinler = DURUM_SIRA, [""]
+    def no(m):
+        if m not in metinler:
+            metinler.append(m)
+        return metinler.index(m)
+    g = {k["id"]: [durumlar.index(k["durum"]), k["beklenen"] or 0, no(k["sonraki"]), no(k["bulten"]), int(k["eski"])]
+         for k in kayitlar}
+    out = {"veriTarihi": veri_tarihi, "sonGuncelleme": gunluk[0]["tarih"] if gunluk else None,
+           "gunluk": gunluk, "durumlar": durumlar, "metinler": metinler, "g": g}
+    (KOK / "public" / "veri" / "guncellik.json").write_text(
+        json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def sayfa(kayitlar, bugun) -> str:

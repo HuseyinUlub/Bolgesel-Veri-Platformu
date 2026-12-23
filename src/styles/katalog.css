@@ -161,3 +161,11 @@
         font-family: var(--es-aralik); font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--vurgu);
     }
 }
+
+/* Künye, eski veri ve Türkiye düzeyi notu */
+.g-eski { display: inline-block; margin-left: 6px; font-family: inherit; font-size: 10.5px; color: #8a5a00; border: 1px solid #d9b56a; border-radius: 3px; padding: 0 4px; }
+.g-kunye { grid-column: 1 / -1; margin: 6px 0 4px; padding: 10px 14px; background: #f6f5ef; border-left: 3px solid var(--vurgu); border-radius: 0 6px 6px 0; }
+.g-eylem button[aria-expanded="true"] { border-color: currentColor; }
+.tr-goster { font: inherit; font-size: 13px; margin-left: 8px; color: var(--vurgu); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+.son-guncelleme { margin: 10px 0 0; font-size: 13.5px; color: var(--ikincil); }
+.son-guncelleme a { color: var(--vurgu); }

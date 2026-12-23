@@ -8,6 +8,7 @@
     <meta name="description" content="Platformdaki bütün göstergeler tek listede: tema, kategori, kaynak, bölge düzeyi ve yıla göre süzün; haritada açın ya da CSV olarak indirin.">
     <link rel="icon" href="/img/logo.png">
   <script src="ok/mobil-menu.js" defer></script>
+    <script src="ok/arama.js" defer></script>
 </head>
 
 <body>
@@ -34,9 +35,11 @@
             <p class="ust-etiket">Veri Kataloğu</p>
             <h1>Platformdaki Tüm Göstergeler</h1>
             <p class="giris">Platformdaki göstergeler TÜİK'in istatistiksel tema başlıklarına göre sınıflandırılmıştır. Göstergelere adıyla arama yapılarak
-                ya da kaynak, bölge düzeyi ve yıl ölçütlerine göre süzülerek erişilebilir. Her gösterge Analiz Masası'nda
-                haritada görüntülenebilir veya CSV biçiminde indirilebilir.</p>
+                ya da kaynak, bölge düzeyi ve yıl ölçütlerine göre süzülerek erişilebilir. Yalnızca Türkiye düzeyinde yayımlanan
+                Sürdürülebilir Kalkınma göstergeleri süzgeçlerden listeye eklenebilir. Her gösterge Analiz Masası'nda
+                haritada görüntülenebilir veya CSV biçiminde indirilebilir; künyesinde tanımı, kaynağı ve güncellik durumu yer alır.</p>
             <dl class="sayaclar" id="sayaclar"></dl>
+            <p class="son-guncelleme" id="son-guncelleme"></p>
         </section>
 
         <div class="katalog-duzen">
@@ -58,6 +61,10 @@
                 <fieldset>
                     <legend class="filtre-baslik">Kaynak</legend>
                     <div id="f-kaynak" class="filtre-liste"></div>
+                </fieldset>
+                <fieldset>
+                    <legend class="filtre-baslik">Kapsam</legend>
+                    <div id="f-tr" class="filtre-liste"></div>
                 </fieldset>
                 <fieldset>
                     <legend class="filtre-baslik">Güncellik</legend>

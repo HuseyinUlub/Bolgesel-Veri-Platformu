@@ -7,19 +7,21 @@
     <title>Analiz Masası · Türkiye Bölgesel Veri Analizleri</title>
     <meta name="description" content="İl göstergelerini haritada inceleyin; bölgeler arası farkı, coğrafi kümelenmeyi, zaman içindeki değişimi ve göstergeler arası ilişkileri veriden hesaplanan bulgularla görün.">
   <script src="ok/mobil-menu.js" defer></script>
-  <script type="module" crossorigin src="./assets/analiz-DMrf5UJZ.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/format-zNeBYXPk.js">
+    <script src="ok/arama.js" defer></script>
+  <script type="module" crossorigin src="./assets/analiz-rw2m3ugN.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/format-BwrLyh4k.js">
   <link rel="modulepreload" crossorigin href="./assets/rgb-DXzo8kLL.js">
   <link rel="modulepreload" crossorigin href="./assets/line-Dbmr-pGg.js">
-  <link rel="modulepreload" crossorigin href="./assets/data-j2D5PtRo.js">
+  <link rel="modulepreload" crossorigin href="./assets/data-qlQFM-xT.js">
   <link rel="modulepreload" crossorigin href="./assets/indir-DtewI3rI.js">
   <link rel="modulepreload" crossorigin href="./assets/arama-CcNF1NiH.js">
+  <link rel="modulepreload" crossorigin href="./assets/kunye-L0C5NSK3.js">
   <link rel="modulepreload" crossorigin href="./assets/ajanslar-CKW66IJI.js">
-  <link rel="modulepreload" crossorigin href="./assets/arac-BtU9yYZU.js">
+  <link rel="modulepreload" crossorigin href="./assets/arac-BByFpeqH.js">
   <link rel="modulepreload" crossorigin href="./assets/mercator-hIVB87-V.js">
-  <link rel="stylesheet" crossorigin href="./assets/format-TMpkceY5.css">
+  <link rel="stylesheet" crossorigin href="./assets/format-vUznympz.css">
   <link rel="stylesheet" crossorigin href="./assets/line-By6ATAKY.css">
-  <link rel="stylesheet" crossorigin href="./assets/analiz-B6tKNMaC.css">
+  <link rel="stylesheet" crossorigin href="./assets/analiz-BwXtKkoH.css">
   <link rel="stylesheet" crossorigin href="./assets/latin-ext-500-Dl550LbO.css">
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -98,7 +100,7 @@
     </div>
     <div class="duzen">
       <div class="calisma">
-        <div class="am-arac" id="g-arac" data-k="g"><button type="button" class="am-ozel-ac" aria-expanded="false" aria-controls="g-ozel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h3M8 12h6"/><circle cx="10.5" cy="4" r="1.6"/><circle cx="6.5" cy="12" r="1.6"/></svg>Özelleştir</button><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="png">PNG</button><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button><button type="button" data-indir="baglanti" title="Seçili gösterge, düzey, yıl ve il adrese yazılır">Bağlantıyı Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
+        <div class="am-arac" id="g-arac" data-k="g"><button type="button" class="am-ozel-ac" aria-expanded="false" aria-controls="g-ozel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h3M8 12h6"/><circle cx="10.5" cy="4" r="1.6"/><circle cx="6.5" cy="12" r="1.6"/></svg>Özelleştir</button><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="png">PNG</button><button type="button" data-indir="svg" title="Vektörel görsel; sunum ve yayın programlarında düzenlenebilir">SVG</button><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button><button type="button" data-indir="baglanti" title="Seçili gösterge, düzey, yıl ve il adrese yazılır">Bağlantıyı Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
         <div class="am-ozel" id="g-ozel" hidden>
           <label class="am-o-genis">Başlık<input id="g-o-baslik" type="text" autocomplete="off"></label>
           <label class="am-o-genis">Alt başlık<input id="g-o-alt" type="text" autocomplete="off"></label>
@@ -114,9 +116,18 @@
           <div class="alt-bas"><div><div class="fig-baslik" id="g-serit-baslik">Coğrafi bölgelere göre dağılım</div><div class="fig-alt" id="g-serit-alt"></div></div>
             <div class="dilim" id="g-alt-gorunum"><button type="button" data-k="bolge" aria-pressed="true">Bölgelere Göre</button><button type="button" data-k="sira" aria-pressed="false">Sıralama</button></div></div>
           <div class="grafik-kap" id="g-serit"><div class="ipucu"></div></div>
+          <section class="kars" id="g-kars" aria-label="Birimleri zaman içinde karşılaştırma">
+            <div class="alt-bas"><div><div class="fig-baslik">Seçilen Birimlerin Zaman İçinde Karşılaştırılması</div>
+              <div class="fig-alt">En fazla altı il ya da bölge seçilebilir; haritada tıklanan birim de eklenir. Türkiye değeri kesikli çizgiyle gösterilir.</div></div></div>
+            <div class="kars-denetim"><label for="g-kars-ekle" class="lbl">Birim ekle</label><select id="g-kars-ekle"></select><span class="kars-secili" id="g-kars-secili"></span><label class="kars-bolge" id="g-kars-bolge-k"><input type="checkbox" id="g-kars-bolge"> Bağlı Düzey 2 bölgelerini de göster</label><button type="button" class="bag" id="g-kars-temizle">Temizle</button></div>
+            <div class="grafik-kap" id="g-kars-grafik"><div class="ipucu"></div></div>
+            <div id="g-kars-tablo"></div>
+            <div class="am-arac" id="k-arac" data-k="k"><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="png">PNG</button><button type="button" data-indir="svg" title="Vektörel görsel; sunum ve yayın programlarında düzenlenebilir">SVG</button><button type="button" data-indir="csv">CSV</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
+          </section>
         </div>
         <div id="g-trend-kap" hidden><div class="grafik-kap" id="g-trend"><div class="ipucu"></div></div></div>
         <p class="not kaynak-satiri" id="g-kaynak"></p>
+        <details class="kunye-kutu" id="g-kunye"><summary><i class="fas fa-circle-info" aria-hidden="true"></i> Gösterge Künyesi: tanım, kaynak, kapsam ve güncellik</summary><div class="kunye-govde"></div></details>
       </div>
       <div class="bulgular" id="g-bulgular" aria-live="polite"></div>
     </div>
@@ -136,7 +147,7 @@
     </div>
     <div class="duzen">
       <div class="calisma">
-        <div class="am-arac" id="i-arac" data-k="i"><button type="button" class="am-ozel-ac" aria-expanded="false" aria-controls="i-ozel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h3M8 12h6"/><circle cx="10.5" cy="4" r="1.6"/><circle cx="6.5" cy="12" r="1.6"/></svg>Özelleştir</button><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="png">PNG</button><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button><button type="button" data-indir="baglanti" title="Seçili gösterge, düzey, yıl ve il adrese yazılır">Bağlantıyı Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
+        <div class="am-arac" id="i-arac" data-k="i"><button type="button" class="am-ozel-ac" aria-expanded="false" aria-controls="i-ozel"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h7M12 4h2M2 12h3M8 12h6"/><circle cx="10.5" cy="4" r="1.6"/><circle cx="6.5" cy="12" r="1.6"/></svg>Özelleştir</button><span class="am-indir"><span class="am-indir-lbl">İndir</span><button type="button" data-indir="png">PNG</button><button type="button" data-indir="svg" title="Vektörel görsel; sunum ve yayın programlarında düzenlenebilir">SVG</button><button type="button" data-indir="csv">CSV</button><button type="button" data-indir="txt">Bulgular</button><button type="button" data-indir="kopya">Bulguları Kopyala</button><button type="button" data-indir="baglanti" title="Seçili gösterge, düzey, yıl ve il adrese yazılır">Bağlantıyı Kopyala</button></span><span class="am-durum" role="status" aria-live="polite"></span></div>
         <div class="am-ozel" id="i-ozel" hidden>
           <label class="am-o-genis">Başlık<input id="i-o-baslik" type="text" autocomplete="off"></label>
           <label class="am-o-genis">Alt başlık<input id="i-o-alt" type="text" autocomplete="off"></label>
