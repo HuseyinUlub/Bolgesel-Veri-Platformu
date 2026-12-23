@@ -83,7 +83,7 @@ export function avrupaSahne(kok, V) {
   const ADIM = [
     { id: 'harita', baslik: 'Avrupa\'nın Düzey 2 bölgeleri', alt: 'Her nokta bir bölge · konum: bölgenin coğrafi merkezi',
       h: 'Aynı Noktalar, Farklı Sorular',
-      metin: () => `<p>Haritadaki ${B.length} noktanın her biri Avrupa'da bir Düzey 2 bölgesini temsil etmektedir; bunların <strong>${TR.length}</strong> tanesi Türkiye'dedir.</p>
+      metin: () => `<p>Haritadaki ${B.length} noktanın her biri Avrupa'da bir Düzey 2 bölgesini temsil etmektedir; bunların <strong>${TR.length}</strong> tanesi Türkiye'dedir. Her göstergede verisi bulunan bölge sayısı farklı olduğundan, sonraki adımlarda karşılaştırılan bölge sayısı grafiğin alt başlığında ayrıca belirtilmiştir.</p>
         <p>İlerleyen adımlarda noktalar haritadan ayrılarak göstergelere göre yeniden dizilecektir. Türkiye bölgeleri ile izlenen bölge bütün adımlarda aynı biçimde işaretli kalacaktır.</p>`,
       secili: (b) => `İzlenen bölge: <b>${esc(b.a)}</b>` },
     { id: 'gelir', baslik: 'Kişi başına GSYH (SGP), AB-27 = 100', alt: `${V.yil.gsyh} · ${gl.length} bölge`,
@@ -93,26 +93,26 @@ export function avrupaSahne(kok, V) {
       secili: (b) => (b.g == null ? '' : `<b>${esc(b.a)}</b>: ${nf(b.g)} · ${gl.length} bölge içinde ${sira(b, 'g')}. sıra`) },
     { id: 'ulke', baslik: 'Ülke içinde bölgeler arası gelir farkı', alt: `Kişi başına GSYH (SGP), AB-27 = 100 · ${V.yil.gsyh} · en az 3 bölgeli ülkeler`,
       h: 'Ülke İçindeki Farklılık',
-      metin: () => `<p>Noktalar ülkelerine göre satırlara ayrılmış; satırlar, en zengin bölgenin en yoksul bölgeye oranına göre büyükten küçüğe sıralanmıştır.</p>
+      metin: () => `<p>Noktalar ülkelerine göre satırlara ayrılmış; satırlar, kişi başı GSYH'si en yüksek bölgenin en düşük bölgeye oranına göre büyükten küçüğe sıralanmıştır.</p>
         <p>Türkiye'de en yüksek gelirli bölgenin geliri en düşük gelirli bölgenin <strong>${nf(trUlke.oran, 1)} katıdır</strong>. Bu oran ${ulkeler.length} ülke arasında ${ulkeler.indexOf(trUlke) + 1}. sıradadır.</p>
         <p>Türkiye'de bölgeler arası farkın 2000 yılından bu yana seyri, bu bölümün sonundaki <a href="#tr-esitsizlik">Türkiye İçinde Bölgesel Eşitsizlik</a> kısmında ele alınmaktadır.</p>`,
       secili: (b) => (b.g == null ? '' : `<b>${esc(b.a)}</b>: Türkiye içinde ${trG.indexOf(b) + 1}. sıra (${TR.length} bölge)`) },
-    { id: 'yakinsama', baslik: 'Başlangıç düzeyi ve 20 yıllık değişim', alt: 'Yatay: 2004 düzeyi · dikey: 2004 → 2024 değişim (puan) · AB-27 = 100',
+    { id: 'yakinsama', baslik: 'Başlangıç düzeyi ve 20 yıllık değişim', alt: `Yatay: 2004 düzeyi · dikey: 2004 → 2024 değişim (puan) · AB-27 = 100 · ${yak.length} bölge`,
       h: 'AB Ortalamasına Yakınsama',
       metin: () => `<p>2004 yılında geliri düşük olan bölgeler (solda) AB ortalamasına daha hızlı yaklaşmıştır. Türkiye bölgeleri bu yakınsamanın en belirgin örnekleri arasındadır.</p>
         <p>Türkiye bölgeleri 20 yılda AB ortalamasına göre ortalama <strong>${isr(mean(yakTr, (o) => o.d), 0)} puan</strong> yükselmiştir; Avrupa bölgelerinin ortalaması ${isr(mean(yakEu, (o) => o.d), 0)} puandır. En çok yükselen 20 bölgenin ${ilk20} tanesi Türkiye'dedir.</p>`,
       secili: (b) => (b.g4 == null ? '' : `<b>${esc(b.a)}</b>: ${nf(b.g4)} → ${nf(b.g)} (${isr(b.g - b.g4, 0)} puan)`) },
-    { id: 'yas', baslik: 'Gelir ve yaşlı bağımlılık oranı', alt: `Yatay: kişi başına GSYH, AB = 100 · dikey: 65+ / 15–64 (%) · 1 Ocak ${V.yil.yasli} (TÜİK'te ${V.yil.yasli - 1} yıl sonu)`,
+    { id: 'yas', baslik: 'Gelir ve yaşlı bağımlılık oranı', alt: `Yatay: kişi başına GSYH, AB = 100 · dikey: 65+ / 15–64 (%) · 1 Ocak ${V.yil.yasli} (TÜİK'te ${V.yil.yasli - 1} yıl sonu) · ${yas.length} bölge`,
       h: 'Genç Nüfus Yapısı',
       metin: () => `<p>Eurostat'ın 1 Ocak ${V.yil.yasli} nüfusuna göre yaşlı bağımlılık oranı AB-27'de <strong>%${nf(V.ab.yasli, 1)}</strong>, Türkiye'de %${nf(V.trUlke.yasli, 1)} düzeyindedir (TÜİK'in ${V.yil.yasli - 1} yılı değeri). Türkiye bölgeleri grafiğin alt kısmında ayrı bir küme oluşturmaktadır.</p>
         <p>Türkiye'de oranın en yüksek olduğu bölgeden (%${nf(yasTrMax, 1)}) daha genç nüfus yapısına sahip yalnızca ${yasEuAlt} Avrupa bölgesi bulunmaktadır. Gelir artışı ile nüfusun yaşlanması aynı dönemde yaşanmaktadır.</p>`,
       secili: (b) => (b.ya == null ? '' : `<b>${esc(b.a)}</b>: yaşlı bağımlılık oranı %${nf(b.ya, 1)}`) },
-    { id: 'nufus', baslik: 'Yaş yapısı ve nüfus değişimi', alt: 'Yatay: yaşlı bağımlılık oranı (%) · dikey: yıllık ortalama nüfus değişimi, 1 Ocak 2008 – 1 Ocak 2025 (%)',
+    { id: 'nufus', baslik: 'Yaş yapısı ve nüfus değişimi', alt: `Yatay: yaşlı bağımlılık oranı (%) · dikey: yıllık ortalama nüfus değişimi, 1 Ocak 2008 – 1 Ocak 2025 (%) · ${nuf.length} bölge`,
       h: 'Büyüyen ve Küçülen Bölgeler',
       metin: () => `<p>1 Ocak 2008 – 1 Ocak 2025 döneminde (TÜİK yıl sonu nüfusuyla 2007–2024) Avrupa'daki ${euN} bölgenin <strong>${azalanEu}</strong> tanesinde nüfus azalmıştır. Türkiye'de ise ${TR.length} bölgenin ${trNufArti} tanesinde nüfus artmıştır.</p>
         <p>Nüfusu yıllık ortalama %${nf(V.trUlke.nufus, 2)} artan Türkiye, AB-27'nin (%${nf(V.ab.nufus, 2)}) yaklaşık ${nf(V.trUlke.nufus / V.ab.nufus, 0)} katı hızla büyümektedir.</p>`,
       secili: (b) => (b.n == null ? '' : `<b>${esc(b.a)}</b>: yıllık %${isr(b.n, 2)}`) },
-    { id: 'kadin', baslik: 'Gelir ve kadın istihdam oranı', alt: 'Yatay: kişi başına GSYH, AB = 100 · dikey: 20–64 yaş kadın istihdam oranı (%) · çizgi: 2019 → 2024',
+    { id: 'kadin', baslik: 'Gelir ve kadın istihdam oranı', alt: `Yatay: kişi başına GSYH, AB = 100 · dikey: 20–64 yaş kadın istihdam oranı (%) · çizgi: 2019 → 2024 · ${kd.length} bölge`,
       h: 'Kadın İstihdamındaki Açık',
       metin: () => `<p>20–64 yaş grubundaki kadınların istihdam oranı 2024 yılında AB-27'de <strong>%${nf(V.ab.kadin[1], 1)}</strong>, Türkiye'de %${nf(V.trUlke.kadin[1], 1)} düzeyindedir. Avrupa'da oranın en düşük olduğu on bölgenin ${kd10} tanesi Türkiye'dedir.</p>
         <p>Türkiye'de oranın en yüksek olduğu ${esc(kisaAd(trKmax))} (%${nf(trKmax.k24, 1)}) dahi ${euK} Avrupa bölgesinin yalnızca ${euKalti} tanesini geride bırakmaktadır. Kısa çizgiler 2019'dan bu yana yaşanan artışı göstermektedir.</p>`,

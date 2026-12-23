@@ -108,3 +108,6 @@
   .ko-grafik .etiket{font-size:12px;fill:var(--metin);paint-order:stroke;stroke:#f9f9f3;stroke-width:3px}
   .ko-grafik .eksen-ad{font-family:var(--es-aralik);font-size:11px;fill:var(--ikincil)}
   @media (max-width:640px){.ko-tablo-duz{display:block;overflow-x:auto;font-size:13px}.ko-tablo-duz th,.ko-tablo-duz td{min-width:120px}}
+
+/* Sabit üst çubuğun altında kalmasın: bağlantıyla gelinen başlık görünür olsun */
+[id] { scroll-margin-top: 72px; }

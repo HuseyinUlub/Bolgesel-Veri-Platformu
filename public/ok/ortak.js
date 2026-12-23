@@ -67,7 +67,7 @@
     const il = new Map(g.features.map((f) => [f.id, f.properties.ad]));
     const d2iller = d3.group([...il.keys()].sort(), (k) => k.slice(0, 4));
     const d2 = new Map([...d2iller].map(([k, v]) => [k, `${k}, ${v.map((x) => il.get(x)).join(', ')}`]));
-    const d2kisa = new Map([...d2iller].map(([k, v]) => [k, v.length > 2 ? `${k} ${il.get(v[0])} vd.` : `${k} ${v.map((x) => il.get(x)).join('-')}`]));
+    const d2kisa = new Map([...d2iller].map(([k, v]) => [k, v.length > 2 ? k : `${k} ${v.map((x) => il.get(x)).join('-')}`]));
     return { il, d2, d2kisa, d2iller };
   };
   /** düzey: 'il' (TRxxx), 'd2' (TRxx), 'd1' (TRx) */

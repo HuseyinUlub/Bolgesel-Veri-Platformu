@@ -360,6 +360,10 @@ def main():
                       "deger": a["deger"][g], "yil": a["yil"], "gosterge": a["gosterge"], "kisi": a["kisi"]}
     for o in il_out:
         o["birinci"] = birinci[o["kod"]]
+        # ilin ilk beşte yer aldığı bütün aday göstergeler (karoya tıklanınca listelenir)
+        o["ilkBes"] = sorted(([a["kisa"], a["sira"][o["kod"]], a["yil"], YON_ADI[a["yon"]]] for a in adaylar
+                              if a["sira"].get(o["kod"], 99) <= 5 and a["kisa"] != birinci[o["kod"]]["kisa"]),
+                             key=lambda x: (x[1], x[0]))
     from collections import Counter
     print("sıra dağılımı:", sorted(Counter(b["sira"] for b in birinci.values()).items()))
 
@@ -459,11 +463,21 @@ def main():
                                              "WHERE e.level='region26' AND indicator=? AND time=? AND value IS NOT NULL",
                                              (gosterge, yil))}
     profil_d2 = []
+    profil_d2_disi = []
     for pr in profil:
-        d = son_d2(pr["gosterge"], pr["yil"])
+        d, y2 = son_d2(pr["gosterge"], pr["yil"]), pr["yil"]
+        if len(d) < 26:  # il yılında bölge değeri yoksa bölgenin en son tam yılı
+            yr = db.execute("SELECT v.time FROM values_long v JOIN entities e ON e.geo=v.geo WHERE e.level='region26' "
+                            "AND indicator=? AND value IS NOT NULL GROUP BY v.time HAVING COUNT(*)>=26 ORDER BY v.time DESC LIMIT 1",
+                            (pr["gosterge"],)).fetchone()
+            if yr:
+                y2 = yr[0]
+                d = son_d2(pr["gosterge"], y2)
         if len(d) < 26:
+            profil_d2_disi.append(pr["kisa"])
             continue
-        profil_d2.append({**pr, "deger": [d.get(g) for g in d2kod]})
+        r2 = db.execute("SELECT value FROM values_long WHERE geo='TR' AND indicator=? AND time=?", (pr["gosterge"], y2)).fetchone()
+        profil_d2.append({**pr, "yil": y2, "tr": r2[0] if r2 and y2 != pr["yil"] else pr["tr"], "deger": [d.get(g) for g in d2kod]})
     Z = []
     for pr in profil_d2:
         v = np.array([math.log(x) if pr["log"] else x for x in pr["deger"]], dtype=float)
@@ -474,7 +488,7 @@ def main():
     profil_d2_out = {
         "birimler": [{"kod": g, "ad": ad, "bolge": d2_bolge[g]} for g, ad in d2ler],
         "gostergeler": profil_d2, "benzer": benzer_d2,
-        "ilUst": [il_ust[g] for g in kodlar],
+        "ilUst": [il_ust[g] for g in kodlar], "disarida": profil_d2_disi,
     }
 
     # ---- Türkiye 100 kişi olsaydı: birim grafiği

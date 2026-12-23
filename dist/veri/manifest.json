@@ -204,7 +204,7 @@
     {
      "id": "milyon-kisi-basina-pct-patent-basvurusu-oecd",
      "ad": "Milyon Kişi Başına PCT Patent Başvurusu (OECD)",
-     "birim": "OECD",
+     "birim": "Başvuru (milyon kişide)",
      "ondalik": 2,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
@@ -231,8 +231,8 @@
     {
      "id": "pct-patent-basvurusu-oecd-toplam",
      "ad": "PCT Patent Başvurusu (OECD): Toplam",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Başvuru",
+     "ondalik": 1,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
      "kaynakTuru": "oecd-ozgun",
@@ -258,8 +258,8 @@
     {
      "id": "pct-patent-basvurusu-oecd-bilgi-ve-iletisim-teknolojileri",
      "ad": "PCT Patent Başvurusu (OECD): Bilgi ve İletişim Teknolojileri",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Başvuru",
+     "ondalik": 1,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
      "kaynakTuru": "oecd-ozgun",
@@ -285,8 +285,8 @@
     {
      "id": "pct-patent-basvurusu-oecd-biyoteknoloji",
      "ad": "PCT Patent Başvurusu (OECD): Biyoteknoloji",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Başvuru",
+     "ondalik": 1,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
      "kaynakTuru": "oecd-ozgun",
@@ -312,8 +312,8 @@
     {
      "id": "pct-patent-basvurusu-oecd-nanoteknoloji",
      "ad": "PCT Patent Başvurusu (OECD): Nanoteknoloji",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Başvuru",
+     "ondalik": 1,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
      "kaynakTuru": "oecd-ozgun",
@@ -339,8 +339,8 @@
     {
      "id": "pct-patent-basvurusu-oecd-tibbi-teknoloji",
      "ad": "PCT Patent Başvurusu (OECD): Tıbbi Teknoloji",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Başvuru",
+     "ondalik": 1,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
      "kaynakTuru": "oecd-ozgun",
@@ -366,8 +366,8 @@
     {
      "id": "pct-patent-basvurusu-oecd-ilac",
      "ad": "PCT Patent Başvurusu (OECD): İlaç",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Başvuru",
+     "ondalik": 1,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
      "kaynakTuru": "oecd-ozgun",
@@ -393,8 +393,8 @@
     {
      "id": "pct-patent-basvurusu-oecd-yapay-zeka",
      "ad": "PCT Patent Başvurusu (OECD): Yapay Zekâ",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Başvuru",
+     "ondalik": 1,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
      "kaynakTuru": "oecd-ozgun",
@@ -420,8 +420,8 @@
     {
      "id": "pct-patent-basvurusu-oecd-cevre-teknolojileri",
      "ad": "PCT Patent Başvurusu (OECD): Çevre Teknolojileri",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Başvuru",
+     "ondalik": 1,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
      "kaynakTuru": "oecd-ozgun",
@@ -485,7 +485,7 @@
     {
      "id": "kisi-basina-oda-sayisi-oecd",
      "ad": "Kişi Başına Oda Sayısı (OECD)",
-     "birim": "OECD",
+     "birim": null,
      "ondalik": 2,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
@@ -710,7 +710,7 @@
     {
      "id": "dogusta-beklenen-yasam-suresi",
      "ad": "Doğuşta Beklenen Yaşam Süresi (TÜİK)",
-     "birim": null,
+     "birim": "Yıl",
      "ondalik": 1,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -761,7 +761,7 @@
     {
      "id": "dogurganlik-hizi-cocuk-sayisi",
      "ad": "Doğurganlık Hızı (Çocuk Sayısı) (TÜİK)",
-     "birim": "Çocuk Sayısı",
+     "birim": "Çocuk",
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -1009,7 +1009,7 @@
     {
      "id": "kadinin-ortalama-ilk-evlenme-yasi",
      "ad": "Kadının Ortalama İlk Evlenme Yaşı (TÜİK)",
-     "birim": null,
+     "birim": "Yaş",
      "ondalik": 1,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -1050,7 +1050,7 @@
     {
      "id": "erkeklerde-dogusta-beklenen-yasam-suresi",
      "ad": "Erkeklerde Doğuşta Beklenen Yaşam Süresi (TÜİK)",
-     "birim": null,
+     "birim": "Yıl",
      "ondalik": 1,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -1069,7 +1069,7 @@
     {
      "id": "kadinlarda-dogusta-beklenen-yasam-suresi",
      "ad": "Kadınlarda Doğuşta Beklenen Yaşam Süresi (TÜİK)",
-     "birim": null,
+     "birim": "Yıl",
      "ondalik": 1,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -2495,6 +2495,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl değerleri, ithalatı yapan firmanın kayıtlı olduğu ile göre derlenir. İl bilgisi bulunmayan ya da il düzeyinde yayımlanmayan kayıtlar Türkiye toplamına dahil olup illere dağıtılmadığından, illerin toplamı Türkiye toplamından düşüktür. 2024 yılında fark Türkiye toplamının yaklaşık %10'u düzeyindedir.",
      "yillar": [
       2013,
       2014,
@@ -2906,6 +2907,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl değerleri, ithalatı yapan firmanın kayıtlı olduğu ile göre derlenir. İl bilgisi bulunmayan ya da il düzeyinde yayımlanmayan kayıtlar Türkiye toplamına dahil olup illere dağıtılmadığından, illerin toplamı Türkiye toplamından düşüktür. Enerji ürünlerini (ham petrol, doğal gaz, kömür) kapsayan bu sektörde illere dağıtılmayan pay çok yüksektir (2024 yılında Türkiye toplamının yaklaşık %80'i); il değerleri bu nedenle sektörün il düzeyindeki büyüklüğünü yansıtmaz.",
      "yillar": [
       2013,
       2014,
@@ -8708,6 +8710,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl düzeyinde net okullaşma oranı %100'ü aşabilir: öğrenciler öğrenim gördükleri ilde, nüfus ise yerleşim yeri adresinin bulunduğu ilde sayılır. Yatılı okul ve pansiyonların yoğun olduğu illerde başka illerden gelen öğrenciler oranı yükseltir.",
      "yillar": [
       2012,
       2013,
@@ -8737,6 +8740,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl düzeyinde net okullaşma oranı %100'ü aşabilir: öğrenciler öğrenim gördükleri ilde, nüfus ise yerleşim yeri adresinin bulunduğu ilde sayılır. Yatılı okul ve pansiyonların yoğun olduğu illerde başka illerden gelen öğrenciler oranı yükseltir.",
      "yillar": [
       2012,
       2013,
@@ -8766,6 +8770,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl düzeyinde net okullaşma oranı %100'ü aşabilir: öğrenciler öğrenim gördükleri ilde, nüfus ise yerleşim yeri adresinin bulunduğu ilde sayılır. Yatılı okul ve pansiyonların yoğun olduğu illerde başka illerden gelen öğrenciler oranı yükseltir.",
      "yillar": [
       2012,
       2013,
@@ -8795,6 +8800,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl düzeyinde net okullaşma oranı %100'ü aşabilir: öğrenciler öğrenim gördükleri ilde, nüfus ise yerleşim yeri adresinin bulunduğu ilde sayılır. Yatılı okul ve pansiyonların yoğun olduğu illerde başka illerden gelen öğrenciler oranı yükseltir.",
      "yillar": [
       2012,
       2013,
@@ -8824,7 +8830,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
-     "not": "Yıllar öğretim yılının başladığı yıldır (2024 = 2024/25). 2024/25'teki düşüş, 2012'de okula başlama yaşının değişmesinden kaynaklanır: o yıl ilkokula başlayan 2007 doğumlular ortaöğretimi 2023/24'te bitirdi; 2024/25'te 17 yaşında olup okulda değiller, ancak 14–17 yaş paydasında sayılırlar (MEB, Millî Eğitim İstatistikleri 2024/25).",
+     "not": "Yıllar öğretim yılının başladığı yıldır (2024 = 2024/25). 2024/25'teki düşüş, 2012'de okula başlama yaşının değişmesinden kaynaklanır: o yıl ilkokula başlayan 2007 doğumlular ortaöğretimi 2023/24'te bitirdi; 2024/25'te 17 yaşında olup okulda değiller, ancak 14–17 yaş paydasında sayılırlar (MEB, Millî Eğitim İstatistikleri 2024/25). İl düzeyinde net okullaşma oranı %100'ü aşabilir: öğrenciler öğrenim gördükleri ilde, nüfus ise yerleşim yeri adresinin bulunduğu ilde sayılır. Yatılı okul ve pansiyonların yoğun olduğu illerde başka illerden gelen öğrenciler oranı yükseltir.",
      "yillar": [
       2007,
       2008,
@@ -8859,6 +8865,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl düzeyinde net okullaşma oranı %100'ü aşabilir: öğrenciler öğrenim gördükleri ilde, nüfus ise yerleşim yeri adresinin bulunduğu ilde sayılır. Yatılı okul ve pansiyonların yoğun olduğu illerde başka illerden gelen öğrenciler oranı yükseltir.",
      "yillar": [
       2007,
       2008,
@@ -9300,6 +9307,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl düzeyinde net okullaşma oranı %100'ü aşabilir: öğrenciler öğrenim gördükleri ilde, nüfus ise yerleşim yeri adresinin bulunduğu ilde sayılır. Yatılı okul ve pansiyonların yoğun olduğu illerde başka illerden gelen öğrenciler oranı yükseltir.",
      "yillar": [
       2012,
       2013,
@@ -9416,6 +9424,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl düzeyinde net okullaşma oranı %100'ü aşabilir: öğrenciler öğrenim gördükleri ilde, nüfus ise yerleşim yeri adresinin bulunduğu ilde sayılır. Yatılı okul ve pansiyonların yoğun olduğu illerde başka illerden gelen öğrenciler oranı yükseltir.",
      "yillar": [
       2012,
       2013,
@@ -9543,6 +9552,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "İl düzeyinde net okullaşma oranı %100'ü aşabilir: öğrenciler öğrenim gördükleri ilde, nüfus ise yerleşim yeri adresinin bulunduğu ilde sayılır. Yatılı okul ve pansiyonların yoğun olduğu illerde başka illerden gelen öğrenciler oranı yükseltir.",
      "yillar": [
       2007,
       2008,
@@ -13838,7 +13848,7 @@
     {
      "id": "kent-nufusu-oecd",
      "ad": "Kent Nüfusu (OECD)",
-     "birim": "OECD",
+     "birim": null,
      "ondalik": 0,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
@@ -14946,8 +14956,8 @@
     {
      "id": "halk-kutuphanelerinden-bin-kisi-basina-yararlanma-sayisi",
      "ad": "Halk Kütüphanelerinden Bin Kişi Başına Yararlanma Sayısı (TÜİK)",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Kişi (bin kişide)",
+     "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
      "yillar": [
@@ -14981,7 +14991,7 @@
     {
      "id": "halk-kutuphanelerinde-kitap-sayisi",
      "ad": "Halk Kütüphanelerinde Kitap Sayısı (TÜİK)",
-     "birim": null,
+     "birim": "Adet",
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -15028,7 +15038,7 @@
     {
      "id": "halk-kutuphanelerinde-odunc-verilen-materyal-sayisi",
      "ad": "Halk Kütüphanelerinde Ödünç Verilen Materyal Sayısı (TÜİK)",
-     "birim": null,
+     "birim": "Adet",
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -15672,7 +15682,7 @@
     {
      "id": "toplam-nufus",
      "ad": "Toplam Nüfus (TÜİK)",
-     "birim": null,
+     "birim": "Kişi",
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -15708,7 +15718,7 @@
     {
      "id": "nufus-yogunlugu",
      "ad": "Nüfus Yoğunluğu (TÜİK)",
-     "birim": null,
+     "birim": "Kişi/km²",
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -15778,7 +15788,7 @@
     {
      "id": "ortalama-hanehalki-buyuklugu",
      "ad": "Ortalama Hanehalkı Büyüklüğü (TÜİK)",
-     "birim": null,
+     "birim": "Kişi",
      "ondalik": 1,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -15813,7 +15823,7 @@
     {
      "id": "ortanca-yas",
      "ad": "Ortanca Yaş (TÜİK)",
-     "birim": null,
+     "birim": "Yaş",
      "ondalik": 1,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -16038,7 +16048,7 @@
     {
      "id": "toplam-hanehalki-sayisi",
      "ad": "Toplam Hanehalkı Sayısı (TÜİK)",
-     "birim": null,
+     "birim": "Hanehalkı",
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -18930,7 +18940,7 @@
     {
      "id": "yuz-bin-kisi-basina-hastane-yatak-sayisi",
      "ad": "Yüz Bin Kişi Başına Hastane Yatak Sayısı (TÜİK)",
-     "birim": null,
+     "birim": "Yatak (yüz bin kişide)",
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -18964,7 +18974,7 @@
     {
      "id": "bin-kisi-basina-dusen-toplam-hekim-sayisi",
      "ad": "Bin Kişi Başına Düşen Toplam Hekim Sayısı (TÜİK)",
-     "birim": null,
+     "birim": "Hekim (bin kişide)",
      "ondalik": 1,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -19022,7 +19032,7 @@
     {
      "id": "aile-hekimligine-birimi-basina-dusen-nufus",
      "ad": "Aile Hekimliğine Birimi Başına Düşen Nüfus (Sağlık Bakanlığı)",
-     "birim": null,
+     "birim": "Kişi",
      "ondalik": 0,
      "kaynak": "Sağlık Bakanlığı",
      "kaynakKisa": "Sağlık Bakanlığı",
@@ -19800,8 +19810,8 @@
     {
      "id": "bin-kisiye-dusen-hemsire-sayisi",
      "ad": "Bin Kişiye Düşen Hemşire Sayısı (TÜİK)",
-     "birim": null,
-     "ondalik": 2,
+     "birim": "Hemşire (bin kişide)",
+     "ondalik": 1,
      "kaynak": "Türkiye İstatistik Kurumu verileri baz alınarak hesaplanmıştır.",
      "kaynakKisa": "TÜİK",
      "kaynakTuru": "platform",
@@ -19968,7 +19978,7 @@
     {
      "id": "sege-endeks-degeri",
      "ad": "SEGE Endeks Değeri (DPT, Sanayi ve Teknoloji Bakanlığı)",
-     "birim": null,
+     "birim": "Endeks",
      "ondalik": 2,
      "kaynak": "Sanayi ve Teknoloji Bakanlığı (2022), İlçelerin Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırması SEGE-2022",
      "kaynakKisa": "DPT, Sanayi ve Teknoloji Bakanlığı",
@@ -38783,7 +38793,7 @@
     {
      "id": "ska-16-baris-adalet-ve-guclu-kurumlar-16-2-2-b-insan-ticareti-magdurlarinin-sayi-6",
      "ad": "SKA 16 Barış, Adalet ve Güçlü Kurumlar: 16.2.2.b İnsan ticareti mağdurlarının sayısı (Erkek) (TÜİK)",
-     "birim": "Erkek",
+     "birim": null,
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -38807,7 +38817,7 @@
     {
      "id": "ska-16-baris-adalet-ve-guclu-kurumlar-16-2-2-b-insan-ticareti-magdurlarinin-sayi-7",
      "ad": "SKA 16 Barış, Adalet ve Güçlü Kurumlar: 16.2.2.b İnsan ticareti mağdurlarının sayısı (Kadın) (TÜİK)",
-     "birim": "Kadın",
+     "birim": null,
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -39603,7 +39613,7 @@
     {
      "id": "ska-16-baris-adalet-ve-guclu-kurumlar-16-7-1-b-kamu-hizmetleri-genclerin-temsili-2",
      "ad": "SKA 16 Barış, Adalet ve Güçlü Kurumlar: 16.7.1.b Kamu hizmetleri (Gençlerin temsiliyet durumu) (Erkek) (TÜİK)",
-     "birim": "Erkek",
+     "birim": null,
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -39631,7 +39641,7 @@
     {
      "id": "ska-16-baris-adalet-ve-guclu-kurumlar-16-7-1-b-kamu-hizmetleri-genclerin-temsili-3",
      "ad": "SKA 16 Barış, Adalet ve Güçlü Kurumlar: 16.7.1.b Kamu hizmetleri (Gençlerin temsiliyet durumu) (Kadın) (TÜİK)",
-     "birim": "Kadın",
+     "birim": null,
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -51660,6 +51670,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "Gezginci arıcılık yaygın olduğundan bir ilin arıcılarının başka illerde yaptığı üretimin hangi ile kaydedildiği il değerlerini etkiler; il tarım müdürlükleri ve sektör kuruluşlarının açıkladığı rakamlar TÜİK değerinden farklı olabilir.",
      "yillar": [
       1995,
       1996,
@@ -54240,6 +54251,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "Belediye belgeli konaklama istatistikleri 2022 yılı Ekim ayına kadar derlenmiştir. Mevzuat değişikliğiyle bu tarihten sonra yalnızca turizm işletme belgeli tesislere ilişkin istatistikler yayımlanmaktadır; seri bu nedenle 2022'de sona erer.",
      "yillar": [
       2002,
       2003,
@@ -54277,6 +54289,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "Belediye belgeli konaklama istatistikleri 2022 yılı Ekim ayına kadar derlenmiştir. Mevzuat değişikliğiyle bu tarihten sonra yalnızca turizm işletme belgeli tesislere ilişkin istatistikler yayımlanmaktadır; seri bu nedenle 2022'de sona erer.",
      "yillar": [
       2002,
       2003,
@@ -54314,6 +54327,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "Belediye belgeli konaklama istatistikleri 2022 yılı Ekim ayına kadar derlenmiştir. Mevzuat değişikliğiyle bu tarihten sonra yalnızca turizm işletme belgeli tesislere ilişkin istatistikler yayımlanmaktadır; seri bu nedenle 2022'de sona erer.",
      "yillar": [
       2002,
       2003,
@@ -54351,6 +54365,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "Belediye belgeli konaklama istatistikleri 2022 yılı Ekim ayına kadar derlenmiştir. Mevzuat değişikliğiyle bu tarihten sonra yalnızca turizm işletme belgeli tesislere ilişkin istatistikler yayımlanmaktadır; seri bu nedenle 2022'de sona erer.",
      "yillar": [
       2002,
       2003,
@@ -54388,6 +54403,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "Belediye belgeli konaklama istatistikleri 2022 yılı Ekim ayına kadar derlenmiştir. Mevzuat değişikliğiyle bu tarihten sonra yalnızca turizm işletme belgeli tesislere ilişkin istatistikler yayımlanmaktadır; seri bu nedenle 2022'de sona erer.",
      "yillar": [
       2002,
       2003,
@@ -54425,6 +54441,7 @@
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "Belediye belgeli konaklama istatistikleri 2022 yılı Ekim ayına kadar derlenmiştir. Mevzuat değişikliğiyle bu tarihten sonra yalnızca turizm işletme belgeli tesislere ilişkin istatistikler yayımlanmaktadır; seri bu nedenle 2022'de sona erer.",
      "yillar": [
       2002,
       2003,
@@ -54494,6 +54511,7 @@
      "ondalik": 0,
      "kaynak": "Kültür ve Turizm Bakanlığı verileri baz alınarak hesaplanmıştır.",
      "kaynakKisa": "Kültür ve Turizm Bakanlığı",
+     "not": "Belediye belgeli konaklama istatistikleri 2022 yılı Ekim ayına kadar derlenmiştir. Mevzuat değişikliğiyle bu tarihten sonra yalnızca turizm işletme belgeli tesislere ilişkin istatistikler yayımlanmaktadır; seri bu nedenle 2022'de sona erer.",
      "kaynakTuru": "platform",
      "yillar": [
       2010,
@@ -55634,7 +55652,7 @@
     {
      "id": "bin-kisi-basina-otomobil-sayisi",
      "ad": "Bin Kişi Başına Otomobil Sayısı (TÜİK)",
-     "birim": null,
+     "birim": "Otomobil (bin kişide)",
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
@@ -56583,7 +56601,7 @@
     {
      "id": "elektrikli-tasit-sayisi-oecd",
      "ad": "Elektrikli Taşıt Sayısı (OECD)",
-     "birim": "OECD",
+     "birim": null,
      "ondalik": 0,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
@@ -56611,7 +56629,7 @@
     {
      "id": "hibrit-tasit-sayisi-oecd",
      "ad": "Hibrit Taşıt Sayısı (OECD)",
-     "birim": "OECD",
+     "birim": null,
      "ondalik": 0,
      "kaynak": "OECD Regional, Metropolitan and Local Statistics",
      "kaynakKisa": "OECD",
@@ -57272,6 +57290,7 @@
      "ondalik": 2,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",
+     "not": "Oran, TÜİK Belediye Atık Su İstatistikleri kapsamında belediyelerin bildirdiği hizmet verilen nüfusa dayanır. Büyükşehirlerde %100 değeri, şebekenin bütün yerleşimleri aynı nitelikte kapsadığı anlamına gelmeyebilir; ilçe ve mahalle düzeyindeki farklar bu göstergede görünmez.",
      "yillar": [
       1998,
       2001,
@@ -58279,7 +58298,7 @@
     {
      "id": "konut-satis-sayilari-toplam",
      "ad": "Konut Satış Sayıları (Toplam) (TÜİK)",
-     "birim": "Toplam",
+     "birim": null,
      "ondalik": 0,
      "kaynak": "Türkiye İstatistik Kurumu",
      "kaynakKisa": "TÜİK",

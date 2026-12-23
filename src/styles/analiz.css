@@ -166,3 +166,5 @@
 .analiz .am-o-not:empty { display: none; }
 .analiz .am-o-alt .bag { margin-left: auto; }
 @media (max-width: 560px) { .analiz .am-indir { margin-left: 0; } .analiz .am-durum { text-align: left; } }
+
+.otomatik-not { font-size: 12.5px; color: var(--soluk, #8c8c8c); margin: 10px 0 0; line-height: 1.45; }

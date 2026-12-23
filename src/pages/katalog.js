@@ -201,7 +201,7 @@ function ciz() {
         <summary><i class="fas ${KATEGORI_IKON[k.ad] ?? 'fa-table'}" aria-hidden="true"></i><span class="kat-ad">${esc(k.ad)}</span>
           <span class="kat-n">${sayi(sonListe.get(k.ad).length, 0)}${sonListe.get(k.ad).length !== k.gostergeler.length ? ` / ${sayi(k.gostergeler.length, 0)}` : ''}</span>
           <span class="kat-kaynak">${kaynakOzeti(sonListe.get(k.ad))}</span></summary>
-        <div class="kat-icerik"></div>
+        <div class="kat-icerik"><p class="kat-yukleniyor">Göstergeler yükleniyor…</p></div>
       </details>`).join('')}
     </section>`;
   }).join('');
@@ -277,6 +277,7 @@ function satir(d, grup, parcalar) {
         ${href ? (gez.gezgin === 'tr'
           ? `<a href="${href}" title="Veri Gezgini'nde Türkiye zaman serisi olarak aç"><i class="fas fa-chart-line" aria-hidden="true"></i> Grafikte aç</a>`
           : `<a href="${href}" title="Veri Gezgini'nde haritada aç"><i class="fas fa-map-location-dot" aria-hidden="true"></i> Haritada aç</a>`) : ''}
+        ${g.duzeyler.includes('district') ? `<a href="harita.html?${new URLSearchParams({ duzey: 'ilce', kategori: d.k.ad, gosterge: g.id })}" title="İlçe düzeyinde haritada aç"><i class="fas fa-map" aria-hidden="true"></i> İlçe haritası</a>` : ''}
         <button type="button" data-csv="${esc(g.id)}" title="Bütün yıl ve bölgeleri CSV olarak indir"><i class="fas fa-download" aria-hidden="true"></i> CSV</button>
       </span>
     </div>

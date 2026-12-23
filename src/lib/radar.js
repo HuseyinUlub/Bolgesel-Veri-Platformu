@@ -11,6 +11,7 @@
  * Dil yönsüzdür: "daha yüksek / daha düşük" (bir göstergede yüksek değerin iyi mi kötü mü olduğu söylenmez).
  */
 import { sayi, kisa, esc } from './format.js';
+import { AJANSLAR, DUZEY1 } from './ajanslar.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const RENK = { secili: '#c24a28', komsu: '#b9b6ad', tr: '#2f2f2f', ikinci: '#2e6e9e' };
@@ -64,6 +65,7 @@ export function bolgeRadari({ ad, onKapat, onSec }) {
   let sonAcilis = null;
   const kapat = () => {
     el.hidden = true;
+    document.body.classList.remove('radar-acik');
     api.acikMi = false;
     api.kod = null;
     onKapat?.();
@@ -89,6 +91,7 @@ export function bolgeRadari({ ad, onKapat, onSec }) {
     api.kod = o.kod;
     api.duzey = o.duzey;
     el.hidden = false;
+    document.body.classList.add('radar-acik');
     sonAcilis = o;
     o.grup = api.grup;
     govde.innerHTML = icerik(o, ad);
@@ -113,6 +116,8 @@ function icerik(o, ad) {
   o.trKarsilastir = trKarsilastir;
   const bas = `
     <h2 class="radar-ad">${esc(ad(kod))}</h2>
+    ${duzey === 'duzey2' && AJANSLAR[kod] ? `<p class="radar-gosterge">${esc(kod)} · ${esc(AJANSLAR[kod][0])}</p>` : ''}
+    ${duzey === 'duzey1' && DUZEY1[kod] ? `<p class="radar-gosterge">${esc(kod)} · ${esc(DUZEY1[kod])} Bölgesi</p>` : ''}
     <p class="radar-gosterge">${esc(g.ad)} · ${esc(String(yil))}</p>`;
   if (!satir) {
     return `${bas}<p class="radar-yok">Bu ${tur} için ${esc(String(yil))} yılında veri yok.</p>`;

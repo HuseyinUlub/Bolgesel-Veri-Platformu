@@ -41,7 +41,7 @@ export function esitsizlikIskeleti() {
         GSYH'sinden hesaplanır; bütün iller aynı gelir düzeyinde olsaydı sıfır olurdu. Endeks, 12 Düzey 1 bölgesi arasındaki fark ve bölgelerin
         kendi illeri arasındaki fark olarak iki bileşene ayrılır; bileşenlerin toplamı il düzeyi endekse eşittir. Yüzde yirmilik dilimler,
         iller kişi başı GSYH'ye göre sıralanıp nüfusun yüzde yirmisine ulaşılana kadar birleştirilerek oluşturulur (nüfus eşdeğeri).
-        Kutuplaşma, en zengin dilimin kişi başı gelirinin en yoksul dilimin gelirine oranıdır.</p>
+        Kutuplaşma, kişi başı GSYH'si en yüksek dilimin kişi başı GSYH'sinin en düşük dilimdekine oranıdır. GSYH üretimin yerini ölçer; hanehalkı gelirini göstermez.</p>
       <p><b>Kaynak:</b> TÜİK; Hesaplama: Platform. Ayrıntılı açıklama için <a href="ok-olcme.html#theil">Kalkınma Okuryazarlığı: Theil Endeksi</a>.</p>
     </div></details>`;
 }
@@ -79,8 +79,8 @@ export function esitsizlikSahne(kok, E) {
     { g: 'theil', metin: `<p>${y1} yılında endeks <strong>${sayi(v1, 3)}</strong> düzeyine indi. Bu, ${y0} yılına göre ${cip(RENK.ust, `yaklaşık %${sayi(azalis, 0)} azalma`)} anlamına geliyor.</p>` },
     { g: 'theil', metin: `<p>Eşitsizliğin ${cip(RENK.arasi, `%${sayi(pay, 0)}`)} kadarı Düzey 1 bölgeleri arasındaki farktan, ${cip(RENK.ici, `%${sayi(100 - pay, 0)}`, true)} kadarı ise bölgelerin kendi illeri arasındaki farktan kaynaklanıyor.</p>
         <p class="es-kucuk">Gelir farkı öncelikle batı–doğu ayrımı gibi büyük bölgeler arasında ortaya çıkıyor.</p>` },
-    { g: 'dilim', metin: `<p>Nüfusun en zengin yüzde yirmisini barındıran illerde kişi başı gelir, ${UST.at(-1)[0]} yılında ${cip(RENK.ust, `Türkiye ortalamasının ${sayi(UST.at(-1)[1], 2)} katı`)} düzeyinde.</p>` },
-    { g: 'dilim', metin: `<p>En yoksul yüzde yirmide ise oran ${cip(RENK.alt, sayi(ALT.at(-1)[1], 2))}. İki dilim arasındaki fark ${ky[0]} yılında <strong>${sayi(K[ky[0]], 1)} kat</strong> iken ${ky.at(-1)} yılında <strong>${sayi(K[ky.at(-1)], 1)} kat</strong> düzeyine geriledi.</p>
+    { g: 'dilim', metin: `<p>Kişi başı GSYH'si en yüksek olan ve birlikte Türkiye nüfusunun yüzde yirmisini oluşturan illerde kişi başı GSYH, ${UST.at(-1)[0]} yılında ${cip(RENK.ust, `Türkiye ortalamasının ${sayi(UST.at(-1)[1], 2)} katıdır`)}.</p>` },
+    { g: 'dilim', metin: `<p>Kişi başı GSYH'si en düşük yüzde yirmilik dilimde ise oran ${cip(RENK.alt, sayi(ALT.at(-1)[1], 2))}. İki dilim arasındaki fark ${ky[0]} yılında <strong>${sayi(K[ky[0]], 1)} kat</strong> iken ${ky.at(-1)} yılında <strong>${sayi(K[ky.at(-1)], 1)} kat</strong> düzeyine geriledi.</p>
         <p class="es-kucuk">Yakınsama esas olarak alt dilimdeki illerin Türkiye ortalamasına yaklaşmasından kaynaklanıyor.</p>` },
     { g: 'harita', metin: `<p>Yine de ${hy} yılında 81 ilin yalnızca <strong>${ustSay}</strong> tanesinde kişi başı GSYH ${cip(IKI_YON[3], 'Türkiye ortalamasının üzerinde')}; <strong>${yarimSay}</strong> ilde ise ${cip(IKI_YON[0], 'ortalamanın yarısının altında')}.</p>` },
   ];

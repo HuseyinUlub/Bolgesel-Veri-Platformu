@@ -210,8 +210,8 @@
     <div class="ko-metin"><h3>Neden Önemli?</h3><p>Göç, bölgelerin cazibesinin ve fırsat eşitsizliğinin en açık
       göstergelerinden biridir. Sürekli göç veren iller genç ve eğitimli nüfusunu kaybeder; göç alan illerde ise konut,
       altyapı ve kamu hizmeti ihtiyacı hızla artar.</p></div>
-    <div class="ko-hata"><b class="baslik">Sık Yapılan Hata</b><p>Tek yılın net göç hızına dayanarak eğilim belirlemek. Afetler,
-      atamalar, üniversite yerleşmeleri ve seçim dönemlerinde adres değişiklikleri tek yıllık değerleri belirgin biçimde etkileyebilir.</p></div>
+    <div class="ko-hata"><b class="baslik">Sık Yapılan Hata</b><p>Tek yılın net göç hızına dayanarak eğilim belirlemek. Afetler gibi
+      olağanüstü şokların yanı sıra yükseköğretim yerleştirme takvimi, seçim dönemlerindeki adres güncellemeleri ve özellikle küçük yerleşim birimlerinde belirginleşen kamu atamaları gibi dönemsel veya idari hareketlilikler, tek yıllık değerlerde yapısal olmayan sapmalara yol açabilir.</p></div>
     <details class="ko-uzman"><summary>Uzman notu</summary><div class="ic">
       <p>İç göç istatistikleri ADNKS'deki adres değişikliklerinden üretilir; kayıtlı ikamet adresini yansıtır. Mevsimlik
         tarım işçileri, öğrenciler ve geçici çalışanların fiili yaşam yeri kayıtlı adreslerinden farklı olabilir.</p>
@@ -284,7 +284,7 @@
   <article class="ko-yazi" id="yoksulluk">
     <p class="ust">Temel Kavramlar · 12</p>
     <h2>Göreli Yoksulluk ve Medyan Gelir</h2>
-    <div class="ko-kisaca"><b class="baslik">Kısaca</b><p>Göreli yoksulluk, kişinin gelirini toplumun tipik gelirine göre ölçer.
+    <div class="ko-kisaca"><b class="baslik">Kısaca</b><p>Göreli yoksulluk, kişinin gelirini toplumun ortanca (medyan) gelirine göre ölçer.
       TÜİK'in bölgesel yoksulluk göstergelerinde, eşdeğer hanehalkı kullanılabilir geliri medyan gelirin %60'ının altında kalanlar
       yoksul kabul edilir.</p></div>
     <div class="ko-sekil"><p class="ko-cumle" id="yo-cumle"></p>
@@ -450,7 +450,7 @@ function yigin(svgSel, satirlar, anahtarlar, renkler, { W = 760, sat = 18, l = 1
     document.getElementById('yk-a').textContent = `Yatay eksen ${b} yılındaki kişi başı GSYH endeksi (Türkiye=100, logaritmik), dikey eksen ${e} yılına kadar endeksteki değişim (puan)`;
     const h = OK.nokta('#yk-grafik', v, { W: 760, H: 380, logX: true, xAd: `Kişi başı GSYH endeksi, ${b}`, yAd: 'Endeksteki değişim (puan)', xBicim: (t) => nf(t), yBicim: (t) => nf(t), egilim: true, etiket: 7, refY: 0, refX: 100 });
     const yuk = v.filter((d) => d.x < 100 && d.y > 0).length, gerAlt = v.filter((d) => d.x < 100).length;
-    yaz('yk-cumle', `${b} yılında Türkiye ortalamasının altında olan <strong>${gerAlt}</strong> ilin <strong>${yuk}</strong> tanesi ${e} yılına kadar Türkiye ortalamasına yaklaşmıştır. Eğilim çizgisinin ${h.reg.b < 0 ? 'aşağı yönlü olması göreli yakınsamaya' : 'yukarı yönlü olması ıraksamaya'} işaret etmektedir.`);
+    yaz('yk-cumle', `${b} yılında kişi başı GSYH'si Türkiye ortalamasının altında olan <strong>${gerAlt}</strong> ilin <strong>${yuk}</strong> tanesinde, ${e} yılına kadar Türkiye ortalamasına göre göreli düzey yükselmiştir. Eğilim çizgisinin ${h.reg.b < 0 ? 'aşağı yönlü olması göreli yakınsamaya' : 'yukarı yönlü olması ıraksamaya'} işaret etmektedir.`);
   });
   /* 11 yığılma */
   guvenli('yigilma', () => {

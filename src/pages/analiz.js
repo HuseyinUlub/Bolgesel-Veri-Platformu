@@ -199,7 +199,7 @@ function baslat({ V, M }) {
   const BULUNMA = { il: 'ilindedir', duzey2: 'bölgesindedir', duzey1: 'bölgesindedir', fua: 'kentindedir' };
   const KUR = new Map(GA.map((g) => [g.id, g]));
   const USTLER = ustBasliklar(M);
-  const tumGostergeSayisi = M.kategoriler.reduce((t, k) => t + k.gostergeler.length, 0);
+  const tumGostergeSayisi = M.kategoriler.reduce((t, k) => t + k.gostergeler.filter((g) => g.duzeyler.some((d) => d !== 'district')).length, 0);
 
   function tanim(id) {
     const m = M.gostergeById.get(id);
@@ -269,7 +269,7 @@ function baslat({ V, M }) {
   // bütün göstergeler: TÜİK tema başlıkları → alt başlık (kategori) → konu; arama bütün temalarda
   const TEMALAR = USTLER.map((u) => ({ id: u.id, ad: u.ad }));
   const gSecici = gostergeSecici(gSec, {
-    ogeler: seciciOgeleri(USTLER, { isaret: (g) => KUR.has(g.id) }), temalar: TEMALAR, deger: gs.id,
+    ogeler: seciciOgeleri(USTLER, { isaret: (g) => KUR.has(g.id), suzgec: (g) => g.duzeyler.some((d) => d !== 'district') }), temalar: TEMALAR, deger: gs.id,
     etiket: 'Gösterge seçin', onSec: (id) => { if (id !== gs.id) gostergeSec(id); },
   });
   function gostergeSec(id) { gs.id = id; gs.yil = null; gs.taban = null; gs.secili = null; radar.kapat(); gCiz(); }
@@ -500,6 +500,7 @@ function baslat({ V, M }) {
     document.getElementById('g-lejant').innerHTML = lejant;
     basliklariYaz('g', `${gs.id}|${dz}|${gs.mod}`, baslik, alt);
     gOzelGuncelle(gs.mod === 'degisim' ? '' : DO.uyari);
+    bul.push('<p class="otomatik-not">Bulgular platform verisinden otomatik olarak hesaplanmaktadır; ilişkiler nedensellik göstermez. Ana sayfadaki eşitsizlik değerlendirmesi kişi başı GSYH ile Theil endeksine dayanır; buradaki Gini katsayısı seçilen göstergenin iller arası dağılımından hesaplandığı için iki sonuç doğrudan karşılaştırılamaz.</p>');
     document.getElementById('g-bulgular').innerHTML = bul.join('');
     // haritanın altı: il düzeyinde bölgelere göre dağılım ya da sıralama; diğer düzeylerde sıralama
     const altDugme = document.querySelector('#g-alt-gorunum [data-k="bolge"]');
@@ -844,6 +845,7 @@ function baslat({ V, M }) {
     const gucK = (r) => { const v = Math.abs(r); return v >= 0.7 ? 'güçlü' : v >= 0.4 ? 'orta' : 'zayıf'; };
     bul.push(`<div class="kart"><h3>${esc(gy.ad)} ile birlikte en çok değişen göstergeler</h3><p class="not">${D.Cogul}in iki göstergedeki sıralamalarının benzerliğine göre · aynı içeriği tekrar eden göstergeler listelenmez · seçilen gösterge yatay eksene alınır</p>
       <div class="iliskiler">${liste.length ? liste.map((o) => `<button type="button" data-x="${o.g.k}"><span>${esc(o.g.ad)}</span><span class="cubuk${o.r < 0 ? ' eksi' : ''}" style="width:${Math.abs(o.r) * 54}px"></span><span class="r">${gucK(o.r)}, ${o.r > 0 ? 'aynı' : 'ters'}</span></button>`).join('') : '<p class="not">Anlamlı düzeyde birlikte değişen gösterge bulunamamıştır.</p>'}</div></div>`);
+    bul.push('<p class="otomatik-not">Bulgular platform verisinden otomatik olarak hesaplanmaktadır; ilişkiler nedensellik göstermez.</p>');
     document.getElementById('i-bulgular').innerHTML = bul.join('');
   }
   document.getElementById('i-bulgular').addEventListener('click', (e) => { const b = e.target.closest('button[data-x]'); if (b) { is.x = b.dataset.x; is.not = ''; iCiz(); } });
@@ -890,6 +892,7 @@ function baslat({ V, M }) {
       <div><div class="alt-b">Geride kaldığı</div><div class="liste">${guclu.slice(-4).reverse().map((o) => `<span>${esc(o.g.ad)}</span><span>${o.r}. / ${o.n} <small class="not">${o.g.yon === 1 ? 'en yüksekten' : 'en düşükten'}</small></span>`).join('')}</div></div></div></div>`);
     bul.push(`<div class="kart"><h3>Benzer iller</h3><p class="not">${G.length} göstergenin tamamında en yakın profile sahip iller</p><div class="liste">${uz.slice(0, 5).map(([d, j]) => `<span><button class="bag" type="button" data-il="${j}">${esc(ilAd(j))}</button></span><span>${esc(V.bolgeler[IL[j].b])}</span>`).join('')}</div></div>`);
     bul.push(`<div class="kart"><h3>Bağlam</h3><p>${esc(ilAd(i))}, ${esc(V.bolgeler[IL[i].b])} bölgesinde yer almakta ve OECD sınıflamasında <strong>${esc(V.oecdSinif[IL[i].o] ?? '–')}</strong> iller arasında bulunmaktadır. Nüfusu ${nf(IL[i].n)} kişidir.</p></div>`);
+    bul.push('<p class="otomatik-not">Bulgular platform verisinden otomatik olarak hesaplanmaktadır; ilişkiler nedensellik göstermez.</p>');
     document.getElementById('y-bulgular').innerHTML = bul.join('');
   }
   document.getElementById('y-bulgular').addEventListener('click', (e) => { const b = e.target.closest('button[data-il]'); if (b) { ys.il = +b.dataset.il; yCiz(); } });
@@ -1053,7 +1056,11 @@ function baslat({ V, M }) {
   const P = new URLSearchParams(location.search);
   const DUZEY_ESKI = { tr: 'tr', il: 'il', duzey2: 'duzey2', duzey1: 'duzey1', fua: 'fua' };
   let pid = P.get('gosterge');
-  if (pid && !M.gostergeById.has(pid)) pid = null;
+  if (pid && (!M.gostergeById.has(pid) || !M.gostergeById.get(pid).duzeyler.some((d) => d !== 'district'))) {
+    // yalnızca ilçe düzeyindeki göstergeler Harita Oluşturma aracında açılır
+    if (M.gostergeById.has(pid)) { const kat = M.kategoriler.find((k) => k.gostergeler.some((g) => g.id === pid))?.ad ?? ''; location.replace(`harita.html?${new URLSearchParams({ duzey: 'ilce', kategori: kat, gosterge: pid })}`); return; }
+    pid = null;
+  }
   if (!pid && P.get('kategori') && M.kategoriByAd.has(P.get('kategori'))) {
     const l = M.kategoriByAd.get(P.get('kategori')).gostergeler;
     pid = (l.find((g) => g.duzeyler.includes('province')) ?? l[0])?.id ?? null;

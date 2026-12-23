@@ -14,16 +14,25 @@ import { BOLGE_RENK } from './vitrin.js';
 
 const $ = (s, k = document) => k.querySelector(s);
 
+/** Yüzde ve sayılara Türkçe iyelik eki: 53 → 'ü', 37 → 'si'; belirtme hâli için ek + 'n' + ünlü */
+const SON = { 1: 'i', 2: 'si', 3: 'ü', 4: 'ü', 5: 'i', 6: 'sı', 7: 'si', 8: 'i', 9: 'u' };
+const ONLAR = { 1: 'u', 2: 'si', 3: 'u', 4: 'ı', 5: 'si', 6: 'ı', 7: 'i', 8: 'i', 9: 'ı' };
+const iyelik = (n) => { n = Math.round(Math.abs(n)); if (n === 0) return 'ı'; if (n % 100 === 0) return 'ü'; return n % 10 ? SON[n % 10] : ONLAR[(n % 100) / 10]; };
+const belirtme = (n) => { const e = iyelik(n); return `${e}n${e.at(-1)}`; };
+
 /** Bölüm özetleri: { anahtar: { uzun, kisa } } */
 export function atlasOlgulari(V, E) {
   const o = {};
   const pasta = Object.fromEntries((V.pasta || []).map((p) => [p.anahtar, p]));
   const ilk5 = (p) => p.pay.slice().sort((a, b) => b - a).slice(0, 5).reduce((t, v) => t + v, 0);
+  const ilkAd = (p, k) => p.pay.map((v, i) => [v, V.iller?.[i]?.ad]).sort((a, b) => b[0] - a[0]).slice(0, k).map((x) => x[1]).filter(Boolean);
+  const ve = (l) => (l.length > 1 ? `${l.slice(0, -1).join(', ')} ve ${l.at(-1)}` : l.join(''));
   if (pasta.gsyh && pasta.nufus) {
     const g = pasta.gsyh;
-    const uzunEk = pasta.mevduat ? ` Hizmetlerde yoğunlaşma daha belirgindir: banka mevduatının yarısı yalnızca <strong>${pasta.mevduat.yariIl}</strong> ilde toplanmaktadır.` : '';
+    const md = pasta.mevduat;
+    const uzunEk = md ? ` Banka mevduatının yaklaşık yarısının ${md.yariIl <= 3 ? `${ve(ilkAd(md, md.yariIl))} illerinde` : `yalnızca <strong>${md.yariIl}</strong> ilde`} toplanması, finansal göstergelerde belirgin bir mekânsal yoğunlaşmaya işaret etmektedir.` : '';
     o.yogunlasma = {
-      uzun: `${g.yil} yılında en büyük beş il Türkiye GSYH'sinin <strong>%${sayi(ilk5(g), 0)}</strong> kadarını üretmektedir; en kalabalık beş ilde ise nüfusun <strong>%${sayi(ilk5(pasta.nufus), 0)}</strong> kadarı yaşamaktadır.${uzunEk}`,
+      uzun: `${g.yil} yılında GSYH bakımından en büyük beş il (${ilkAd(g, 5).join(', ')}) Türkiye GSYH'sinin yaklaşık <strong>%${sayi(ilk5(g), 0)}</strong>'${belirtme(ilk5(g))} üretmektedir. Aynı yıl nüfusu en yüksek beş ilde Türkiye nüfusunun yaklaşık <strong>%${sayi(ilk5(pasta.nufus), 0)}</strong>'${iyelik(ilk5(pasta.nufus))} yaşamaktadır.${uzunEk}`,
       kisa: `GSYH'nin yarısı ${g.yariIl} ilde üretiliyor`,
     };
   }
@@ -35,15 +44,17 @@ export function atlasOlgulari(V, E) {
     const y = Object.keys(t).sort();
     const a = y[0], b = y[y.length - 1];
     const dus = 100 * (1 - t[b] / t[a]);
-    parca.push(`İller arası kişi başı GSYH eşitsizliği (Theil endeksi) ${a}–${b} döneminde <strong>%${sayi(dus, 0)}</strong> azalmıştır.`);
+    parca.push(`Kişi başına GSYH üzerinden hesaplanan Theil endeksine göre iller arası eşitsizlik ${a}–${b} döneminde <strong>%${sayi(dus, 0)}</strong> azalmıştır.`);
     kisa2 = `Eşitsizlik ${a}–${b} döneminde %${sayi(dus, 0)} azaldı`;
   }
   if (V.sege?.sira) {
     const { sira, n, yillar } = V.sege;
     const son = sira[0].length - 1;
     const alt = sira.filter((r) => r[0] != null && r[0] >= n[0] - 9);
-    const kalan = alt.filter((r) => r[son] != null && r[son] >= n[son] - 19).length;
-    parca.push(`Buna karşın ${yillar[0]} yılında en az gelişmiş on il arasında yer alan illerin <strong>${kalan}</strong> tanesi ${yillar[son]} yılında da son yirmi il arasındadır.`);
+    const kalanlar = sira.map((r, i) => [r, V.iller?.[i]?.ad]).filter(([r]) => r[0] != null && r[0] >= n[0] - 9 && r[son] != null && r[son] >= n[son] - 19).map(([, ad]) => ad).filter(Boolean)
+      .sort((p, q) => p.localeCompare(q, 'tr'));
+    const kalan = kalanlar.length || alt.filter((r) => r[son] != null && r[son] >= n[son] - 19).length;
+    parca.push(`Bununla birlikte ${yillar[0]} yılında gelişmişlik bakımından son on il arasında yer alan illerin <strong>${kalan}</strong> tanesi${kalanlar.length ? ` (${kalanlar.join(', ')})` : ''} ${yillar[son]} yılında da son yirmi il arasındadır. Gelişmişlik çalışmalarının yöntemi ve kapsamı dönemler arasında değiştiğinden bu karşılaştırma sıralamadaki konuma ilişkindir; iller arasındaki farkın büyüklüğünü göstermez.`);
   }
   if (parca.length) o.farklar = { uzun: parca.join(' '), kisa: kisa2 || 'Gelişmişlik sıralaması, 1963–2025' };
   // dönüşüm

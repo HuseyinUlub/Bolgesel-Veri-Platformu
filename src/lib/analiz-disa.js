@@ -185,6 +185,6 @@ export function bulgularMetni(kutu, { baslik, alt, kaynak }) {
   const out = [baslik];
   if (alt) out.push(alt);
   kutu.querySelectorAll(':scope > .kart').forEach((k) => dugum(k, out));
-  out.push('', kaynak ? temiz(kaynak) : '', `Türkiye Bölgesel Veri Analizleri · Analiz Masası · ${location.href}`, `İndirme tarihi: ${new Date().toLocaleDateString('tr-TR')}`);
+  out.push('', 'Not: Bu bulgular platform verisinden otomatik olarak üretilmiştir; göstergeler arasındaki ilişkiler nedensellik göstermez. Resmî belgelerde kullanılmadan önce kaynak verilerle teyit edilmesi önerilir.', kaynak ? temiz(kaynak) : '', `Türkiye Bölgesel Veri Analizleri · Analiz Masası · ${location.href}`, `İndirme tarihi: ${new Date().toLocaleDateString('tr-TR')}`);
   return out.filter((s, i, a) => !(s === '' && a[i - 1] === '')).join('\r\n');
 }

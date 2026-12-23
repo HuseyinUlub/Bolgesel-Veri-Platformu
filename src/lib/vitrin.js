@@ -20,6 +20,7 @@ import { forceSimulation, forceX, forceY, forceCollide } from 'd3-force';
 import { scaleLinear, scaleSqrt, scaleLog } from 'd3-scale';
 import { line, curveBumpX } from 'd3-shape';
 import { sayi, esc } from './format.js';
+import { AJANSLAR, DUZEY1 } from './ajanslar.js';
 
 export const BOLGE_RENK = ['#009a8a', '#8566c4', '#d9568f', '#d6981b', '#c8473b', '#2a95d0', '#4d9a3a'];
 const OECD_RENK = ['#2a78d6', '#eb6834', '#1baf7a'];
@@ -406,7 +407,9 @@ export function birinci(kap, V) {
       <p class="vt-kart-gosterge">${esc(b.kisa)}</p>
       <p class="vt-kart-aciklama">81 il içinde ${b.sira === 1 ? esc(b.yon) : `${b.sira}. ${esc(b.yon.replace('en ', 'en '))}`}</p>
       <p class="vt-kart-deger">${deg} <span>· ${b.yil}</span></p>
-      <p class="vt-kart-kaynak">${esc(b.gosterge)}</p>`;
+      <p class="vt-kart-kaynak">${esc(b.gosterge)}</p>
+      ${il.ilkBes?.length ? `<div class="vt-kart-diger"><p>İlk beşte yer aldığı diğer göstergeler</p><ul>${il.ilkBes.map(([k, s, y, yon]) =>
+        `<li>${esc(k)} <span>${s === 1 ? esc(yon) : `${s}. ${esc(yon)}`} · ${y}</span></li>`).join('')}</ul></div>` : ''}`;
   };
 
   const ciz = () => {
@@ -668,6 +671,15 @@ export function profil(kap, V) {
   const alan = kap.querySelector('.vt-alan');
   const secim = kap.querySelector('.vt-il-sec');
   const ozet = kap.querySelector('.vt-profil-ozet');
+  // Coğrafi bölge ile İBBS bölgesi karıştırılmasın: ikisi ayrı ayrı adlandırılır
+  const bolgeEtiketi = (b) => {
+    if (duzey === 'd2') {
+      const d1 = b.kod.slice(0, 3);
+      return `${esc(AJANSLAR[b.kod]?.[0] ?? '')} · İBBS Düzey 1: ${esc(d1)} ${esc(DUZEY1[d1] ?? '')}`;
+    }
+    const d2 = DUZEY.d2?.ilUst?.[V.iller.indexOf(b)];
+    return `Coğrafi bölge: ${esc(V.bolgeler[b.bolge])}${d2 ? ` · İBBS Düzey 2: ${esc(d2)} (${esc(AJANSLAR[d2]?.[0] ?? '')})` : ''}`;
+  };
   const ip = ipucu(alan);
   const svg = select(alan).append('svg').attr('class', 'vt-svg');
   const secenekYaz = () => {
@@ -676,7 +688,10 @@ export function profil(kap, V) {
     secim.setAttribute('aria-label', duzey === 'il' ? 'İl seç' : 'Düzey 2 bölgesi seç');
   };
   secenekYaz();
-  let i = Math.floor(Math.random() * B.length);
+  // açılış birimi: adresteki ?profil=KOD varsa o, yoksa rastgele (crypto: bazı gömülü ortamlarda Math.random sabit tohumlu)
+  const adrestenKod = new URLSearchParams(location.search).get('profil');
+  let i = B.findIndex((x) => x.kod === adrestenKod);
+  if (i < 0) i = (crypto?.getRandomValues?.(new Uint32Array(1))[0] ?? Math.floor(Math.random() * 2 ** 32)) % B.length;
   // düzey düğmeleri (Düzey 2 verisi varsa)
   if (DUZEY.d2) {
     const dz = document.createElement('div');
@@ -767,9 +782,9 @@ export function profil(kap, V) {
     const yaz = (L) => L.map((x2) => `${esc(x2.d.kisa.toLocaleLowerCase('tr'))} (${x2.s}./${B.length})`).join(', ');
     const kaynakEl = kap.querySelector('.vt-kaynak');
     if (kaynakEl) kaynakEl.textContent = `Kaynak: ${[...new Set(P.gostergeler.map((d) => d.kaynak).filter(Boolean))].join(', ') || 'TÜİK'}; Hesaplama: Platform`;
-    ozet.innerHTML = `<p class="vt-profil-il" style="--renk:${BOLGE_RENK[il.bolge]}"><i></i>${duzey === 'd2' ? `${esc(il.kod)} · ` : ''}${esc(il.ad)} <span>${esc(V.bolgeler[il.bolge])}</span></p>
+    ozet.innerHTML = `<p class="vt-profil-il" style="--renk:${BOLGE_RENK[il.bolge]}"><i></i>${duzey === 'd2' ? `${esc(il.kod)} · ` : ''}${esc(il.ad)} <span>${bolgeEtiketi(il)}</span></p>
       <p>${P.Tekil}, yüksek ya da düşük değerin olumlu sayıldığı ${say} göstergenin <strong>${iyi} tanesinde</strong> Türkiye değerinden daha iyi durumdadır.
-        Güçlü yönleri: ${yaz(guclu)}. Gelişim alanları: ${yaz(gelisim)}. <span class="ikincil">Sıralar en iyi değerden başlar.</span></p>
+        Güçlü yönleri: ${yaz(guclu)}. Gelişim alanları: ${yaz(gelisim)}. <span class="ikincil">Sıralar en iyi değerden başlar.${duzey === 'd2' && P.disarida?.length ? ` Düzey 2 için yayımlanmayan göstergeler (${esc(P.disarida.join(', ').toLocaleLowerCase('tr'))}) bölge profilinde yer almaz.` : ''}</span></p>
       <p class="vt-benzer">Göstergeler bakımından en çok benzediği ${P.cogul}: ${P.benzer[i].map((j) => `<button type="button" data-i="${j}">${esc(duzey === 'd2' ? `${B[j].kod} ${B[j].ad}` : B[j].ad)}</button>`).join(' ')}</p>`;
   };
   secim.value = B[i].kod;

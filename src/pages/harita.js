@@ -398,7 +398,7 @@ function lejantCiz(svg, L, x, y, f, bosVar, yatay) {
     if (bosVar) { el('rect', { x: yatay ? 300 : 0, y: yatay ? 6 : 50, width: 20, height: 14, fill: BOS }, g); el('text', { x: yatay ? 328 : 28, y: yatay ? 19 : 62 }, g).textContent = 'Veri yok'; }
     return;
   }
-  const kutular = [...L.siniflar.map((s) => [s.renk, `${f(s.alt)} – ${f(s.ust)}`, s.adet]), ...(bosVar ? [[BOS, 'Veri yok', null]] : [])];
+  const kutular = [...L.siniflar.map((s, i, A) => [s.renk, A.length === 1 ? `${f(s.alt)} – ${f(s.ust)}` : i === 0 ? `${f(s.ust)} altı` : i === A.length - 1 ? `${f(s.alt)} ve üzeri` : `${f(s.alt)} ve üzeri, ${f(s.ust)} altı`, s.adet]), ...(bosVar ? [[BOS, 'Veri yok', null]] : [])];
   if (yatay) {
     let cx = 0;
     kutular.forEach(([r, t]) => {

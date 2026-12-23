@@ -117,3 +117,8 @@
 .radar-tip-etiket.secili { font-weight: 700; fill: #1f1f1f; }
 .radar-tip-n { font-family: var(--es-aralik); font-size: 9px; fill: #8c8c8c; font-weight: 400; }
 .radar-tip-tanim { margin: 8px 0 0; font-size: 11.5px; line-height: 1.45; color: #8c8c8c; }
+
+/* Geniş ekranda panel açıkken sayfa içeriği panelin altında kalmasın: içerik sola daralır */
+@media (min-width: 1100px) {
+    body.radar-acik main { padding-right: 400px; }
+}

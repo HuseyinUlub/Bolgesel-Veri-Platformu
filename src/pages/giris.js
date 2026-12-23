@@ -168,7 +168,7 @@ const Y = {
     İkisi arasındaki fark üretimin nüfusa göre ne kadar yoğunlaştığını gösterir. Hesap platforma aittir.</p>`,
   ropi: `<p><b>Veri:</b> OECD Regional Database: bölgesel deflatörlerle reel GSYH (<i>DF_GDP_ROPI</i>) ve ulusal deflatörle
     reel GSYH (<i>DF_GDP</i>), Düzey 2 (TL2), kişi başı, 2020 fiyatlarıyla SGP ABD doları.</p><p><b>Yöntem:</b> Her ülkede
-    bölgeler kişi başı GSYH'ye göre sıralanır; nüfusun en zengin %20'sinin yaşadığı bölgelerin kişi başı GSYH'si en yoksul
+    bölgeler kişi başı GSYH'ye göre sıralanır; kişi başı GSYH'si en yüksek olan ve nüfusun %20'sini oluşturan bölgelerin kişi başı GSYH'si en düşük
     %20'ninkine bölünür (nüfus ağırlıklı). Oran ulusal ve bölgesel deflatörle ayrı ayrı hesaplanır. Bu oranlar OECD
     verisinden platform tarafından hesaplanmıştır (Regions and Cities at a Glance 2024'ün ölçüsü).</p>`,
   ropiTr: `<p><b>Veri:</b> OECD <i>DF_GDP_ROPI</i> ve <i>DF_GDP</i>, Türkiye'nin 26 Düzey 2 bölgesi, kişi başı reel GSYH,
@@ -203,7 +203,7 @@ const Y = {
   ayristirma: `<p><b>Veri:</b> TÜİK GSYH zincirlenmiş hacim (2009=100), ADNKS yıl sonu nüfusu, Hanehalkı İşgücü Anketi istihdamı
     (15+ yaş, ikamete göre) ve 15–64 yaş nüfusu; 26 Düzey 2 bölgesi, 2018–2024.</p><p><b>Yöntem:</b> OECD <i>Regions and
     Cities at a Glance 2026</i> Şekil 1.3 ile aynı. Bölgeler 2018–2024 ortalama reel kişi başı GSYH'ye göre sıralanır; en
-    yoksuldan başlayarak nüfusun %20'sine ulaşana kadar alınan bölgeler "en alt %20", en zenginden başlayarak alınanlar "en üst
+    düşükten başlayarak nüfusun %20'sine ulaşana kadar alınan bölgeler "en alt %20", en yüksekten başlayarak alınanlar "en üst
     %20", kalanlar "orta %60" olur. Grubun kişi başı GSYH'si = (GSYH / istihdam) × (istihdam / nüfus). Yıllık bileşik büyüme
     bu iki çarpanın logaritmik büyümesi oranında verimliliğe ve emek kullanımına bölünür; iki parçanın toplamı çizgiyle
     gösterilen toplam büyümeye eşittir. İstihdam oranı = istihdam / 15–64 yaş nüfus (2024). Hesap platforma aittir.</p>`,

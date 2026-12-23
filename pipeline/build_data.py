@@ -130,10 +130,20 @@ def parent_of(code: str, level: str) -> str | None:
     return {"region12": "TR", "region26": code[:3], "province": code[:4]}.get(level)
 
 
+# Adın sonundaki parantez her zaman birim değildir: kaynak ya da kırılım adları birim sayılmaz
+BIRIM_ESLE: dict = {}
+BIRIM_DEGIL = {"OECD", "TÜİK", "OECD Kent", "Erkek", "Kadın", "Toplam", "Faaliyet"}
+
+
 def extract_unit(name: str) -> str | None:
-    """VizStudio/birim_ondalik_otomatik_ata.py ile aynı kural."""
+    """VizStudio/birim_ondalik_otomatik_ata.py ile aynı kural; kaynak/kırılım parantezi atlanır."""
     m = re.search(r"\(([^()]{1,15})\)\s*$", name)
-    return m.group(1).strip() if m else None
+    if not m:
+        return None
+    u = m.group(1).strip()
+    if u in BIRIM_DEGIL:
+        return extract_unit(name[:m.start()].rstrip())
+    return u
 
 
 def infer_decimals(values) -> int:
@@ -648,6 +658,11 @@ def main(argv=None):
 
     # Gösterge metadatası
     rep.h("Göstergeler")
+    # Adından çıkarılamayan birim ve ondalıklar (veri-ekleri/gosterge-birimleri.csv: gosterge;birim;ondalik)
+    global BIRIM_ESLE
+    by_yol = Path(args.ekler) / "gosterge-birimleri.csv"
+    BIRIM_ESLE = {r["gosterge"]: r for r in read_csv(by_yol)} if by_yol.exists() else {}
+    rep.info(f"Elle tanımlı birim/ondalık: {len(BIRIM_ESLE)} gösterge")
     by_ind_vals = defaultdict(list)
     for (g, y, i), v in list(values.items()) + list(dvalues.items()):
         if v is not None and len(by_ind_vals[i]) < 2000:
@@ -664,8 +679,8 @@ def main(argv=None):
             "indicator": name,
             "id": iid,
             "category": m["category"],
-            "unit": extract_unit(name),
-            "decimals": infer_decimals(by_ind_vals[name]),
+            "unit": BIRIM_ESLE.get(name, {}).get("birim") or extract_unit(name),
+            "decimals": int(BIRIM_ESLE[name]["ondalik"]) if BIRIM_ESLE.get(name, {}).get("ondalik") else infer_decimals(by_ind_vals[name]),
             "source": src_name,
             "yayin": m.get("yayin", True),
         }
