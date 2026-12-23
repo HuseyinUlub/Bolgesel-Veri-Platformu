@@ -158,7 +158,8 @@ def site_json(kayitlar) -> None:
         with yol.open(encoding="utf-8-sig") as f:
             gunluk = [{"tarih": r["tarih"], "tur": r["tur"], "baslik": r["baslik"], "aciklama": r["aciklama"]}
                       for r in csv.DictReader(f, delimiter=";") if r.get("tarih")]
-        gunluk.sort(key=lambda r: r["tarih"], reverse=True)
+        # en yeni üstte; aynı gündeki kayıtlarda dosyada sonra yazılan üstte
+        gunluk = [r for _, r in sorted(enumerate(gunluk), key=lambda x: (x[1]["tarih"], x[0]), reverse=True)]
     veri_tarihi = next((r["tarih"] for r in gunluk if r["tur"] == "Veri"), None)
     # yinelenen metinler (durum, bülten, sonraki yayın) birer listeye alınıp sırayla anılır
     durumlar, metinler = DURUM_SIRA, [""]
