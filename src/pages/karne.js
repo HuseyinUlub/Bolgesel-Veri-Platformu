@@ -130,6 +130,16 @@ function ciz() {
     return `<div><b>${dg(g, s.v)}</b><span>${esc(etiket)} · ${s.y}${s.bolge ? ` · ${s.bolge}` : ''}</span></div>`;
   };
 
+  // SEGE: endeks değeri yerine sıra gösterilir
+  const segeSira = () => {
+    const g = V.G.get('SEGE Endeks Değeri'); if (!g) return '';
+    const s = satirBilgisi(g, dz, j); if (!s || s.v == null) return '';
+    const r = siraE(s.a)[s.birim === 'd2' && dz === 'il' ? s.k : j];
+    if (r == null) return '';
+    const kapsam = s.bolge ? ` · ${s.bolge}` : '';
+    return `<div><b>${r}<small> / ${s.n}</small></b><span>SEGE Sırası · ${s.y}${kapsam}</span></div>`;
+  };
+
   const baglam = dz === 'il'
     ? `Coğrafi bölge: ${esc(V.bolgeler[u.b] ?? '')} · İBBS Düzey 2: ${esc(d2)} (${esc(AJANSLAR[d2]?.[0] ?? '')}) · Düzey 1: ${esc(d1)} ${esc(DUZEY1[d1] ?? '')} · OECD sınıfı: ${esc(V.oecdSinif?.[u.o] ?? '–')}`
     : `İller: ${iller.map((il) => esc(il.a)).join(', ')} · ${esc(AJANSLAR[d2]?.[0] ?? '')} · Düzey 1: ${esc(d1)} ${esc(DUZEY1[d1] ?? '')}`;
@@ -141,14 +151,14 @@ function ciz() {
         <h1>${esc(dz === 'il' ? u.a : `${u.k} · ${u.a}`)}</h1>
         <p class="k-baglam">${baglam}</p>
       </div>
-      <div class="k-nufus"><b>${nf(nufus)}</b><span>nüfus, ${V.nufusYili ?? 'son yıl'}</span></div>
+      <div class="k-nufus"><b>${nf(nufus)}</b><span>Nüfus, ${V.nufusYili ?? 'son yıl'}</span></div>
     </header>
     <div class="k-rakamlar">
-      ${rakam('Kişi Başına GSYH', 'kişi başına GSYH')}
-      ${rakam("Türkiye GSYH'si İçindeki Pay", "Türkiye GSYH'si içindeki pay")}
-      ${rakam('İşsizlik Oranı (15+ yaş)', 'işsizlik oranı')}
-      ${rakam('15 Yaş ve Üzeri Yüksekokul veya Fakülte Mezunu Oranı', 'üniversite mezunu oranı')}
-      ${rakam('SEGE Endeks Değeri', 'SEGE endeksi')}
+      ${rakam('Kişi Başına GSYH', 'Kişi Başına GSYH')}
+      ${rakam("Türkiye GSYH'si İçindeki Pay", "Türkiye GSYH'si İçindeki Pay")}
+      ${rakam('İşsizlik Oranı (15+ yaş)', 'İşsizlik Oranı')}
+      ${rakam('15 Yaş ve Üzeri Yüksekokul veya Fakülte Mezunu Oranı', 'Üniversite Mezunu Oranı')}
+      ${segeSira()}
     </div>
     <div class="k-govde">
       <div class="k-tablolar">${temalar}</div>
@@ -161,6 +171,7 @@ function ciz() {
     <footer class="k-alt">
       <p>Kaynak: ${[...kaynaklar].map(esc).join(', ')}; Hesaplama: Platform. Göstergeler her birinin en son yayımlanan yılına aittir; yıllar satırlarda belirtilmiştir.</p>
       <p>${esc(SITE.baslik)} · ${esc(location.href)} · Oluşturma tarihi: ${new Date().toLocaleDateString('tr-TR')}</p>
+      <p>Bu karne yapay zekâ desteğiyle geliştirilen bir platformda otomatik olarak üretilmiştir ve hata içerebilir. Veriler kaynak kurumlara aittir; resmî kullanımlarda kaynak kurumların yayımladığı veriler esas alınmalıdır.</p>
     </footer>`;
 }
 

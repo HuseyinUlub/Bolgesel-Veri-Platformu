@@ -333,3 +333,7 @@ strong { font-weight: 600; color: #1f1f1f; }
 .kunye-rozet--uyari { color: #9a5b00; }
 .kunye-rozet--notr { color: #5b6474; }
 @media (max-width: 640px) { .kunye > div { grid-template-columns: 1fr; gap: .1rem; } }
+
+/* Yapay zekâ ve veri sahipliği uyarısı (alt bilgi) */
+.alt-bilgi .ab-uyari { display: block; max-width: 760px; margin: 8px auto 0; font-size: 12px; line-height: 1.5; color: var(--soluk, #7a776e); }
+.alt-bilgi .ab-uyari a { color: inherit; text-decoration: underline; }

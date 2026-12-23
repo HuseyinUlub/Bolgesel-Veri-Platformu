@@ -23,6 +23,7 @@
 .k-rakamlar div { background: #f4f3ee; padding: 8px 10px; }
 .k-rakamlar b { display: block; font-size: 17px; }
 .k-rakamlar span { font-size: 11px; color: #555; }
+.k-rakamlar b small { font-size: 11px; font-weight: 400; color: #555; }
 .k-govde { display: grid; grid-template-columns: 1fr 230px; gap: 20px; }
 .k-tema h3, .k-yan h3 { margin: 10px 0 4px; font-family: var(--es-aralik); font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: #444; border-bottom: 1px solid #ddd; padding-bottom: 3px; }
 .k-tablo { width: 100%; border-collapse: collapse; }

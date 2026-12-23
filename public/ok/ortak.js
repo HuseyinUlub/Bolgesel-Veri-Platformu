@@ -23,7 +23,8 @@
     const alt = document.getElementById('alt');
     if (alt) {
       alt.className = 'alt-bilgi';
-      alt.textContent = 'T.C. Sanayi ve Teknoloji Bakanlığı, Kalkınma Ajansları Genel Müdürlüğü. Veriler: TÜİK, BDDK, OECD ve ilgili kurumlar.';
+      alt.innerHTML = 'T.C. Sanayi ve Teknoloji Bakanlığı, Kalkınma Ajansları Genel Müdürlüğü. Veriler: TÜİK, BDDK, OECD ve ilgili kurumlar.'
+        + '<span class="ab-uyari">Bu platform yapay zekâ desteğiyle geliştirilmiştir; içerik, hesaplamalar ve otomatik üretilen bulgular hata içerebilir. Veriler TÜİK, OECD ve ilgili kurumlara aittir; resmî kullanımlarda kaynak kurumların yayımladığı veriler esas alınmalıdır. <a href="hakkinda.html#sorumluluk">Ayrıntılar</a></span>';
     }
     const i = OK.SAYFALAR.findIndex((s) => s.id === aktif);
     const son = document.getElementById('sonraki');
