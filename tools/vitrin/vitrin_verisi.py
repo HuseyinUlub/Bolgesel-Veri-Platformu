@@ -78,7 +78,9 @@ PASTA_YIL: dict[str, str] = {}  # gösterge → sabit yıl (boşsa en son yıl k
 # "Her il bir şeyde öne çıkıyor" adayları: (gösterge, kısa ad, yön kelimesi, ikon, kişi başı mı)
 # Yalnızca yüksek (ya da düşük) değerin olumlu ya da ilin üretim gücünü gösterdiği göstergeler alınır; ortanca yaş,
 # doğurganlık, hanehalkı büyüklüğü, nüfus yoğunluğu, kır/kent payı, evlenme ve boşanma hızı gibi tek başına olumlu ya da
-# olumsuz sayılmayan göstergeler kalkınma ajanslarının görüşleri üzerine çıkarıldı (Aralık 2026). Son yılı en güncel
+# olumsuz sayılmayan göstergeler kalkınma ajanslarının görüşleri üzerine çıkarıldı (Aralık 2026). Kritik olmayan
+# (motosiklet, ören yeri sayısı, otoyol uzunluğu, sektör payları gibi) adaylar da kullanıcı isteğiyle çıkarıldı;
+# grup toplamı tarım göstergelerinin yerine ürün bazlı üretim (fındık, çay, kayısı …) kullanılır (23 Aralık 2026). Son yılı en güncel
 # yıldan 3 yıldan eski olan göstergeler de kullanılmaz.
 # yön kelimesi: yuksek / dusuk / cok / az  → sıralama yönü (dusuk/az = küçük değer iyi)
 # kişi başı: True ise gösterge 1000 kişiye bölünür (aynı yılın ya da en yakın yılın nüfusuyla)
@@ -95,35 +97,15 @@ def kaynak_kisa(k: str) -> str:
 ADAY = [
     ("Bal Üretimi (Ton)", "Bal üretimi", "cok", "tarim", False),
     ("Canlı Hayvan Sayısı: Koyun (Baş)", "Koyun sayısı", "cok", "hayvan", False),
-    ("Canlı Hayvan Sayısı: Keçi (Baş)", "Keçi sayısı", "cok", "hayvan", False),
-    ("Canlı Hayvan Sayısı: Manda (Baş)", "Manda sayısı", "cok", "hayvan", False),
     ("Büyükbaş Hayvan Sayısı", "Büyükbaş hayvan sayısı", "cok", "hayvan", False),
-    ("Kümes Hayvanı Sayısı", "Kümes hayvanı sayısı", "cok", "hayvan", False),
-    ("İşlenmemiş Tütün Üretim Miktarı (Ton)", "Tütün üretimi", "cok", "tarim", False),
-    ("Şeker Pancarı Üretim Miktarı (Ton)", "Şeker pancarı üretimi", "cok", "tarim", False),
-    ("Tahıl Üretim Miktarı (Ton)", "Tahıl üretimi", "cok", "tarim", False),
-    ("Patates, Kuru Baklagiller vb. Üretim Miktarı (Ton)", "Patates ve baklagil üretimi", "cok", "tarim", False),
-    ("Yağlı Tohumlar Üretim Miktarı (Ton)", "Yağlı tohum üretimi", "cok", "tarim", False),
-    ("Tekstilde Kullanılan Ham Bitkiler Üretim Miktarı (Ton)", "Pamuk ve lif bitkisi üretimi", "cok", "tarim", False),
-    ("Örtü Altı Sebze ve Meyve Üretimi (Ton)", "Sera üretimi", "cok", "tarim", False),
-    ("Bağ Alanı (Hektar)", "Bağ alanı", "cok", "tarim", False),
-    ("Arazi Kullanımı: Uzun Ömürlü Bitkiler, Zeytinlik Alanı (Hektar)", "Zeytinlik alanı", "cok", "tarim", False),
-    ("Arazi Kullanımı: Uzun Ömürlü Bitkiler, Meyve, İçecek ve Baharat Bitkileri Alanı (Hektar)", "Meyve, çay ve baharat bahçeleri", "cok", "tarim", False),
-    ("Süs Bitkileri (Hektar)", "Süs bitkisi alanı", "cok", "tarim", False),
-    ("Organik Bitkisel Üretim (Geçiş Süreci Dahil): Üretim Miktarı (Ton)", "Organik tarım üretimi", "cok", "tarim", False),
     ("Tarımsal Alet ve Makine Sayısı: Traktör (Adet)", "Traktör sayısı", "cok", "tarim", False),
-    ("Tarımsal Alet ve Makine Sayısı: Biçerdöver (Adet)", "Biçerdöver sayısı", "cok", "tarim", False),
     ("Kişi Başına Bitkisel Üretim Değeri (TL)", "Kişi başı bitkisel üretim değeri", "yuksek", "tarim", False),
     ("Kişi Başına Canlı Hayvanlar Değeri (TL)", "Kişi başı hayvan varlığı değeri", "yuksek", "hayvan", False),
     ("Katma Değerde Sektör Payı: Tarım, Ormancılık ve Balıkçılık (Cari Fiyatlarla) (%)", "Ekonomide tarımın payı", "yuksek", "tarim", False),
     ("Kişi Başına GSYH (TL)", "Kişi başı GSYH", "yuksek", "ekonomi", False),
     ("Katma Değerde Sektör Payı: İmalat Sanayi (Cari Fiyatlarla) (%)", "Ekonomide imalatın payı", "yuksek", "sanayi", False),
-    ("Katma Değerde Sektör Payı: İnşaat (Cari Fiyatlarla) (%)", "Ekonomide inşaatın payı", "yuksek", "sanayi", False),
     ("Katma Değerde Sektör Payı: Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri (Cari Fiyatlarla) (%)", "Ekonomide ticaret ve turizmin payı", "yuksek", "ekonomi", False),
-    ("Katma Değerde Sektör Payı: Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Cari Fiyatlarla) (%)", "Ekonomide kamu hizmetlerinin payı", "yuksek", "ekonomi", False),
-    ("Katma Değerde Sektör Payı: Gayrimenkul Faaliyetleri (Cari Fiyatlarla) (%)", "Ekonomide gayrimenkulün payı", "yuksek", "ekonomi", False),
     ("Katma Değerde Sektör Payı: Bilgi ve İletişim (Cari Fiyatlarla) (%)", "Ekonomide bilişimin payı", "yuksek", "haberlesme", False),
-    ("Katma Değerde Sektör Payı: Finans ve Sigorta Faaliyetleri (Cari Fiyatlarla) (%)", "Ekonomide finansın payı", "yuksek", "ekonomi", False),
     ("Kişi Başına İhracat ($) (Faaliyet İline Göre)", "Kişi başı ihracat", "yuksek", "ticaret", False),
     ("İhracatın İthalatı Karşılama Oranı (%)", "İhracatın ithalatı karşılama oranı", "yuksek", "ticaret", False),
     ("Madencilik ve Taşocakçılığı İhracatı (1000 $)", "Maden ihracatı", "cok", "ticaret", False),
@@ -135,16 +117,13 @@ ADAY = [
     ("İşsizlik Oranı (15+ yaş) (%)", "İşsizlik oranı", "dusuk", "ekonomi", False),
     ("İmalat Sanayinde Teknoloji Düzeyine Göre İstihdam Oranı (%) (Yüksek Teknoloji)", "İmalatta yüksek teknoloji istihdamı", "yuksek", "sanayi", False),
     ("İmalat Sanayinde Teknoloji Düzeyine Göre İstihdam Oranı (%) (Orta Yüksek Teknoloji)", "İmalatta orta-yüksek teknoloji istihdamı", "yuksek", "sanayi", False),
-    ("OSB Alan Büyüklüğünün İl/Bölge Yüzölçümüne Oranı (%)", "Yüzölçümünde organize sanayi payı", "yuksek", "sanayi", False),
     ("OSB Sayısı", "Organize sanayi bölgesi sayısı", "cok", "sanayi", False),
     ("Kişi Başına Sanayi Elektrik Tüketimi (KWh)", "Kişi başı sanayi elektriği", "yuksek", "sanayi", False),
-    ("Madencilik ve Taşocakçılığı Girişim Sayısı", "Madencilik girişimi sayısı", "cok", "sanayi", False),
     ("Lisanslı Elektrik Üretimi (GWh)", "Elektrik üretimi", "cok", "enerji", False),
     ("Lisanssız Kurulu Güç (MW)", "Lisanssız (çoğu güneş) kurulu güç", "cok", "enerji", False),
     ("Kişi Başına Mesken Elektrik Tüketimi (KWh)", "Kişi başı konut elektriği", "yuksek", "enerji", False),
     ("Net Göç Hızı (Binde)", "Net göç hızı", "yuksek", "nufus", False),
     # 100 kadına düşen erkek (cinsiyet oranı) kullanıcı isteğiyle çıkarıldı (2 Kasım 2026)
-    ("Kadının Ortalama İlk Evlenme Yaşı", "Kadınların ilk evlenme yaşı", "yuksek", "aile", False),
     ("Doğuşta Beklenen Yaşam Süresi", "Doğuşta beklenen yaşam süresi", "yuksek", "saglik", False),
     ("Bebek Ölüm Hızı (Binde)", "Bebek ölüm hızı", "dusuk", "saglik", False),
     ("Bin Kişi Başına Düşen Toplam Hekim Sayısı", "Kişi başı hekim", "yuksek", "saglik", False),
@@ -159,41 +138,58 @@ ADAY = [
     ("Ortaokullarda Net Okullaşma Oranı (%)", "Ortaokulda okullaşma", "yuksek", "egitim", False),
     ("Ortaöğretimde Kız Net Okullaşma Oranı (%)", "Kızların lisede okullaşması", "yuksek", "egitim", False),
     ("İlkokullarda Öğretmen Başına Düşen Öğrenci Sayısı", "İlkokulda öğretmen başına öğrenci", "dusuk", "egitim", False),
-    ("Ortaöğretimde Derslik Başına Düşen Öğrenci Sayısı", "Lisede derslik başına öğrenci", "dusuk", "egitim", False),
     ("Yükseköğretim (Önlisans ve Lisans) Öğrenci Sayısı: Öğrenci", "Nüfusa göre üniversite öğrencisi", "yuksek", "egitim", True),
     ("Yükseköğretim Öğretim Elemanı Sayısı: Profesör", "Nüfusa göre profesör", "yuksek", "egitim", True),
-    ("Halk Kütüphanelerinden Bin Kişi Başına Yararlanma Sayısı", "Kütüphane kullanımı", "yuksek", "kultur", False),
-    ("Halk Kütüphanelerinde Kitap Sayısı", "Nüfusa göre kütüphane kitabı", "yuksek", "kultur", True),
-    ("Tiyatro Seyirci Sayısı", "Nüfusa göre tiyatro seyircisi", "yuksek", "kultur", True),
-    ("Sinema Seyirci Sayısı", "Nüfusa göre sinema seyircisi", "yuksek", "kultur", True),
     ("Kültür ve Turizm Bakanlığına Bağlı Müze ve Ören Yeri Ziyaretçi Sayısı", "Müze ve ören yeri ziyaretçisi", "cok", "kultur", False),
-    ("Ören Yeri Sayısı", "Ören yeri sayısı", "cok", "kultur", False),
-    ("Kültür ve Turizm Bakanlığına Bağlı Müzelerde Eser Sayısı", "Müzelerdeki eser sayısı", "cok", "kultur", False),
-    ("Özel Müze Sayısı", "Özel müze sayısı", "cok", "kultur", False),
     ("Turizm İşletme Belgeli Tesislerde Yabancı Turist Geceleme Sayısı", "Yabancı turist gecelemesi", "cok", "turizm", False),
     ("Turizm İşletme Belgeli Tesislerde Vatandaş Geceleme Sayısı", "Yerli turist gecelemesi", "cok", "turizm", False),
     ("Turizm İşletme Belgeli Tesislerde Geceleme Sayısı", "Nüfusa göre turist gecelemesi", "yuksek", "turizm", True),
     ("Turizm İşletme Belgeli Konaklama Tesisleri Yatak Sayısı", "Nüfusa göre otel yatağı", "yuksek", "turizm", True),
     ("Bin Kişi Başına Otomobil Sayısı", "Kişi başı otomobil", "yuksek", "ulasim", False),
-    ("Motosiklet Sayısı", "Nüfusa göre motosiklet", "yuksek", "ulasim", True),
     ("Hava Yoluyla Yolculuk Yapan Yolcu Sayısı", "Havalimanı yolcusu", "cok", "ulasim", False),
-    ("Demir Yolu (km)", "Demiryolu uzunluğu", "cok", "ulasim", False),
-    ("Otoyol (km)", "Otoyol uzunluğu", "cok", "ulasim", False),
     ("Bir Milyon Nüfusta Trafik Kazalarında Ölü Sayısı", "Nüfusa göre trafik ölümü", "dusuk", "ulasim", False),
     ("100.000 Kişiye Düşen Sabit Genişbant Abone Sayısı", "Sabit genişbant aboneliği", "yuksek", "haberlesme", False),
-    ("Fiber Optik Kablo Uzunluğu (km)", "Fiber kablo uzunluğu", "cok", "haberlesme", False),
     ("Kişi Başı Ortalama Belediye Atık Miktarı (Kg/Kişi Gün)", "Kişi başı belediye atığı", "dusuk", "cevre", False),
     ("Belediyelerde Kişi Başı Çekilen Günlük Su Miktarı (Litre/Kişi Gün)", "Kişi başı su kullanımı", "dusuk", "cevre", False),
     ("Atık Su Arıtma Tesisi ile Hizmet Verilen Belediye Nüfusunun Belediye Nüfusu İçindeki Payı (%)", "Atık su arıtmaya bağlı nüfus", "yuksek", "cevre", False),
     ("Beşeri Kalkınma Endeksi (0-1)", "Beşeri kalkınma endeksi", "yuksek", "ekonomi", False),
     ("Ortalama Sosyoekonomik Seviye (SES) Skoru", "Ortalama sosyoekonomik statü", "yuksek", "ekonomi", False),
     ("Beşeri Sermaye Endeksi (0-1)", "Beşeri sermaye endeksi", "yuksek", "egitim", False),
-    ("Konut Satış Sayıları (İlk Satış)", "Nüfusa göre yeni konut satışı", "yuksek", "konut", True),
     ("Toplam Girişim Sayısı", "Nüfusa göre girişim", "yuksek", "ekonomi", True),
     ("Bilgi ve İletişim Girişim Sayısı", "Nüfusa göre bilişim girişimi", "yuksek", "haberlesme", True),
     ("Konaklama ve Yiyecek Hizmeti Faaliyetleri Girişim Sayısı", "Nüfusa göre otel ve lokanta", "yuksek", "turizm", True),
     ("İmalat Girişim Sayısı", "Nüfusa göre imalat girişimi", "yuksek", "sanayi", True),
     ("Tarım, Ormancılık ve Balıkçılık Girişim Sayısı", "Nüfusa göre tarım girişimi", "yuksek", "tarim", True),
+    # Ürün bazlı bitkisel üretim (D1, Aralık 2026): bölgeye özgü ürünlerde birinci il; üretimi olmayan il 0 sayılır
+    ("Bitkisel Üretim: Fındık (Ton)", "Fındık üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Yaş Çay (Ton)", "Çay üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Kivi (Ton)", "Kivi üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Antep Fıstığı (Ton)", "Antep fıstığı üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Kayısı (Ton)", "Kayısı üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Kiraz (Ton)", "Kiraz üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Zeytin (Ton)", "Zeytin üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Üzüm (Ton)", "Üzüm üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Elma (Ton)", "Elma üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Ceviz (Ton)", "Ceviz üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Portakal (Ton)", "Portakal üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Mandalina (Ton)", "Mandalina üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Limon (Ton)", "Limon üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Muz (Ton)", "Muz üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: İncir (Ton)", "İncir üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Çilek (Ton)", "Çilek üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Buğday (Ton)", "Buğday üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Arpa (Ton)", "Arpa üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Dane Mısır (Ton)", "Mısır üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Çeltik (Ton)", "Çeltik (pirinç) üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Ayçiçeği (Ton)", "Ayçiçeği üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Kütlü Pamuk (Ton)", "Pamuk üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Şeker Pancarı (Ton)", "Şeker pancarı üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Patates (Ton)", "Patates üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Nohut (Ton)", "Nohut üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Kırmızı Mercimek (Ton)", "Kırmızı mercimek üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Yağlık Gül (Ton)", "Yağlık gül üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Domates (Ton)", "Domates üretimi", "cok", "tarim", False),
+    ("Bitkisel Üretim: Kuru Soğan (Ton)", "Kuru soğan üretimi", "cok", "tarim", False),
 ]
 # Büyük iller için elle seçilen öne çıkan gösterge (aynı ilin birinci olduğu başka göstergeler arasında daha anlamlı olanı)
 ESKI_SINIR = 2022  # bu yıldan eski son yılı olan aday gösterge kullanılmaz
@@ -231,12 +227,12 @@ def main():
     iller = list(db.execute("SELECT geo, name, plate FROM entities WHERE level='province' ORDER BY plate"))
     kodlar = [g for g, _, _ in iller]
 
-    def son(gosterge, yil=None):
+    def son(gosterge, yil=None, esik=80):
         """(yıl, {il: değer}) — en son yıl (ya da verilen yıl)."""
         if yil is None:  # en az 80 ilde değeri olan son yıl (ör. işsizlikte son yıl yalnız 3 büyük il için yayımlanır)
             yil = db.execute("SELECT max(t) FROM (SELECT time t, count(*) n FROM values_long v JOIN entities e ON e.geo=v.geo "
-                             "WHERE e.level='province' AND indicator=? AND value IS NOT NULL GROUP BY time) WHERE n >= 80",
-                             (gosterge,)).fetchone()[0]
+                             "WHERE e.level='province' AND indicator=? AND value IS NOT NULL GROUP BY time) WHERE n >= ?",
+                             (gosterge, esik)).fetchone()[0]
         d = {g: v for g, v in db.execute("SELECT v.geo, value FROM values_long v JOIN entities e ON e.geo=v.geo "
                                           "WHERE e.level='province' AND indicator=? AND time=? AND value IS NOT NULL",
                                           (gosterge, yil))}
@@ -320,10 +316,12 @@ def main():
     # ---- birinci
     adaylar = []
     for gosterge, kisa, yon, ikon, kisi in ADAY:
-        yil, d = son(gosterge)
+        yil, d = son(gosterge, esik=1 if gosterge.startswith("Bitkisel Üretim:") else 80)
         if yil is None or int(yil) < ESKI_SINIR:
             print("eski yıl, atlandı:", gosterge, yil)
             continue
+        if gosterge.startswith("Bitkisel Üretim:"):  # üretim yoksa il tabloda yer almaz: 0 sayılır
+            d = {g: d.get(g, 0.0) for g in kodlar}
         if len(d) < 78:
             print("az veri:", gosterge, len(d))
             continue
@@ -344,19 +342,34 @@ def main():
     M = np.full((81, n_a), INF)
     for j, a in enumerate(adaylar):
         for i, g in enumerate(kodlar):
-            if g in a["sira"]:
-                M[i, j] = a["sira"][g] ** 2 + j / (n_a * 50)
+            if g not in a["sira"]:
+                continue
+            urun = a["gosterge"].startswith("Bitkisel Üretim:")
+            if urun and (a["deger"][g] <= 0 or a["sira"][g] > 5):
+                continue  # üretmeyen ya da ilk beşte olmayan ile ürün atanmaz (sıfırlar aynı sırayı paylaşır)
+            # birincilik sayısını en çoğa çıkaran maliyet: 1. sıra 0; 2–5 arası artan; 5'ten sonrası ağır ceza.
+            # Birincilikte bölgeye özgü ürün az farkla öne geçer.
+            r = a["sira"][g]
+            M[i, j] = (0 if r == 1 else 2 * r + 1 if r <= 5 else 20 + r if r <= 10 else 100 + r) + j / (n_a * 50) - (0.5 if urun and r == 1 else 0)
+    # Her gösterge birinci ile ve ayrıca 2.–10. sıradaki en fazla iki ile verilebilir (ikincisi küçük ek maliyetle):
+    # böylece kritik göstergelerde ön sırada olan bütün iller bir göstergeyle öne çıkar.
+    # Sütunlar: A = yalnız birinci il (bir ilin birinci olduğu gösterge başka ile verilmez), B ve C = 2.–10. sıralar
+    A = np.where(M < 1, M, INF)
+    B = np.where(M >= 1, M, INF)
+    M = np.hstack([A, B, np.where(B < INF, B + 1.5, INF)])
     adlar = {g: ad for g, ad, _ in iller}
     for il_ad, kisa in TERCIH.items():
         i = next(k for k, g in enumerate(kodlar) if adlar[g] == il_ad)
         j = next(k for k, a in enumerate(adaylar) if a["kisa"] == kisa)
         M[:, j] = INF
+        M[:, j + n_a] = INF
+        M[:, j + 2 * n_a] = INF
         M[i, :] = INF
         M[i, j] = 0
     sat, sut = linear_sum_assignment(M)
     birinci = {}
     for i, j in zip(sat, sut):
-        a = adaylar[j]
+        a = adaylar[j % n_a]
         g = kodlar[i]
         birinci[g] = {"kisa": a["kisa"], "yon": YON_ADI[a["yon"]], "ikon": a["ikon"], "sira": a["sira"][g],
                       "deger": a["deger"][g], "yil": a["yil"], "gosterge": a["gosterge"], "kisi": a["kisi"]}
@@ -364,7 +377,7 @@ def main():
         o["birinci"] = birinci[o["kod"]]
         # ilin ilk beşte yer aldığı bütün aday göstergeler (karoya tıklanınca listelenir)
         o["ilkBes"] = sorted(([a["kisa"], a["sira"][o["kod"]], a["yil"], YON_ADI[a["yon"]]] for a in adaylar
-                              if a["sira"].get(o["kod"], 99) <= 5 and a["kisa"] != birinci[o["kod"]]["kisa"]),
+                              if a["sira"].get(o["kod"], 99) <= 5 and a["deger"].get(o["kod"], 0) != 0 and a["kisa"] != birinci[o["kod"]]["kisa"]),
                              key=lambda x: (x[1], x[0]))
     from collections import Counter
     print("sıra dağılımı:", sorted(Counter(b["sira"] for b in birinci.values()).items()))
