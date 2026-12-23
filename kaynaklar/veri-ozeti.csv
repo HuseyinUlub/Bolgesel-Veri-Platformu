@@ -202,6 +202,10 @@ Araştırmacıların İstihdamdaki Payı (OECD): Yükseköğretim (%);country;11
 Araştırmacıların İstihdamdaki Payı (OECD): Yükseköğretim (%);region26;78;2023;39.328
 Araştırmacıların İstihdamdaki Payı (OECD): Şirketler (%);country;11;2023;3.462
 Araştırmacıların İstihdamdaki Payı (OECD): Şirketler (%);region26;76;2023;19.385
+Arı Kovanı Sayısı;country;22;2025;153358950.0
+Arı Kovanı Sayısı;province;1782;2025;153358965.0
+Arı Kovanı Sayısı;region12;264;2025;153358995.0
+Arı Kovanı Sayısı;region26;572;2025;153358989.0
 Asistan Hekim Sayısı;country;23;2024;595520.0
 Asistan Hekim Sayısı;province;1133;2024;595520.0
 Asistan Hekim Sayısı;region12;188;2024;489909.0
@@ -265,11 +269,11 @@ Aylara Göre Doğum Sayısı: Şubat;country;16;2024;1430545.0
 Aylara Göre Doğum Sayısı: Şubat;province;1296;2024;1430545.0
 Aylara Göre Doğum Sayısı: Şubat;region26;416;2024;1430545.0
 Aşırı Yağışlı Gün Sayısı (OECD Kent) (Gün);fua;312;2024;1720.3533
-Bal Üretimi (Ton);country;30;2024;2609372.0
+Bal Üretimi (Ton);country;31;2025;2707089.5
 Bal Üretimi (Ton);district;11676;2024;1273164.311
-Bal Üretimi (Ton);province;2423;2024;2609385.0
-Bal Üretimi (Ton);region12;195;2024;1544360.0
-Bal Üretimi (Ton);region26;780;2024;2609373.0
+Bal Üretimi (Ton);province;2504;2025;2707095.88
+Bal Üretimi (Ton);region12;273;2025;2115483.728
+Bal Üretimi (Ton);region26;806;2025;2707089.353
 Bağ Alanı (Hektar);country;30;2024;14273229.0
 Bağ Alanı (Hektar);province;2184;2024;14273306.0
 Bağ Alanı (Hektar);region12;195;2024;6411620.0
@@ -424,6 +428,122 @@ Bitkisel Üretim Değeri (Bin TL);country;27;2021;2205391859.0
 Bitkisel Üretim Değeri (Bin TL);province;2180;2021;2205391879.0
 Bitkisel Üretim Değeri (Bin TL);region12;159;2021;1733641323.0
 Bitkisel Üretim Değeri (Bin TL);region26;702;2021;2205391878.0
+Bitkisel Üretim: Antep Fıstığı (Ton);country;22;2025;3112213.0
+Bitkisel Üretim: Antep Fıstığı (Ton);province;916;2025;3112213.0
+Bitkisel Üretim: Antep Fıstığı (Ton);region12;221;2025;3112213.0
+Bitkisel Üretim: Antep Fıstığı (Ton);region26;443;2025;3112213.0
+Bitkisel Üretim: Arpa (Ton);country;22;2025;166980800.0
+Bitkisel Üretim: Arpa (Ton);province;1746;2025;166980798.0
+Bitkisel Üretim: Arpa (Ton);region12;264;2025;166980815.0
+Bitkisel Üretim: Arpa (Ton);region26;572;2025;166980801.0
+Bitkisel Üretim: Ayçiçeği (Ton);country;22;2025;35809007.0
+Bitkisel Üretim: Ayçiçeği (Ton);province;1342;2025;35809015.0
+Bitkisel Üretim: Ayçiçeği (Ton);region12;245;2025;35809017.0
+Bitkisel Üretim: Ayçiçeği (Ton);region26;543;2025;35809015.0
+Bitkisel Üretim: Buğday (Ton);country;22;2025;443100000.0
+Bitkisel Üretim: Buğday (Ton);province;1738;2025;443100003.0
+Bitkisel Üretim: Buğday (Ton);region12;264;2025;443099938.0
+Bitkisel Üretim: Buğday (Ton);region26;572;2025;443099954.0
+Bitkisel Üretim: Ceviz (Ton);country;22;2025;4915058.0
+Bitkisel Üretim: Ceviz (Ton);province;1755;2025;4915058.0
+Bitkisel Üretim: Ceviz (Ton);region12;264;2025;4915058.0
+Bitkisel Üretim: Ceviz (Ton);region26;572;2025;4915058.0
+Bitkisel Üretim: Dane Mısır (Ton);country;22;2025;125780000.0
+Bitkisel Üretim: Dane Mısır (Ton);province;1617;2025;125780025.0
+Bitkisel Üretim: Dane Mısır (Ton);region12;264;2025;125779982.0
+Bitkisel Üretim: Dane Mısır (Ton);region26;572;2025;125779973.0
+Bitkisel Üretim: Domates (Ton);country;21;2025;251321130.0
+Bitkisel Üretim: Domates (Ton);province;1661;2025;251321043.0
+Bitkisel Üretim: Domates (Ton);region12;252;2025;251321041.0
+Bitkisel Üretim: Domates (Ton);region26;546;2025;251321082.0
+Bitkisel Üretim: Elma (Ton);country;22;2025;68887780.0
+Bitkisel Üretim: Elma (Ton);province;1782;2025;68887793.0
+Bitkisel Üretim: Elma (Ton);region12;264;2025;68887807.0
+Bitkisel Üretim: Elma (Ton);region26;572;2025;68887805.0
+Bitkisel Üretim: Fındık (Ton);country;22;2025;13014837.0
+Bitkisel Üretim: Fındık (Ton);province;807;2025;13014837.0
+Bitkisel Üretim: Fındık (Ton);region12;213;2025;13014837.0
+Bitkisel Üretim: Fındık (Ton);region26;359;2025;13014837.0
+Bitkisel Üretim: Kayısı (Ton);country;22;2025;15263067.0
+Bitkisel Üretim: Kayısı (Ton);province;1540;2025;15263067.0
+Bitkisel Üretim: Kayısı (Ton);region12;264;2025;15263067.0
+Bitkisel Üretim: Kayısı (Ton);region26;572;2025;15263067.0
+Bitkisel Üretim: Kiraz (Ton);country;22;2025;11070253.0
+Bitkisel Üretim: Kiraz (Ton);province;1764;2025;11070253.0
+Bitkisel Üretim: Kiraz (Ton);region12;264;2025;11070253.0
+Bitkisel Üretim: Kiraz (Ton);region26;572;2025;11070253.0
+Bitkisel Üretim: Kivi (Ton);country;22;2025;1029606.0
+Bitkisel Üretim: Kivi (Ton);province;566;2025;1029606.0
+Bitkisel Üretim: Kivi (Ton);region12;154;2025;1029606.0
+Bitkisel Üretim: Kivi (Ton);region26;286;2025;1029606.0
+Bitkisel Üretim: Kuru Soğan (Ton);country;22;2025;46621930.0
+Bitkisel Üretim: Kuru Soğan (Ton);province;1493;2025;46621921.0
+Bitkisel Üretim: Kuru Soğan (Ton);region12;264;2025;46621924.0
+Bitkisel Üretim: Kuru Soğan (Ton);region26;560;2025;46621921.0
+Bitkisel Üretim: Kütlü Pamuk (Ton);country;22;2025;49136720.0
+Bitkisel Üretim: Kütlü Pamuk (Ton);province;520;2025;49136715.0
+Bitkisel Üretim: Kütlü Pamuk (Ton);region12;123;2025;49136692.0
+Bitkisel Üretim: Kütlü Pamuk (Ton);region26;255;2025;49136724.0
+Bitkisel Üretim: Kırmızı Mercimek (Ton);country;22;2025;8142410.0
+Bitkisel Üretim: Kırmızı Mercimek (Ton);province;695;2025;8142410.0
+Bitkisel Üretim: Kırmızı Mercimek (Ton);region12;203;2025;8142410.0
+Bitkisel Üretim: Kırmızı Mercimek (Ton);region26;355;2025;8142410.0
+Bitkisel Üretim: Limon (Ton);country;22;2025;21667735.0
+Bitkisel Üretim: Limon (Ton);province;372;2025;21667726.0
+Bitkisel Üretim: Limon (Ton);region12;104;2025;21667732.0
+Bitkisel Üretim: Limon (Ton);region26;172;2025;21667725.0
+Bitkisel Üretim: Mandalina (Ton);country;22;2025;28526575.0
+Bitkisel Üretim: Mandalina (Ton);province;402;2025;28526579.0
+Bitkisel Üretim: Mandalina (Ton);region12;113;2025;28526562.0
+Bitkisel Üretim: Mandalina (Ton);region26;199;2025;28526561.0
+Bitkisel Üretim: Muz (Ton);country;22;2025;9415694.0
+Bitkisel Üretim: Muz (Ton);province;114;2025;9415694.0
+Bitkisel Üretim: Muz (Ton);region12;37;2025;9415694.0
+Bitkisel Üretim: Muz (Ton);region26;91;2025;9415694.0
+Bitkisel Üretim: Nohut (Ton);country;22;2025;11747622.0
+Bitkisel Üretim: Nohut (Ton);province;1625;2025;11747622.0
+Bitkisel Üretim: Nohut (Ton);region12;264;2025;11747622.0
+Bitkisel Üretim: Nohut (Ton);region26;572;2025;11747622.0
+Bitkisel Üretim: Patates (Ton);country;22;2025;106393600.0
+Bitkisel Üretim: Patates (Ton);province;1592;2025;106393609.0
+Bitkisel Üretim: Patates (Ton);region12;264;2025;106393612.0
+Bitkisel Üretim: Patates (Ton);region26;561;2025;106393600.0
+Bitkisel Üretim: Portakal (Ton);country;22;2025;36351970.0
+Bitkisel Üretim: Portakal (Ton);province;371;2025;36351950.0
+Bitkisel Üretim: Portakal (Ton);region12;104;2025;36351955.0
+Bitkisel Üretim: Portakal (Ton);region26;172;2025;36351950.0
+Bitkisel Üretim: Yağlık Gül (Ton);country;14;2025;207954.0
+Bitkisel Üretim: Yağlık Gül (Ton);province;73;2025;207954.0
+Bitkisel Üretim: Yağlık Gül (Ton);region12;35;2025;207954.0
+Bitkisel Üretim: Yağlık Gül (Ton);region26;55;2025;207954.0
+Bitkisel Üretim: Yaş Çay (Ton);country;22;2025;28196720.0
+Bitkisel Üretim: Yaş Çay (Ton);province;110;2025;28196718.0
+Bitkisel Üretim: Yaş Çay (Ton);region12;22;2025;28196720.0
+Bitkisel Üretim: Yaş Çay (Ton);region26;22;2025;28196720.0
+Bitkisel Üretim: Zeytin (Ton);country;22;2025;39133280.0
+Bitkisel Üretim: Zeytin (Ton);province;904;2025;39133278.0
+Bitkisel Üretim: Zeytin (Ton);region12;189;2025;39133278.0
+Bitkisel Üretim: Zeytin (Ton);region26;418;2025;39133278.0
+Bitkisel Üretim: Çeltik (Ton);country;22;2025;18834423.0
+Bitkisel Üretim: Çeltik (Ton);province;668;2025;18834423.0
+Bitkisel Üretim: Çeltik (Ton);region12;230;2025;18834423.0
+Bitkisel Üretim: Çeltik (Ton);region26;389;2025;18834423.0
+Bitkisel Üretim: Çilek (Ton);country;22;2025;9013569.0
+Bitkisel Üretim: Çilek (Ton);province;1430;2025;9013569.0
+Bitkisel Üretim: Çilek (Ton);region12;264;2025;9013569.0
+Bitkisel Üretim: Çilek (Ton);region26;539;2025;9013569.0
+Bitkisel Üretim: Üzüm (Ton);country;22;2025;85428480.0
+Bitkisel Üretim: Üzüm (Ton);province;1627;2025;85428491.0
+Bitkisel Üretim: Üzüm (Ton);region12;264;2025;85428490.0
+Bitkisel Üretim: Üzüm (Ton);region26;572;2025;85428491.0
+Bitkisel Üretim: İncir (Ton);country;22;2025;6516223.0
+Bitkisel Üretim: İncir (Ton);province;1250;2025;6516223.0
+Bitkisel Üretim: İncir (Ton);region12;242;2025;6516223.0
+Bitkisel Üretim: İncir (Ton);region26;506;2025;6516223.0
+Bitkisel Üretim: Şeker Pancarı (Ton);country;22;2025;391315600.0
+Bitkisel Üretim: Şeker Pancarı (Ton);province;1281;2025;391315736.0
+Bitkisel Üretim: Şeker Pancarı (Ton);region12;257;2025;391315713.0
+Bitkisel Üretim: Şeker Pancarı (Ton);region26;509;2025;391315742.0
 Buzlu Gün Sayısı (OECD Kent) (Gün);fua;338;2025;20518.3633
 Bölge İçi Eşitsizlik: İller Arası Theil Endeksi (Düzey 1 Bölgesi İçinde);region12;312;2025;6.5773
 Bölgesel Eşitsizlik: Bölgeler Arası Farkın Toplam Eşitsizlikteki Payı (%);country;26;2025;1785.988
@@ -552,6 +672,50 @@ Eczacı Sayısı;country;23;2024;664766.0
 Eczacı Sayısı;province;1863;2024;664766.0
 Eczacı Sayısı;region12;188;2024;514299.0
 Eczacı Sayısı;region26;598;2024;664766.0
+Ekilen Alan: Arpa (Dekar);country;22;2025;670575900.0
+Ekilen Alan: Arpa (Dekar);province;1746;2025;670575821.0
+Ekilen Alan: Arpa (Dekar);region12;264;2025;670575901.0
+Ekilen Alan: Arpa (Dekar);region26;572;2025;670575890.0
+Ekilen Alan: Ayçiçeği (Dekar);country;22;2025;157941470.0
+Ekilen Alan: Ayçiçeği (Dekar);province;1342;2025;157941464.0
+Ekilen Alan: Ayçiçeği (Dekar);region12;245;2025;157941472.0
+Ekilen Alan: Ayçiçeği (Dekar);region26;543;2025;157941462.0
+Ekilen Alan: Buğday (Dekar);country;22;2025;1693949300.0
+Ekilen Alan: Buğday (Dekar);province;1738;2025;1693949233.0
+Ekilen Alan: Buğday (Dekar);region12;264;2025;1693949058.0
+Ekilen Alan: Buğday (Dekar);region26;572;2025;1693949134.0
+Ekilen Alan: Dane Mısır (Dekar);country;22;2025;147205810.0
+Ekilen Alan: Dane Mısır (Dekar);province;1617;2025;147205812.0
+Ekilen Alan: Dane Mısır (Dekar);region12;264;2025;147205829.0
+Ekilen Alan: Dane Mısır (Dekar);region26;572;2025;147205799.0
+Ekilen Alan: Kütlü Pamuk (Dekar);country;22;2025;107128490.0
+Ekilen Alan: Kütlü Pamuk (Dekar);province;520;2025;107128503.0
+Ekilen Alan: Kütlü Pamuk (Dekar);region12;123;2025;107128524.0
+Ekilen Alan: Kütlü Pamuk (Dekar);region26;255;2025;107128533.0
+Ekilen Alan: Kırmızı Mercimek (Dekar);country;22;2025;58069250.0
+Ekilen Alan: Kırmızı Mercimek (Dekar);province;695;2025;58069224.0
+Ekilen Alan: Kırmızı Mercimek (Dekar);region12;203;2025;58069239.0
+Ekilen Alan: Kırmızı Mercimek (Dekar);region26;355;2025;58069248.0
+Ekilen Alan: Nohut (Dekar);country;22;2025;102789190.0
+Ekilen Alan: Nohut (Dekar);province;1625;2025;102789178.0
+Ekilen Alan: Nohut (Dekar);region12;264;2025;102789164.0
+Ekilen Alan: Nohut (Dekar);region26;572;2025;102789178.0
+Ekilen Alan: Patates (Dekar);country;22;2025;33115410.0
+Ekilen Alan: Patates (Dekar);province;1592;2025;33115386.0
+Ekilen Alan: Patates (Dekar);region12;264;2025;33115386.0
+Ekilen Alan: Patates (Dekar);region26;561;2025;33115386.0
+Ekilen Alan: Yağlık Gül (Dekar);country;14;2025;505571.0
+Ekilen Alan: Yağlık Gül (Dekar);province;73;2025;505571.0
+Ekilen Alan: Yağlık Gül (Dekar);region12;35;2025;505571.0
+Ekilen Alan: Yağlık Gül (Dekar);region26;55;2025;505571.0
+Ekilen Alan: Çeltik (Dekar);country;22;2025;24116941.0
+Ekilen Alan: Çeltik (Dekar);province;668;2025;24116952.0
+Ekilen Alan: Çeltik (Dekar);region12;230;2025;24116952.0
+Ekilen Alan: Çeltik (Dekar);region26;389;2025;24116952.0
+Ekilen Alan: Şeker Pancarı (Dekar);country;22;2025;68944210.0
+Ekilen Alan: Şeker Pancarı (Dekar);province;1281;2025;68944209.0
+Ekilen Alan: Şeker Pancarı (Dekar);region12;257;2025;68944186.0
+Ekilen Alan: Şeker Pancarı (Dekar);region26;509;2025;68944209.0
 Ekilen Tarım Alanı (Hektar);country;30;2024;504584392.0
 Ekilen Tarım Alanı (Hektar);province;2423;2024;504584456.0
 Ekilen Tarım Alanı (Hektar);region12;195;2024;239445459.0
@@ -1746,6 +1910,54 @@ Mesleki, Bilimsel ve Teknik Faaliyetler İthalatı (1000 $);country;12;2024;1821
 Mesleki, Bilimsel ve Teknik Faaliyetler İthalatı (1000 $);province;335;2024;18202.0
 Mesleki, Bilimsel ve Teknik Faaliyetler İthalatı (1000 $);region12;113;2024;18210.0
 Mesleki, Bilimsel ve Teknik Faaliyetler İthalatı (1000 $);region26;202;2024;18206.0
+Meyve Veren Yaşta Ağaç Sayısı: Antep Fıstığı;country;22;2025;932344800.0
+Meyve Veren Yaşta Ağaç Sayısı: Antep Fıstığı;province;916;2025;932344885.0
+Meyve Veren Yaşta Ağaç Sayısı: Antep Fıstığı;region12;221;2025;932344629.0
+Meyve Veren Yaşta Ağaç Sayısı: Antep Fıstığı;region26;443;2025;932344875.0
+Meyve Veren Yaşta Ağaç Sayısı: Ceviz;country;22;2025;200506570.0
+Meyve Veren Yaşta Ağaç Sayısı: Ceviz;province;1755;2025;200506613.0
+Meyve Veren Yaşta Ağaç Sayısı: Ceviz;region12;264;2025;200506636.0
+Meyve Veren Yaşta Ağaç Sayısı: Ceviz;region26;572;2025;200506606.0
+Meyve Veren Yaşta Ağaç Sayısı: Elma;country;22;2025;1197818000.0
+Meyve Veren Yaşta Ağaç Sayısı: Elma;province;1782;2025;1197817624.0
+Meyve Veren Yaşta Ağaç Sayısı: Elma;region12;264;2025;1197817811.0
+Meyve Veren Yaşta Ağaç Sayısı: Elma;region26;572;2025;1197817501.0
+Meyve Veren Yaşta Ağaç Sayısı: Fındık;country;22;2025;8007836000.0
+Meyve Veren Yaşta Ağaç Sayısı: Fındık;province;807;2025;8007837750.0
+Meyve Veren Yaşta Ağaç Sayısı: Fındık;region12;213;2025;8007834117.0
+Meyve Veren Yaşta Ağaç Sayısı: Fındık;region26;359;2025;8007834487.0
+Meyve Veren Yaşta Ağaç Sayısı: Kayısı;country;22;2025;343237800.0
+Meyve Veren Yaşta Ağaç Sayısı: Kayısı;province;1540;2025;343237741.0
+Meyve Veren Yaşta Ağaç Sayısı: Kayısı;region12;264;2025;343237767.0
+Meyve Veren Yaşta Ağaç Sayısı: Kayısı;region26;572;2025;343237743.0
+Meyve Veren Yaşta Ağaç Sayısı: Kiraz;country;22;2025;388622400.0
+Meyve Veren Yaşta Ağaç Sayısı: Kiraz;province;1764;2025;388622344.0
+Meyve Veren Yaşta Ağaç Sayısı: Kiraz;region12;264;2025;388622259.0
+Meyve Veren Yaşta Ağaç Sayısı: Kiraz;region26;572;2025;388622291.0
+Meyve Veren Yaşta Ağaç Sayısı: Kivi;country;22;2025;26105363.0
+Meyve Veren Yaşta Ağaç Sayısı: Kivi;province;566;2025;26105348.0
+Meyve Veren Yaşta Ağaç Sayısı: Kivi;region12;154;2025;26105347.0
+Meyve Veren Yaşta Ağaç Sayısı: Kivi;region26;286;2025;26105348.0
+Meyve Veren Yaşta Ağaç Sayısı: Limon;country;22;2025;196780500.0
+Meyve Veren Yaşta Ağaç Sayısı: Limon;province;372;2025;196780534.0
+Meyve Veren Yaşta Ağaç Sayısı: Limon;region12;104;2025;196780530.0
+Meyve Veren Yaşta Ağaç Sayısı: Limon;region26;172;2025;196780491.0
+Meyve Veren Yaşta Ağaç Sayısı: Mandalina;country;22;2025;288982310.0
+Meyve Veren Yaşta Ağaç Sayısı: Mandalina;province;402;2025;288982295.0
+Meyve Veren Yaşta Ağaç Sayısı: Mandalina;region12;113;2025;288982289.0
+Meyve Veren Yaşta Ağaç Sayısı: Mandalina;region26;199;2025;288982364.0
+Meyve Veren Yaşta Ağaç Sayısı: Portakal;country;22;2025;287845400.0
+Meyve Veren Yaşta Ağaç Sayısı: Portakal;province;371;2025;287845476.0
+Meyve Veren Yaşta Ağaç Sayısı: Portakal;region12;104;2025;287845379.0
+Meyve Veren Yaşta Ağaç Sayısı: Portakal;region26;172;2025;287845493.0
+Meyve Veren Yaşta Ağaç Sayısı: Zeytin;country;22;2025;2971790200.0
+Meyve Veren Yaşta Ağaç Sayısı: Zeytin;province;904;2025;2971790343.0
+Meyve Veren Yaşta Ağaç Sayısı: Zeytin;region12;189;2025;2971789714.0
+Meyve Veren Yaşta Ağaç Sayısı: Zeytin;region26;418;2025;2971790041.0
+Meyve Veren Yaşta Ağaç Sayısı: İncir;country;22;2025;218762190.0
+Meyve Veren Yaşta Ağaç Sayısı: İncir;province;1250;2025;218762253.0
+Meyve Veren Yaşta Ağaç Sayısı: İncir;region12;242;2025;218762259.0
+Meyve Veren Yaşta Ağaç Sayısı: İncir;region26;506;2025;218762298.0
 Milyon Kişi Başına PCT Patent Başvurusu (OECD);country;11;2023;176.73
 Milyon Kişi Başına PCT Patent Başvurusu (OECD);province;609;2023;5643.49
 Milyon Kişi Başına PCT Patent Başvurusu (OECD);region26;268;2023;2620.14
@@ -4101,6 +4313,18 @@ Toplanan Atık Miktarı (1000 Ton);country;15;2024;414038.0
 Toplanan Atık Miktarı (1000 Ton);province;1214;2024;414046.0
 Toplanan Atık Miktarı (1000 Ton);region12;103;2024;275031.0
 Toplanan Atık Miktarı (1000 Ton);region26;390;2024;414049.0
+Toplu Meyvelik Alanı: Muz (Dekar);country;22;2025;1592297.0
+Toplu Meyvelik Alanı: Muz (Dekar);province;114;2025;1592297.0
+Toplu Meyvelik Alanı: Muz (Dekar);region12;37;2025;1592297.0
+Toplu Meyvelik Alanı: Muz (Dekar);region26;91;2025;1592297.0
+Toplu Meyvelik Alanı: Yaş Çay (Dekar);country;22;2025;17056990.0
+Toplu Meyvelik Alanı: Yaş Çay (Dekar);province;110;2025;17056990.0
+Toplu Meyvelik Alanı: Yaş Çay (Dekar);region12;22;2025;17056990.0
+Toplu Meyvelik Alanı: Yaş Çay (Dekar);region26;22;2025;17056990.0
+Toplu Meyvelik Alanı: Çilek (Dekar);country;22;2025;3248945.0
+Toplu Meyvelik Alanı: Çilek (Dekar);province;1430;2025;3248945.0
+Toplu Meyvelik Alanı: Çilek (Dekar);region12;264;2025;3248945.0
+Toplu Meyvelik Alanı: Çilek (Dekar);region26;539;2025;3248945.0
 Toprak Nemi Anomalisi (OECD Kent) (%);fua;338;2025;-782.4
 "Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";country;16;2025;21153439.0
 "Toptan ve Perakende Ticaret; Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı Girişim Sayısı";province;1296;2025;21153439.0

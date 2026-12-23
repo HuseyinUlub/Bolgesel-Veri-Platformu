@@ -128,3 +128,59 @@ Belediye Belgeli Tesislerde Yabancı Turist Geceleme Sayısı;"Belediye belgeli 
 Belediye Belgeli Tesislerde Vatandaş Geceleme Sayısı;"Belediye belgeli konaklama istatistikleri 2022 yılı Ekim ayına kadar derlenmiştir. Mevzuat değişikliğiyle bu tarihten sonra yalnızca turizm işletme belgeli tesislere ilişkin istatistikler yayımlanmaktadır; seri bu nedenle 2022'de sona erer."
 Belediye Belgeli Tesislerde Yatak Sayısı;"Belediye belgeli konaklama istatistikleri 2022 yılı Ekim ayına kadar derlenmiştir. Mevzuat değişikliğiyle bu tarihten sonra yalnızca turizm işletme belgeli tesislere ilişkin istatistikler yayımlanmaktadır; seri bu nedenle 2022'de sona erer."
 Bal Üretimi (Ton);"Gezginci arıcılık yaygın olduğundan bir ilin arıcılarının başka illerde yaptığı üretimin hangi ile kaydedildiği il değerlerini etkiler; il tarım müdürlükleri ve sektör kuruluşlarının açıkladığı rakamlar TÜİK değerinden farklı olabilir."
+Arı Kovanı Sayısı;"TÜİK Hayvancılık İstatistikleri (MEDAS); eski ve yeni tip kovanların toplamı. Gezginci arıcılık nedeniyle kovanların kayıtlı olduğu il ile üretimin yapıldığı il farklı olabilir. Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır."
+Bitkisel Üretim: Antep Fıstığı (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Arpa (Ton);Biralık ve diğer arpa toplamı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Ayçiçeği (Ton);Yağlık ve çerezlik ayçiçeği toplamı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Buğday (Ton);Durum buğdayı ve diğer buğdaylar toplamı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Ceviz (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Dane Mısır (Ton);"Dane mısır; hasıl ve silajlık mısır dahil değildir. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır."
+Bitkisel Üretim: Domates (Ton);Sofralık ve salçalık domates toplamı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Elma (Ton);Bütün elma çeşitlerinin toplamı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Fındık (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Kayısı (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Kiraz (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Kivi (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Kuru Soğan (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Kütlü Pamuk (Ton);Çırçırlanmamış (kütlü) pamuk. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Kırmızı Mercimek (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Limon (Ton);Limon ve misket limonu. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Mandalina (Ton);Bütün mandalina çeşitlerinin toplamı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Muz (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Nohut (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Patates (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Portakal (Ton);Bütün portakal çeşitlerinin toplamı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Yağlık Gül (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Yaş Çay (Ton);Yaş çay yaprağı üretimi. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Zeytin (Ton);Sofralık ve yağlık zeytin toplamı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Çeltik (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Çilek (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Üzüm (Ton);Sofralık, şaraplık ve kurutmalık üzüm toplamı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: İncir (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Bitkisel Üretim: Şeker Pancarı (Ton);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Arpa (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Ayçiçeği (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Buğday (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Dane Mısır (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır."
+Ekilen Alan: Kütlü Pamuk (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Kırmızı Mercimek (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Nohut (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Patates (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Yağlık Gül (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Çeltik (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Ekilen Alan: Şeker Pancarı (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Antep Fıstığı;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Ceviz;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Elma;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Fındık;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Kayısı;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Kiraz;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Kivi;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Limon;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Mandalina;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Portakal;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: Zeytin;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Meyve Veren Yaşta Ağaç Sayısı: İncir;TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Toplu Meyvelik Alanı: Muz (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Toplu Meyvelik Alanı: Yaş Çay (Dekar);Çay bahçelerinin alanı. TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
+Toplu Meyvelik Alanı: Çilek (Dekar);TÜİK Bitkisel Üretim İstatistikleri, il tabloları (MEDAS). Düzey 2, Düzey 1 ve Türkiye değerleri il toplamıdır.
