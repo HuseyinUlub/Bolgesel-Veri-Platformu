@@ -197,6 +197,7 @@ function baslat({ V, M }) {
   const DUZEY_AD = { il: 'İl', duzey2: 'Düzey 2', duzey1: 'Düzey 1', fua: 'Kent (OECD)', tr: 'Türkiye (zaman serisi)' };
   const VERI2KEY = { province: 'il', region26: 'duzey2', region12: 'duzey1', fua: 'fua', country: 'tr' };
   const TEKIL = { il: 'il', duzey2: 'bölge', duzey1: 'bölge', fua: 'kent' };
+  const TAMLAYAN = { il: 'ilin', duzey2: 'bölgenin', duzey1: 'bölgenin', fua: 'kentin' };
   const COGUL = { il: 'iller', duzey2: 'bölgeler', duzey1: 'bölgeler', fua: 'kentler' };
   const BULUNMA = { il: 'ilindedir', duzey2: 'bölgesindedir', duzey1: 'bölgesindedir', fua: 'kentindedir' };
   const KUR = new Map(GA.map((g) => [g.id, g]));
@@ -359,6 +360,12 @@ function baslat({ V, M }) {
     if (tr) { trCiz(t, K); adresiYaz(); return; }
     yillariKur(K);
     adresiYaz();
+    // nüfus ağırlıklı eşitsizlik ve yoğunlaşma katsayısı için aynı düzeyde nüfus katmanı
+    nufusK = null;
+    if (['il', 'duzey2', 'duzey1'].includes(gs.duzey) && t.id !== NUFUS_ID && M.gostergeById.has(NUFUS_ID)) {
+      try { nufusK = await katman(tanim(NUFUS_ID), gs.duzey); } catch (e) { nufusK = null; }
+      if (no !== cizNo) return;
+    }
     duzeyCiz(t, K);
     karsCiz(t, K);
   }
@@ -491,6 +498,28 @@ function baslat({ V, M }) {
       ${t.duzeyler.length > 1 ? `<div class="kart"><p class="not">Bu gösterge bölge düzeyinde de yayımlanmaktadır. Haritada incelemek için yukarıdaki Düzey seçiminden ${t.duzeyler.filter((d) => d !== 'tr').map((d) => DUZEY_AD[d]).join(', ')} seçilebilir.</p></div>` : ''}`;
   }
 
+  /* ---------- nüfus ağırlıklı ölçüler ---------- */
+  const NUFUS_ID = 'toplam-nufus';
+  let nufusK = null;
+  /** y yılının nüfusu; yoksa en yakın yılınki → [dizi, kullanılan yıl] */
+  function nufusDizi(y) {
+    if (!nufusK?.yillar?.length) return [null, null];
+    const yy = nufusK.yillar.reduce((b, x) => (Math.abs(x - y) < Math.abs(b - y) ? x : b), nufusK.yillar[0]);
+    return [nufusK.deger(yy), yy];
+  }
+  /** Nüfus ağırlıklı ortalama, Theil T ve Gini; değerler negatif olmamalı */
+  function agirlikliOlcu(a, p) {
+    const c = a.map((x, i) => [x, p[i]]).filter(([x, w]) => x != null && w != null && w > 0 && isFinite(x));
+    if (c.length < 5 || c.some(([x]) => x < 0)) return null;
+    const W = d3.sum(c, ([, w]) => w), mu = d3.sum(c, ([x, w]) => x * w) / W;
+    if (!(mu > 0)) return null;
+    const theil = d3.sum(c, ([x, w]) => (x > 0 ? (w / W) * (x / mu) * Math.log(x / mu) : 0));
+    c.sort((u, v) => u[0] - v[0]);
+    let L = 0, gi = 0;
+    for (const [x, w] of c) { const s = w / W, l = (s * x) / mu; gi += s * (2 * L + l); L += l; }
+    return { mu, theil, gini: 1 - gi, n: c.length };
+  }
+
   function duzeyCiz(t, K) {
     const g = t, y = gs.yil, B = K.birimler, dz = K.duzey;
     const ad = (i) => B[i].a;
@@ -502,7 +531,7 @@ function baslat({ V, M }) {
     const a = K.deger(y);
     const tr = K.tr(y);
     const bul = [];
-    let renk, etiket, lejant, baslik, alt, seritVeri, seritBicim, seritRef;
+    let renk, etiket, lejant, baslik, alt, seritVeri, seritBicim, seritRef, yogunlasma = null;
     const v = gecerli(a).sort((p, q) => q[0] - p[0]);
     const DO = degerOlcegi(g, a, tr);
     const degerRenk = renkSec(DO.esik, DO.renkler);
@@ -564,8 +593,8 @@ function baslat({ V, M }) {
       const oran = v.at(-1)[0] > 0 && !toplanir(g, v, tr) ? v[0][0] / v.at(-1)[0] : null;
       const gi = gini(a), c = cv(a);
       bul.push(`<div class="kart vurgulu"><h3>Özet</h3><div class="sayilar"><div><b>${tr != null ? nf(tr, g.ond) : nf(ort(a), g.ond)}</b><span>${tr != null ? 'Türkiye' : `${tek} ortalaması`}${g.birim ? ` (${esc(g.birim)})` : ''}</span></div>
-        ${toplanir(g, v, tr) ? `<div><b>%${nf(100 * d3.sum(v.slice(0, 5), ([x]) => x) / tr, 1)}</b><span>ilk beş ${tek}in Türkiye içindeki payı</span></div>` : `<div><b>${oran ? `${nf(oran, 1)} kat` : '–'}</b><span>en yüksek / en düşük</span></div>`}<div><b>${gi != null ? nf(gi, 2) : nf(c, 2)}</b><span>${gi != null ? 'Gini (0 = eşit)' : 'değişim katsayısı'}</span></div></div>
-        <p>En yüksek değer <strong>${esc(ad(v[0][1]))}</strong> (${dg(g, v[0][0])}), en düşük değer <strong>${esc(ad(v.at(-1)[1]))}</strong> (${dg(g, v.at(-1)[0])}) ${BULUNMA[dz]}.${tr != null ? (toplanir(g, v, tr) ? ` İlk beş ${tek} Türkiye toplamının %${nf(100 * d3.sum(v.slice(0, 5), ([x]) => x) / tr, 1)}'ini oluşturmaktadır; en yüksek değerli ${tek}in payı %${nf((100 * v[0][0]) / tr, 1)}'dir.` : ` ${v.filter(([x]) => x > tr).length} ${tek} Türkiye değerinin üzerindedir.`) : ''}</p>
+        ${toplanir(g, v, tr) ? `<div><b>%${nf(100 * d3.sum(v.slice(0, 5), ([x]) => x) / tr, 1)}</b><span>ilk beş ${TAMLAYAN[dz]} Türkiye içindeki payı</span></div>` : `<div><b>${oran ? `${nf(oran, 1)} kat` : '–'}</b><span>en yüksek / en düşük</span></div>`}<div><b>${gi != null ? nf(gi, 2) : nf(c, 2)}</b><span>${gi != null ? 'Gini (0 = eşit)' : 'değişim katsayısı'}</span></div></div>
+        <p>En yüksek değer <strong>${esc(ad(v[0][1]))}</strong> (${dg(g, v[0][0])}), en düşük değer <strong>${esc(ad(v.at(-1)[1]))}</strong> (${dg(g, v.at(-1)[0])}) ${BULUNMA[dz]}.${tr != null ? (toplanir(g, v, tr) ? ` İlk beş ${tek} Türkiye toplamının %${nf(100 * d3.sum(v.slice(0, 5), ([x]) => x) / tr, 1)}'ini oluşturmaktadır; en yüksek değerli ${TAMLAYAN[dz]} payı %${nf((100 * v[0][0]) / tr, 1)}'dir.` : ` ${v.filter(([x]) => x > tr).length} ${tek} Türkiye değerinin üzerindedir.`) : ''}</p>
         <div class="ikili"><div><div class="alt-b">En yüksek 5</div><div class="liste">${v.slice(0, 5).map(([x, i]) => `<span>${esc(ad(i))}</span><span>${nf(x, g.ond)}</span>`).join('')}</div></div>
         <div><div class="alt-b">En düşük 5</div><div class="liste">${v.slice(-5).reverse().map(([x, i]) => `<span>${esc(ad(i))}</span><span>${nf(x, g.ond)}</span>`).join('')}</div></div></div></div>`);
       if (mo) {
@@ -582,6 +611,35 @@ function baslat({ V, M }) {
           Ağırlıklı kentsel illerin ortalaması ${nf(sn[0][1], g.ond)}, ağırlıklı kırsal illerin ortalaması ${nf(sn[2][1], g.ond)}${sn[2][1] > 0 && sn[0][1] > 0 ? ` (${nf(sn[0][1] / sn[2][1], 1)} kat)` : ''}.</p>
           <div class="liste">${sn.map(([s, m]) => `<span>${esc(s)}</span><span>${nf(m, g.ond)}</span>`).join('')}</div></div>`);
       }
+      // nüfusa göre: oran göstergelerinde ağırlıklı eşitsizlik, toplam göstergelerde yoğunlaşma katsayısı
+      const [pn, pyil] = nufusDizi(y);
+      if (pn) {
+        const pyNot = pyil !== y ? ` (nüfus ${pyil} yılı)` : '';
+        if (toplanir(g, v, tr)) {
+          const X = d3.sum(a.filter((x, i) => x != null && pn[i] != null)), P = d3.sum(pn.filter((w, i) => w != null && a[i] != null));
+          const lq = a.map((x, i) => (x == null || pn[i] == null || !pn[i] || !X ? null : (x / X) / (pn[i] / P)));
+          const lv = gecerli(lq).sort((p, q) => q[0] - p[0]);
+          if (lv.length >= 5) {
+            yogunlasma = lq;
+            bul.push(`<div class="kart"><h3>Nüfusa göre yoğunlaşma</h3><p>Yoğunlaşma katsayısı (konum katsayısı, LQ) bir ${TAMLAYAN[dz]} Türkiye toplamındaki payını nüfus payına oranlar: 1'in üzerindeki değer, ${TAMLAYAN[dz]} bu göstergede nüfusuna göre beklenenden fazla pay aldığını gösterir${pyNot}. ${lv.filter(([x]) => x > 1).length} ${TAMLAYAN[dz]} katsayısı 1'in üzerindedir.</p>
+              <div class="ikili"><div><div class="alt-b">En yüksek 5</div><div class="liste">${lv.slice(0, 5).map(([x, i]) => `<span>${esc(ad(i))}</span><span>${nf(x, 2)}</span>`).join('')}</div></div>
+              <div><div class="alt-b">En düşük 5</div><div class="liste">${lv.slice(-5).reverse().map(([x, i]) => `<span>${esc(ad(i))}</span><span>${nf(x, 2)}</span>`).join('')}</div></div></div>
+              ${gs.secili != null && lq[gs.secili] != null ? `<p>${esc(ad(gs.secili))}: <strong>${nf(lq[gs.secili], 2)}</strong></p>` : ''}</div>`);
+          }
+        } else {
+          const w = agirlikliOlcu(a, pn), gi0 = gini(a);
+          if (w) {
+            const tSeri = K.yillar.map((yy) => { const [pp] = nufusDizi(yy); const o = pp ? agirlikliOlcu(K.deger(yy), pp) : null; return [yy, o?.theil]; }).filter(([, x]) => x != null && isFinite(x));
+            const ilkT = tSeri[0], sonT = tSeri.at(-1), degT = tSeri.length >= 3 ? (sonT[1] - ilkT[1]) / ilkT[1] : null;
+            bul.push(`<div class="kart"><h3>Nüfus ağırlıklı eşitsizlik</h3><div class="sayilar">
+              <div><b>${nf(w.gini, 2)}</b><span>Gini, nüfus ağırlıklı</span></div><div><b>${gi0 != null ? nf(gi0, 2) : '–'}</b><span>Gini, ağırlıksız</span></div><div><b>${nf(w.theil, 3)}</b><span>Theil, nüfus ağırlıklı</span></div></div>
+              <p>Ağırlıksız ölçüde her ${tek} eşit sayılır; nüfus ağırlıklı ölçüde her kişi eşit sayılır ve kalabalık ${cogul} sonuca daha çok yansır (ağırlık: toplam nüfus${pyil !== y ? `, ${pyil}` : ''}). Nüfus ağırlıklı ortalama ${nf(w.mu, g.ond)}${g.birim ? ` ${esc(g.birim)}` : ''}.
+              ${gi0 != null && Math.abs(w.gini - gi0) >= 0.02 ? (w.gini < gi0 ? ` Ağırlıklı Gini daha düşüktür: uç değerler daha çok küçük nüfuslu ${cogul}dedir.` : ` Ağırlıklı Gini daha yüksektir: uç değerler kalabalık ${cogul}de yoğunlaşmaktadır.`) : ''}
+              ${degT != null ? ` Nüfus ağırlıklı Theil ${ilkT[0]} yılında ${nf(ilkT[1], 3)}, ${sonT[0]} yılında ${nf(sonT[1], 3)} (${degT < 0 ? `%${nf(-degT * 100, 0)} daralma` : `%${nf(degT * 100, 0)} artış`}).` : ''}</p>
+              ${tSeri.length >= 3 ? kivilcim(tSeri, y) : ''}</div>`);
+          }
+        }
+      }
       const seri = K.yillar.map((yy) => { const aa = K.deger(yy); return [yy, gini(aa) ?? cv(aa)]; }).filter(([, x]) => x != null && isFinite(x));
       if (seri.length >= 3) {
         const ilk = seri[0], son = seri.at(-1);
@@ -591,8 +649,9 @@ function baslat({ V, M }) {
       }
       seritVeri = a; seritBicim = (x) => dg(g, x); seritRef = tr;
       const sinifNo = (x) => { let k = 0; while (k < DO.esik.length && x >= DO.esik[k]) k++; return k + 1; };
-      sonG = { t, ad: `${g.ad} ${y} ${dz}`, satirlar: [['Kod', TEKIL[dz] === 'il' ? 'İl' : 'Birim', 'Yıl', `${g.ad}${g.birim ? ` (${g.birim})` : ''}`, 'Sıra', 'Harita sınıfı'],
-        ...v.map(([x, i], k) => [B[i].k, ad(i), y, x, k + 1, sinifNo(x)]), ...(tr != null ? [['TR', 'Türkiye', y, tr, '', '']] : [])] };
+      const lqS = yogunlasma ? ['Yoğunlaşma katsayısı (nüfusa göre)'] : [];
+      sonG = { t, ad: `${g.ad} ${y} ${dz}`, satirlar: [['Kod', TEKIL[dz] === 'il' ? 'İl' : 'Birim', 'Yıl', `${g.ad}${g.birim ? ` (${g.birim})` : ''}`, 'Sıra', 'Harita sınıfı', ...lqS],
+        ...v.map(([x, i], k) => [B[i].k, ad(i), y, x, k + 1, sinifNo(x), ...(yogunlasma ? [yogunlasma[i] == null ? '' : yuv(yogunlasma[i])] : [])]), ...(tr != null ? [['TR', 'Türkiye', y, tr, '', '', ...(yogunlasma ? [''] : [])]] : [])] };
     }
     // seçili birim kartı
     if (gs.secili != null && B[gs.secili]) {
@@ -607,7 +666,7 @@ function baslat({ V, M }) {
     document.getElementById('g-lejant').innerHTML = lejant;
     basliklariYaz('g', `${gs.id}|${dz}|${gs.mod}`, baslik, alt);
     gOzelGuncelle(gs.mod === 'degisim' ? '' : DO.uyari);
-    bul.push('<p class="otomatik-not">Bulgular platform verisinden otomatik olarak hesaplanmaktadır; ilişkiler nedensellik göstermez. Ana sayfadaki eşitsizlik değerlendirmesi kişi başı GSYH ile Theil endeksine dayanır; buradaki Gini katsayısı seçilen göstergenin iller arası dağılımından hesaplandığı için iki sonuç doğrudan karşılaştırılamaz.</p>');
+    bul.push('<p class="otomatik-not">Bulgular platform verisinden otomatik olarak hesaplanmaktadır; ilişkiler nedensellik göstermez. Ana sayfadaki eşitsizlik değerlendirmesi kişi başı GSYH ile Theil endeksine dayanır; buradaki Gini ve Theil değerleri seçilen göstergenin ${COGUL[dz]} arası dağılımından hesaplandığı için iki sonuç doğrudan karşılaştırılamaz.</p>');
     document.getElementById('g-bulgular').innerHTML = bul.join('');
     // haritanın altı: il düzeyinde bölgelere göre dağılım ya da sıralama; diğer düzeylerde sıralama
     const altDugme = document.querySelector('#g-alt-gorunum [data-k="bolge"]');
