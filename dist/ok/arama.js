@@ -32,6 +32,7 @@
     '.ga-dugme:hover{border-color:#8a8780}.ga-dugme kbd{font:11px/1 monospace;color:#8a8780;border:1px solid #d5d3ca;border-radius:3px;padding:1px 4px}' +
     '.ga-dugme svg{width:14px;height:14px}' +
     '@media (max-width:820px){.ga-dugme{order:2;margin-left:auto;padding:6px 8px}.ust-cubuk .mm-dugme{order:3;margin-left:8px}.ga-dugme kbd,.ga-dugme .ga-y{display:none}}' +
+    '.ga-perde[hidden]{display:none!important}' +
     '.ga-perde{position:fixed;inset:0;background:rgba(30,28,24,.38);z-index:1000;display:flex;justify-content:center;align-items:flex-start;padding:9vh 16px 16px}' +
     '.ga-kutu{width:min(680px,100%);max-height:78vh;display:flex;flex-direction:column;background:#fbfaf6;border-radius:8px;box-shadow:0 18px 50px rgba(0,0,0,.22);overflow:hidden;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;color:#1f1f1f}' +
     '.ga-giris{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e3e1da}' +
